@@ -1,0 +1,475 @@
+{
+ "pick": "Mbeumo->Barnes",
+ "states": [
+  {
+   "state": "S5_mbeumo_barnes_bestxi",
+   "swaps": [],
+   "itb": 6.9,
+   "dc_season": 44,
+   "dc_last6": 24,
+   "pens1_xi": 5,
+   "pens1_sq": 5,
+   "pens": [
+    "Groß",
+    "Rudoni",
+    "Barnes",
+    "Haaland",
+    "Barry"
+   ],
+   "eur_xi": 5,
+   "bench_out_starts": "33/36",
+   "own_sum": 267.0,
+   "max_club": 2,
+   "fdr13_16": {
+    "13": 34,
+    "14": 28,
+    "15": 35,
+    "16": 33
+   },
+   "col_xi_A_B_B!": [
+    1,
+    3,
+    0
+   ],
+   "check_exit": "0",
+   "warn": [
+    "~ MIDWEEK LOAD: 5/11 starters in Europe - Silva(BOU), Groß(BHA), Tavernier(BOU), Haaland(MCI), N.Jackson(AVL)"
+   ],
+   "bb_gate_gw12": [
+    [
+     "Trafford",
+     "a",
+     true
+    ],
+    [
+     "Belloumi",
+     "a",
+     true
+    ],
+    [
+     "De Cuyper",
+     "a",
+     true
+    ],
+    [
+     "Calafiori",
+     "a",
+     true
+    ]
+   ]
+  },
+  {
+   "state": "PICK_rudoni_barnes",
+   "swaps": [],
+   "itb": 4.1,
+   "dc_season": 46,
+   "dc_last6": 26,
+   "pens1_xi": 4,
+   "pens1_sq": 4,
+   "pens": [
+    "Groß",
+    "Barnes",
+    "Haaland",
+    "Barry"
+   ],
+   "eur_xi": 5,
+   "bench_out_starts": "34/36",
+   "own_sum": 273.3,
+   "max_club": 2,
+   "fdr13_16": {
+    "13": 35,
+    "14": 29,
+    "15": 35,
+    "16": 34
+   },
+   "col_xi_A_B_B!": [
+    1,
+    4,
+    0
+   ],
+   "check_exit": "0",
+   "warn": [
+    "~ MIDWEEK LOAD: 5/11 starters in Europe - Silva(BOU), Groß(BHA), Tavernier(BOU), Haaland(MCI), N.Jackson(AVL)"
+   ],
+   "bb_gate_gw12": [
+    [
+     "Trafford",
+     "a",
+     true
+    ],
+    [
+     "Mbeumo",
+     "a",
+     false
+    ],
+    [
+     "De Cuyper",
+     "a",
+     true
+    ],
+    [
+     "Calafiori",
+     "a",
+     true
+    ]
+   ]
+  },
+  {
+   "state": "HOLD_bestxi",
+   "swaps": [],
+   "itb": 5.3,
+   "dc_season": 48,
+   "dc_last6": 26,
+   "pens1_xi": 4,
+   "pens1_sq": 4,
+   "pens": [
+    "Groß",
+    "Rudoni",
+    "Haaland",
+    "Barry"
+   ],
+   "eur_xi": 5,
+   "bench_out_starts": "34/36",
+   "own_sum": 267.4,
+   "max_club": 2,
+   "fdr13_16": {
+    "13": 34,
+    "14": 30,
+    "15": 36,
+    "16": 34
+   },
+   "col_xi_A_B_B!": [
+    1,
+    5,
+    0
+   ],
+   "check_exit": "0",
+   "warn": [
+    "~ MIDWEEK LOAD: 5/11 starters in Europe - Silva(BOU), Groß(BHA), Tavernier(BOU), Haaland(MCI), N.Jackson(AVL)"
+   ],
+   "bb_gate_gw12": [
+    [
+     "Trafford",
+     "a",
+     true
+    ],
+    [
+     "Mbeumo",
+     "a",
+     false
+    ],
+    [
+     "De Cuyper",
+     "a",
+     true
+    ],
+    [
+     "Calafiori",
+     "a",
+     true
+    ]
+   ]
+  },
+  {
+   "state": "BLIND_bestxi",
+   "swaps": [
+    [
+     "Mbeumo",
+     "B.Fernandes"
+    ]
+   ],
+   "itb": 1.4,
+   "dc_season": 46,
+   "dc_last6": 26,
+   "pens1_xi": 5,
+   "pens1_sq": 5,
+   "pens": [
+    "Groß",
+    "Rudoni",
+    "B.Fernandes",
+    "Haaland",
+    "Barry"
+   ],
+   "eur_xi": 6,
+   "bench_out_starts": "33/36",
+   "own_sum": 277.9,
+   "max_club": 2,
+   "fdr13_16": {
+    "13": 34,
+    "14": 28,
+    "15": 35,
+    "16": 34
+   },
+   "col_xi_A_B_B!": [
+    1,
+    4,
+    0
+   ],
+   "check_exit": "1",
+   "warn": [
+    "~ MIDWEEK LOAD: 6/11 starters in Europe - Silva(BOU), Groß(BHA), Tavernier(BOU), B.Fernandes(MUN), Haaland(MCI), N.Jackson(AVL)",
+    "FAILURES (must fix):"
+   ],
+   "bb_gate_gw12": [
+    [
+     "Trafford",
+     "a",
+     true
+    ],
+    [
+     "Belloumi",
+     "a",
+     true
+    ],
+    [
+     "De Cuyper",
+     "a",
+     true
+    ],
+    [
+     "Calafiori",
+     "a",
+     true
+    ]
+   ]
+  },
+  {
+   "state": "S9_mbeumo_gibbswhite_bestxi",
+   "swaps": [],
+   "itb": 5.2,
+   "dc_season": 44,
+   "dc_last6": 24,
+   "pens1_xi": 5,
+   "pens1_sq": 5,
+   "pens": [
+    "Groß",
+    "Rudoni",
+    "Gibbs-White",
+    "Haaland",
+    "Barry"
+   ],
+   "eur_xi": 5,
+   "bench_out_starts": "33/36",
+   "own_sum": 269.9,
+   "max_club": 2,
+   "fdr13_16": {
+    "13": 33,
+    "14": 30,
+    "15": 36,
+    "16": 32
+   },
+   "col_xi_A_B_B!": [
+    1,
+    3,
+    0
+   ],
+   "check_exit": "0",
+   "warn": [
+    "~ MIDWEEK LOAD: 5/11 starters in Europe - Silva(BOU), Groß(BHA), Tavernier(BOU), Haaland(MCI), N.Jackson(AVL)"
+   ],
+   "bb_gate_gw12": [
+    [
+     "Trafford",
+     "a",
+     true
+    ],
+    [
+     "Belloumi",
+     "a",
+     true
+    ],
+    [
+     "De Cuyper",
+     "a",
+     true
+    ],
+    [
+     "Calafiori",
+     "a",
+     true
+    ]
+   ]
+  },
+  {
+   "state": "S3_rudoni_mcginn_bestxi",
+   "swaps": [
+    [
+     "Rudoni",
+     "McGinn"
+    ]
+   ],
+   "itb": 4.7,
+   "dc_season": 46,
+   "dc_last6": 26,
+   "pens1_xi": 4,
+   "pens1_sq": 4,
+   "pens": [
+    "Groß",
+    "McGinn",
+    "Haaland",
+    "Barry"
+   ],
+   "eur_xi": 6,
+   "bench_out_starts": "34/36",
+   "own_sum": 269.4,
+   "max_club": 2,
+   "fdr13_16": {
+    "13": 35,
+    "14": 29,
+    "15": 35,
+    "16": 34
+   },
+   "col_xi_A_B_B!": [
+    1,
+    4,
+    0
+   ],
+   "check_exit": "0",
+   "warn": [
+    "~ MIDWEEK LOAD: 6/11 starters in Europe - Silva(BOU), Groß(BHA), Tavernier(BOU), McGinn(AVL), Haaland(MCI), N.Jackson(AVL)"
+   ],
+   "bb_gate_gw12": [
+    [
+     "Trafford",
+     "a",
+     true
+    ],
+    [
+     "Mbeumo",
+     "a",
+     false
+    ],
+    [
+     "De Cuyper",
+     "a",
+     true
+    ],
+    [
+     "Calafiori",
+     "a",
+     true
+    ]
+   ]
+  },
+  {
+   "state": "S1_barry_evanilson_bestxi",
+   "swaps": [
+    [
+     "Barry",
+     "Evanilson"
+    ]
+   ],
+   "itb": 4.3,
+   "dc_season": 48,
+   "dc_last6": 26,
+   "pens1_xi": 3,
+   "pens1_sq": 3,
+   "pens": [
+    "Groß",
+    "Rudoni",
+    "Haaland"
+   ],
+   "eur_xi": 6,
+   "bench_out_starts": "34/36",
+   "own_sum": 286.9,
+   "max_club": 3,
+   "fdr13_16": {
+    "13": 35,
+    "14": 30,
+    "15": 37,
+    "16": 34
+   },
+   "col_xi_A_B_B!": [
+    1,
+    4,
+    0
+   ],
+   "check_exit": "0",
+   "warn": [
+    "~ MIDWEEK LOAD: 6/11 starters in Europe - Silva(BOU), Groß(BHA), Tavernier(BOU), Haaland(MCI), N.Jackson(AVL), Evanilson(BOU)"
+   ],
+   "bb_gate_gw12": [
+    [
+     "Trafford",
+     "a",
+     true
+    ],
+    [
+     "Mbeumo",
+     "a",
+     false
+    ],
+    [
+     "De Cuyper",
+     "a",
+     true
+    ],
+    [
+     "Calafiori",
+     "a",
+     true
+    ]
+   ]
+  },
+  {
+   "state": "S7_rudoni_barnes_barry_evanilson",
+   "swaps": [
+    [
+     "Barry",
+     "Evanilson"
+    ]
+   ],
+   "itb": 3.1,
+   "dc_season": 46,
+   "dc_last6": 26,
+   "pens1_xi": 3,
+   "pens1_sq": 3,
+   "pens": [
+    "Groß",
+    "Barnes",
+    "Haaland"
+   ],
+   "eur_xi": 6,
+   "bench_out_starts": "34/36",
+   "own_sum": 292.8,
+   "max_club": 3,
+   "fdr13_16": {
+    "13": 36,
+    "14": 29,
+    "15": 36,
+    "16": 34
+   },
+   "col_xi_A_B_B!": [
+    1,
+    3,
+    0
+   ],
+   "check_exit": "0",
+   "warn": [
+    "~ MIDWEEK LOAD: 6/11 starters in Europe - Silva(BOU), Groß(BHA), Tavernier(BOU), Haaland(MCI), N.Jackson(AVL), Evanilson(BOU)"
+   ],
+   "bb_gate_gw12": [
+    [
+     "Trafford",
+     "a",
+     true
+    ],
+    [
+     "Mbeumo",
+     "a",
+     false
+    ],
+    [
+     "De Cuyper",
+     "a",
+     true
+    ],
+    [
+     "Calafiori",
+     "a",
+     true
+    ]
+   ]
+  }
+ ]
+}
