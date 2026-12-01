@@ -1,6 +1,62 @@
 {
- "pick": "Mbeumo->Barnes",
+ "pick": "Rudoni->Barnes (revised after prosecutor 15:58 UTC)",
  "states": [
+  {
+   "state": "PICK2_rudoni_barnes_mbeumo_xi",
+   "swaps": [],
+   "itb": 4.1,
+   "dc_season": 42,
+   "dc_last6": 24,
+   "pens1_xi": 4,
+   "pens1_sq": 4,
+   "pens": [
+    "Groß",
+    "Barnes",
+    "Haaland",
+    "Barry"
+   ],
+   "eur_xi": 6,
+   "bench_out_starts": "33/36",
+   "own_sum": 278.9,
+   "max_club": 2,
+   "fdr13_16": {
+    "13": 35,
+    "14": 27,
+    "15": 34,
+    "16": 34
+   },
+   "col_xi_A_B_B!": [
+    1,
+    3,
+    0
+   ],
+   "check_exit": "0",
+   "warn": [
+    "~ MIDWEEK LOAD: 6/11 starters in Europe - Silva(BOU), Groß(BHA), Tavernier(BOU), Mbeumo(MUN), Haaland(MCI), N.Jackson(AVL)"
+   ],
+   "bb_gate_gw12": [
+    [
+     "Trafford",
+     "a",
+     true
+    ],
+    [
+     "Belloumi",
+     "a",
+     true
+    ],
+    [
+     "De Cuyper",
+     "a",
+     true
+    ],
+    [
+     "Calafiori",
+     "a",
+     true
+    ]
+   ]
+  },
   {
    "state": "S5_mbeumo_barnes_bestxi",
    "swaps": [],
@@ -59,26 +115,26 @@
    ]
   },
   {
-   "state": "PICK_rudoni_barnes",
+   "state": "HOLD_mbeumo_xi",
    "swaps": [],
-   "itb": 4.1,
-   "dc_season": 46,
-   "dc_last6": 26,
+   "itb": 5.3,
+   "dc_season": 44,
+   "dc_last6": 24,
    "pens1_xi": 4,
    "pens1_sq": 4,
    "pens": [
     "Groß",
-    "Barnes",
+    "Rudoni",
     "Haaland",
     "Barry"
    ],
-   "eur_xi": 5,
-   "bench_out_starts": "34/36",
-   "own_sum": 273.3,
+   "eur_xi": 6,
+   "bench_out_starts": "33/36",
+   "own_sum": 273.0,
    "max_club": 2,
    "fdr13_16": {
-    "13": 35,
-    "14": 29,
+    "13": 34,
+    "14": 28,
     "15": 35,
     "16": 34
    },
@@ -89,7 +145,7 @@
    ],
    "check_exit": "0",
    "warn": [
-    "~ MIDWEEK LOAD: 5/11 starters in Europe - Silva(BOU), Groß(BHA), Tavernier(BOU), Haaland(MCI), N.Jackson(AVL)"
+    "~ MIDWEEK LOAD: 6/11 starters in Europe - Silva(BOU), Groß(BHA), Tavernier(BOU), Mbeumo(MUN), Haaland(MCI), N.Jackson(AVL)"
    ],
    "bb_gate_gw12": [
     [
@@ -98,9 +154,9 @@
      true
     ],
     [
-     "Mbeumo",
+     "Belloumi",
      "a",
-     false
+     true
     ],
     [
      "De Cuyper",
@@ -141,6 +197,62 @@
    "col_xi_A_B_B!": [
     1,
     5,
+    0
+   ],
+   "check_exit": "0",
+   "warn": [
+    "~ MIDWEEK LOAD: 5/11 starters in Europe - Silva(BOU), Groß(BHA), Tavernier(BOU), Haaland(MCI), N.Jackson(AVL)"
+   ],
+   "bb_gate_gw12": [
+    [
+     "Trafford",
+     "a",
+     true
+    ],
+    [
+     "Mbeumo",
+     "a",
+     false
+    ],
+    [
+     "De Cuyper",
+     "a",
+     true
+    ],
+    [
+     "Calafiori",
+     "a",
+     true
+    ]
+   ]
+  },
+  {
+   "state": "PICK_rudoni_barnes",
+   "swaps": [],
+   "itb": 4.1,
+   "dc_season": 46,
+   "dc_last6": 26,
+   "pens1_xi": 4,
+   "pens1_sq": 4,
+   "pens": [
+    "Groß",
+    "Barnes",
+    "Haaland",
+    "Barry"
+   ],
+   "eur_xi": 5,
+   "bench_out_starts": "34/36",
+   "own_sum": 273.3,
+   "max_club": 2,
+   "fdr13_16": {
+    "13": 35,
+    "14": 29,
+    "15": 35,
+    "16": 34
+   },
+   "col_xi_A_B_B!": [
+    1,
+    4,
     0
    ],
    "check_exit": "0",
