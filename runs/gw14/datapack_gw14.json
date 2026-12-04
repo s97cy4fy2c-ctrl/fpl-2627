@@ -1,6 +1,6 @@
 {
  "pulled_at_utc": "2026-12-04T13:52:23.350777+00:00",
- "built_at_utc": "2026-12-04T14:07:53.518780+00:00",
+ "built_at_utc": "2026-12-04T14:27:54.835032+00:00",
  "source": "FPL API via Composio sandbox [live]; set-piece snapshots data/ (27 Nov), run-gw13 (1 Dec), this session (4 Dec)",
  "manager": 50930,
  "next_gw": 14,
@@ -8648,7 +8648,7 @@
    "club": "MCI",
    "pos": "FWD",
    "price": 15.7,
-   "sell_price": 15.7,
+   "sell_price": 15.6,
    "owned_by_us": true,
    "status": "a",
    "chance_next": 100,
@@ -24847,7 +24847,8 @@
   "Players = our 15 + affordable unowned pool top 14 per outfield position (DEF by DefCon points delivered, MID/FWD by xGI/90) + every unowned rising N1 CAUSE + every pen-order change since 27 Nov + named candidates incl. Bench Boost lens GKs. v1 - agent ideas to be added in v2.",
   "v2: every idea from the Reddit, News and Experts agents added, each with its community claim tagged [community, date]. Community claims are hypotheses, not evidence.",
   "Set-piece orders per player: setpieces_27nov_01dec_04dec = (pen, cor, dfk) at each snapshot. Changes since 27 Nov: Barnes NEW pen - -> 1; Wissa NEW 1 -> 2; Osula NEW 2 -> 3; Muniz FUL - -> 1; Gonzalo FUL 1 -> 2; Robinson FUL 2 -> 3; Iwobi FUL 3 -> 4. No change 1 Dec -> 4 Dec.",
-  "Budget for any squad = sum of sell prices of the 15 + bank."
+  "Budget for any squad = sum of sell prices of the 15 + bank.",
+  "v3: Haaland sell_price corrected 15.7 -> 15.6 (bought 15.5 [repo, ledger GW1]). Budget = 95.8 + 4.1 = 99.9. Caught by the blind builder (process error n=48)."
  ],
  "ideas_community": [
   {
