@@ -1,0 +1,1015 @@
+{
+ "built_at_utc": "2026-12-04T14:03:23.775596+00:00",
+ "xi_rule": "Rule X, same for every state: score = season FPL pts/90 x (1 + 0.15 x (3 - FDR_g)); a player who started neither GW12 nor GW13 is benched if the formation allows; 1 GK, >=3 DEF, >=2 MID, >=1 FWD; best scores fill.",
+ "states": [
+  {
+   "state": "HOLD",
+   "swaps": [],
+   "itb": 4.1,
+   "legal_budget": true,
+   "max_club": 2,
+   "xi14": [
+    "Trafford",
+    "De Cuyper",
+    "Tavernier",
+    "Groß",
+    "N.Jackson",
+    "Calafiori",
+    "Silva",
+    "Barnes",
+    "Barry",
+    "Haaland",
+    "Hall"
+   ],
+   "bench14": [
+    "Leno",
+    "Mbeumo",
+    "Belloumi",
+    "Van Hecke"
+   ],
+   "pens1_xi": 4,
+   "dc_season_xi": 38,
+   "dc_l6_xi": 20,
+   "xgi90_l6_xi": 4.74,
+   "own_sum_xi": 350.8,
+   "corr_def_units_xi": {},
+   "eur_xi": 7,
+   "bench_out_starts": "35/39",
+   "bb_gate": [
+    [
+     "Leno",
+     "a",
+     true
+    ],
+    [
+     "Mbeumo",
+     "a",
+     false
+    ],
+    [
+     "Belloumi",
+     "a",
+     true
+    ],
+    [
+     "Van Hecke",
+     "a",
+     true
+    ]
+   ],
+   "bb_pass": false,
+   "bench14_fdr": [
+    3,
+    2,
+    4,
+    4
+   ],
+   "bench14_xgi90_l6": 1.16,
+   "bench14_dcp_l6": 4,
+   "sq15_fdr14": 38,
+   "sq15_xgi90_l6": 5.9,
+   "sq15_dcp_l6": 24,
+   "eur_xi15": 6,
+   "pens1_sq": 4,
+   "fdr_xi": {
+    "14": 25,
+    "15": 33,
+    "16": 29,
+    "17": 33
+   },
+   "fdr_xi_14_17": 120,
+   "fdr_xi_15_19": {
+    "15": 33,
+    "16": 29,
+    "17": 33,
+    "18": 32,
+    "19": 34
+   },
+   "squad": [
+    "Leno",
+    "Hall",
+    "Van Hecke",
+    "Silva",
+    "Belloumi",
+    "Tavernier",
+    "Barnes",
+    "Groß",
+    "Haaland",
+    "N.Jackson",
+    "Barry",
+    "Trafford",
+    "Calafiori",
+    "Mbeumo",
+    "De Cuyper"
+   ]
+  },
+  {
+   "state": "A_McGinn_Hill",
+   "swaps": [
+    [
+     "Mbeumo",
+     "McGinn"
+    ],
+    [
+     "Calafiori",
+     "Hill"
+    ]
+   ],
+   "itb": 6.2,
+   "legal_budget": true,
+   "max_club": 3,
+   "xi14": [
+    "Trafford",
+    "De Cuyper",
+    "Tavernier",
+    "Groß",
+    "N.Jackson",
+    "Hill",
+    "Silva",
+    "Barnes",
+    "Barry",
+    "Haaland",
+    "Hall"
+   ],
+   "bench14": [
+    "Leno",
+    "McGinn",
+    "Belloumi",
+    "Van Hecke"
+   ],
+   "pens1_xi": 4,
+   "dc_season_xi": 56,
+   "dc_l6_xi": 30,
+   "xgi90_l6_xi": 4.62,
+   "own_sum_xi": 315.4,
+   "corr_def_units_xi": {
+    "BOU": 2
+   },
+   "eur_xi": 7,
+   "bench_out_starts": "35/39",
+   "bb_gate": [
+    [
+     "Leno",
+     "a",
+     true
+    ],
+    [
+     "McGinn",
+     "a",
+     true
+    ],
+    [
+     "Belloumi",
+     "a",
+     true
+    ],
+    [
+     "Van Hecke",
+     "a",
+     true
+    ]
+   ],
+   "bb_pass": true,
+   "bench14_fdr": [
+    3,
+    2,
+    4,
+    4
+   ],
+   "bench14_xgi90_l6": 1.43,
+   "bench14_dcp_l6": 4,
+   "sq15_fdr14": 37,
+   "sq15_xgi90_l6": 6.05,
+   "sq15_dcp_l6": 34,
+   "eur_xi15": 6,
+   "pens1_sq": 5,
+   "fdr_xi": {
+    "14": 24,
+    "15": 32,
+    "16": 28,
+    "17": 34
+   },
+   "fdr_xi_14_17": 118,
+   "fdr_xi_15_19": {
+    "15": 32,
+    "16": 28,
+    "17": 34,
+    "18": 31,
+    "19": 35
+   },
+   "squad": [
+    "Leno",
+    "Hall",
+    "Van Hecke",
+    "Silva",
+    "Belloumi",
+    "Tavernier",
+    "Barnes",
+    "Groß",
+    "Haaland",
+    "N.Jackson",
+    "Barry",
+    "Trafford",
+    "Hill",
+    "McGinn",
+    "De Cuyper"
+   ]
+  },
+  {
+   "state": "G_McGinn_Branth",
+   "swaps": [
+    [
+     "Mbeumo",
+     "McGinn"
+    ],
+    [
+     "Calafiori",
+     "Branthwaite"
+    ]
+   ],
+   "itb": 6.5,
+   "legal_budget": true,
+   "max_club": 2,
+   "xi14": [
+    "Trafford",
+    "De Cuyper",
+    "Tavernier",
+    "Groß",
+    "N.Jackson",
+    "Silva",
+    "Hall",
+    "Barnes",
+    "Barry",
+    "Haaland",
+    "Branthwaite"
+   ],
+   "bench14": [
+    "Leno",
+    "McGinn",
+    "Belloumi",
+    "Van Hecke"
+   ],
+   "pens1_xi": 4,
+   "dc_season_xi": 54,
+   "dc_l6_xi": 28,
+   "xgi90_l6_xi": 4.7,
+   "own_sum_xi": 309.5,
+   "corr_def_units_xi": {},
+   "eur_xi": 6,
+   "bench_out_starts": "35/39",
+   "bb_gate": [
+    [
+     "Leno",
+     "a",
+     true
+    ],
+    [
+     "McGinn",
+     "a",
+     true
+    ],
+    [
+     "Belloumi",
+     "a",
+     true
+    ],
+    [
+     "Van Hecke",
+     "a",
+     true
+    ]
+   ],
+   "bb_pass": true,
+   "bench14_fdr": [
+    3,
+    2,
+    4,
+    4
+   ],
+   "bench14_xgi90_l6": 1.43,
+   "bench14_dcp_l6": 4,
+   "sq15_fdr14": 37,
+   "sq15_xgi90_l6": 6.13,
+   "sq15_dcp_l6": 32,
+   "eur_xi15": 6,
+   "pens1_sq": 5,
+   "fdr_xi": {
+    "14": 24,
+    "15": 32,
+    "16": 28,
+    "17": 33
+   },
+   "fdr_xi_14_17": 117,
+   "fdr_xi_15_19": {
+    "15": 32,
+    "16": 28,
+    "17": 33,
+    "18": 32,
+    "19": 35
+   },
+   "squad": [
+    "Leno",
+    "Hall",
+    "Van Hecke",
+    "Silva",
+    "Belloumi",
+    "Tavernier",
+    "Barnes",
+    "Groß",
+    "Haaland",
+    "N.Jackson",
+    "Barry",
+    "Trafford",
+    "Branthwaite",
+    "McGinn",
+    "De Cuyper"
+   ]
+  },
+  {
+   "state": "B_Bruno_Branth",
+   "swaps": [
+    [
+     "Mbeumo",
+     "B.Fernandes"
+    ],
+    [
+     "Calafiori",
+     "Branthwaite"
+    ]
+   ],
+   "itb": 0.4,
+   "legal_budget": true,
+   "max_club": 2,
+   "xi14": [
+    "Trafford",
+    "De Cuyper",
+    "Tavernier",
+    "Groß",
+    "N.Jackson",
+    "Silva",
+    "Hall",
+    "Barnes",
+    "Barry",
+    "Haaland",
+    "Branthwaite"
+   ],
+   "bench14": [
+    "Leno",
+    "B.Fernandes",
+    "Belloumi",
+    "Van Hecke"
+   ],
+   "pens1_xi": 4,
+   "dc_season_xi": 54,
+   "dc_l6_xi": 28,
+   "xgi90_l6_xi": 4.7,
+   "own_sum_xi": 309.5,
+   "corr_def_units_xi": {},
+   "eur_xi": 6,
+   "bench_out_starts": "36/39",
+   "bb_gate": [
+    [
+     "Leno",
+     "a",
+     true
+    ],
+    [
+     "B.Fernandes",
+     "a",
+     true
+    ],
+    [
+     "Belloumi",
+     "a",
+     true
+    ],
+    [
+     "Van Hecke",
+     "a",
+     true
+    ]
+   ],
+   "bb_pass": true,
+   "bench14_fdr": [
+    3,
+    2,
+    4,
+    4
+   ],
+   "bench14_xgi90_l6": 1.29,
+   "bench14_dcp_l6": 6,
+   "sq15_fdr14": 37,
+   "sq15_xgi90_l6": 5.99,
+   "sq15_dcp_l6": 34,
+   "eur_xi15": 6,
+   "pens1_sq": 5,
+   "fdr_xi": {
+    "14": 24,
+    "15": 32,
+    "16": 28,
+    "17": 33
+   },
+   "fdr_xi_14_17": 117,
+   "fdr_xi_15_19": {
+    "15": 32,
+    "16": 28,
+    "17": 33,
+    "18": 31,
+    "19": 35
+   },
+   "squad": [
+    "Leno",
+    "Hall",
+    "Van Hecke",
+    "Silva",
+    "Belloumi",
+    "Tavernier",
+    "Barnes",
+    "Groß",
+    "Haaland",
+    "N.Jackson",
+    "Barry",
+    "Trafford",
+    "Branthwaite",
+    "B.Fernandes",
+    "De Cuyper"
+   ]
+  },
+  {
+   "state": "C_McGinn_Hill_Elvedi",
+   "swaps": [
+    [
+     "Mbeumo",
+     "McGinn"
+    ],
+    [
+     "Calafiori",
+     "Hill"
+    ],
+    [
+     "Van Hecke",
+     "Elvedi"
+    ]
+   ],
+   "itb": 6.8,
+   "legal_budget": true,
+   "max_club": 3,
+   "xi14": [
+    "Trafford",
+    "De Cuyper",
+    "Tavernier",
+    "Groß",
+    "N.Jackson",
+    "Hill",
+    "Silva",
+    "Barnes",
+    "Barry",
+    "Haaland",
+    "Hall"
+   ],
+   "bench14": [
+    "Leno",
+    "McGinn",
+    "Belloumi",
+    "Elvedi"
+   ],
+   "pens1_xi": 4,
+   "dc_season_xi": 56,
+   "dc_l6_xi": 30,
+   "xgi90_l6_xi": 4.62,
+   "own_sum_xi": 315.4,
+   "corr_def_units_xi": {
+    "BOU": 2
+   },
+   "eur_xi": 7,
+   "bench_out_starts": "32/39",
+   "bb_gate": [
+    [
+     "Leno",
+     "a",
+     true
+    ],
+    [
+     "McGinn",
+     "a",
+     true
+    ],
+    [
+     "Belloumi",
+     "a",
+     true
+    ],
+    [
+     "Elvedi",
+     "a",
+     true
+    ]
+   ],
+   "bb_pass": true,
+   "bench14_fdr": [
+    3,
+    2,
+    4,
+    2
+   ],
+   "bench14_xgi90_l6": 1.28,
+   "bench14_dcp_l6": 10,
+   "sq15_fdr14": 35,
+   "sq15_xgi90_l6": 5.9,
+   "sq15_dcp_l6": 40,
+   "eur_xi15": 7,
+   "pens1_sq": 5,
+   "fdr_xi": {
+    "14": 24,
+    "15": 35,
+    "16": 26,
+    "17": 34
+   },
+   "fdr_xi_14_17": 119,
+   "fdr_xi_15_19": {
+    "15": 35,
+    "16": 26,
+    "17": 34,
+    "18": 30,
+    "19": 35
+   },
+   "squad": [
+    "Leno",
+    "Hall",
+    "Elvedi",
+    "Silva",
+    "Belloumi",
+    "Tavernier",
+    "Barnes",
+    "Groß",
+    "Haaland",
+    "N.Jackson",
+    "Barry",
+    "Trafford",
+    "Hill",
+    "McGinn",
+    "De Cuyper"
+   ]
+  },
+  {
+   "state": "I_McGinn_Hill_Branth",
+   "swaps": [
+    [
+     "Mbeumo",
+     "McGinn"
+    ],
+    [
+     "Calafiori",
+     "Hill"
+    ],
+    [
+     "Van Hecke",
+     "Branthwaite"
+    ]
+   ],
+   "itb": 5.8,
+   "legal_budget": true,
+   "max_club": 3,
+   "xi14": [
+    "Trafford",
+    "De Cuyper",
+    "Tavernier",
+    "Groß",
+    "N.Jackson",
+    "Hill",
+    "Silva",
+    "Barnes",
+    "Barry",
+    "Haaland",
+    "Hall"
+   ],
+   "bench14": [
+    "Leno",
+    "Branthwaite",
+    "McGinn",
+    "Belloumi"
+   ],
+   "pens1_xi": 4,
+   "dc_season_xi": 56,
+   "dc_l6_xi": 30,
+   "xgi90_l6_xi": 4.62,
+   "own_sum_xi": 315.4,
+   "corr_def_units_xi": {
+    "BOU": 2
+   },
+   "eur_xi": 7,
+   "bench_out_starts": "34/39",
+   "bb_gate": [
+    [
+     "Leno",
+     "a",
+     true
+    ],
+    [
+     "Branthwaite",
+     "a",
+     true
+    ],
+    [
+     "McGinn",
+     "a",
+     true
+    ],
+    [
+     "Belloumi",
+     "a",
+     true
+    ]
+   ],
+   "bb_pass": true,
+   "bench14_fdr": [
+    3,
+    2,
+    2,
+    4
+   ],
+   "bench14_xgi90_l6": 1.32,
+   "bench14_dcp_l6": 10,
+   "sq15_fdr14": 35,
+   "sq15_xgi90_l6": 5.94,
+   "sq15_dcp_l6": 40,
+   "eur_xi15": 6,
+   "pens1_sq": 5,
+   "fdr_xi": {
+    "14": 24,
+    "15": 34,
+    "16": 26,
+    "17": 33
+   },
+   "fdr_xi_14_17": 117,
+   "fdr_xi_15_19": {
+    "15": 34,
+    "16": 26,
+    "17": 33,
+    "18": 30,
+    "19": 35
+   },
+   "squad": [
+    "Leno",
+    "Hall",
+    "Branthwaite",
+    "Silva",
+    "Belloumi",
+    "Tavernier",
+    "Barnes",
+    "Groß",
+    "Haaland",
+    "N.Jackson",
+    "Barry",
+    "Trafford",
+    "Hill",
+    "McGinn",
+    "De Cuyper"
+   ]
+  },
+  {
+   "state": "K_McGinn_Branth_Elvedi",
+   "swaps": [
+    [
+     "Mbeumo",
+     "McGinn"
+    ],
+    [
+     "Calafiori",
+     "Branthwaite"
+    ],
+    [
+     "Van Hecke",
+     "Elvedi"
+    ]
+   ],
+   "itb": 7.1,
+   "legal_budget": true,
+   "max_club": 2,
+   "xi14": [
+    "Trafford",
+    "De Cuyper",
+    "Tavernier",
+    "Groß",
+    "N.Jackson",
+    "Silva",
+    "Hall",
+    "Barnes",
+    "Barry",
+    "Haaland",
+    "Branthwaite"
+   ],
+   "bench14": [
+    "Leno",
+    "McGinn",
+    "Belloumi",
+    "Elvedi"
+   ],
+   "pens1_xi": 4,
+   "dc_season_xi": 54,
+   "dc_l6_xi": 28,
+   "xgi90_l6_xi": 4.7,
+   "own_sum_xi": 309.5,
+   "corr_def_units_xi": {},
+   "eur_xi": 6,
+   "bench_out_starts": "32/39",
+   "bb_gate": [
+    [
+     "Leno",
+     "a",
+     true
+    ],
+    [
+     "McGinn",
+     "a",
+     true
+    ],
+    [
+     "Belloumi",
+     "a",
+     true
+    ],
+    [
+     "Elvedi",
+     "a",
+     true
+    ]
+   ],
+   "bb_pass": true,
+   "bench14_fdr": [
+    3,
+    2,
+    4,
+    2
+   ],
+   "bench14_xgi90_l6": 1.28,
+   "bench14_dcp_l6": 10,
+   "sq15_fdr14": 35,
+   "sq15_xgi90_l6": 5.98,
+   "sq15_dcp_l6": 38,
+   "eur_xi15": 6,
+   "pens1_sq": 5,
+   "fdr_xi": {
+    "14": 24,
+    "15": 34,
+    "16": 26,
+    "17": 33
+   },
+   "fdr_xi_14_17": 117,
+   "fdr_xi_15_19": {
+    "15": 34,
+    "16": 26,
+    "17": 33,
+    "18": 32,
+    "19": 35
+   },
+   "squad": [
+    "Leno",
+    "Hall",
+    "Elvedi",
+    "Silva",
+    "Belloumi",
+    "Tavernier",
+    "Barnes",
+    "Groß",
+    "Haaland",
+    "N.Jackson",
+    "Barry",
+    "Trafford",
+    "Branthwaite",
+    "McGinn",
+    "De Cuyper"
+   ]
+  },
+  {
+   "state": "K2_Bruno_Branth_Elvedi",
+   "swaps": [
+    [
+     "Mbeumo",
+     "B.Fernandes"
+    ],
+    [
+     "Calafiori",
+     "Branthwaite"
+    ],
+    [
+     "Van Hecke",
+     "Elvedi"
+    ]
+   ],
+   "itb": 1.0,
+   "legal_budget": true,
+   "max_club": 2,
+   "xi14": [
+    "Trafford",
+    "De Cuyper",
+    "Tavernier",
+    "Groß",
+    "N.Jackson",
+    "Silva",
+    "Hall",
+    "Barnes",
+    "Barry",
+    "Haaland",
+    "Branthwaite"
+   ],
+   "bench14": [
+    "Leno",
+    "B.Fernandes",
+    "Belloumi",
+    "Elvedi"
+   ],
+   "pens1_xi": 4,
+   "dc_season_xi": 54,
+   "dc_l6_xi": 28,
+   "xgi90_l6_xi": 4.7,
+   "own_sum_xi": 309.5,
+   "corr_def_units_xi": {},
+   "eur_xi": 6,
+   "bench_out_starts": "33/39",
+   "bb_gate": [
+    [
+     "Leno",
+     "a",
+     true
+    ],
+    [
+     "B.Fernandes",
+     "a",
+     true
+    ],
+    [
+     "Belloumi",
+     "a",
+     true
+    ],
+    [
+     "Elvedi",
+     "a",
+     true
+    ]
+   ],
+   "bb_pass": true,
+   "bench14_fdr": [
+    3,
+    2,
+    4,
+    2
+   ],
+   "bench14_xgi90_l6": 1.14,
+   "bench14_dcp_l6": 12,
+   "sq15_fdr14": 35,
+   "sq15_xgi90_l6": 5.84,
+   "sq15_dcp_l6": 40,
+   "eur_xi15": 6,
+   "pens1_sq": 5,
+   "fdr_xi": {
+    "14": 24,
+    "15": 34,
+    "16": 26,
+    "17": 33
+   },
+   "fdr_xi_14_17": 117,
+   "fdr_xi_15_19": {
+    "15": 34,
+    "16": 26,
+    "17": 33,
+    "18": 30,
+    "19": 35
+   },
+   "squad": [
+    "Leno",
+    "Hall",
+    "Elvedi",
+    "Silva",
+    "Belloumi",
+    "Tavernier",
+    "Barnes",
+    "Groß",
+    "Haaland",
+    "N.Jackson",
+    "Barry",
+    "Trafford",
+    "Branthwaite",
+    "B.Fernandes",
+    "De Cuyper"
+   ]
+  },
+  {
+   "state": "L_McGinn_Branth_Leno-Verb",
+   "swaps": [
+    [
+     "Mbeumo",
+     "McGinn"
+    ],
+    [
+     "Calafiori",
+     "Branthwaite"
+    ],
+    [
+     "Leno",
+     "Verbruggen"
+    ]
+   ],
+   "itb": 6.2,
+   "legal_budget": true,
+   "max_club": 3,
+   "xi14": [
+    "Verbruggen",
+    "De Cuyper",
+    "Tavernier",
+    "Groß",
+    "N.Jackson",
+    "Silva",
+    "Hall",
+    "Barnes",
+    "Barry",
+    "Haaland",
+    "Branthwaite"
+   ],
+   "bench14": [
+    "Trafford",
+    "McGinn",
+    "Belloumi",
+    "Van Hecke"
+   ],
+   "pens1_xi": 4,
+   "dc_season_xi": 54,
+   "dc_l6_xi": 28,
+   "xgi90_l6_xi": 4.7,
+   "own_sum_xi": 325.1,
+   "corr_def_units_xi": {
+    "BHA": 2
+   },
+   "eur_xi": 7,
+   "bench_out_starts": "35/39",
+   "bb_gate": [
+    [
+     "Trafford",
+     "a",
+     true
+    ],
+    [
+     "McGinn",
+     "a",
+     true
+    ],
+    [
+     "Belloumi",
+     "a",
+     true
+    ],
+    [
+     "Van Hecke",
+     "a",
+     true
+    ]
+   ],
+   "bb_pass": true,
+   "bench14_fdr": [
+    2,
+    2,
+    4,
+    4
+   ],
+   "bench14_xgi90_l6": 1.43,
+   "bench14_dcp_l6": 4,
+   "sq15_fdr14": 36,
+   "sq15_xgi90_l6": 6.13,
+   "sq15_dcp_l6": 32,
+   "eur_xi15": 7,
+   "pens1_sq": 5,
+   "fdr_xi": {
+    "14": 24,
+    "15": 31,
+    "16": 28,
+    "17": 33
+   },
+   "fdr_xi_14_17": 116,
+   "fdr_xi_15_19": {
+    "15": 31,
+    "16": 28,
+    "17": 33,
+    "18": 32,
+    "19": 35
+   },
+   "squad": [
+    "Verbruggen",
+    "Hall",
+    "Van Hecke",
+    "Silva",
+    "Belloumi",
+    "Tavernier",
+    "Barnes",
+    "Groß",
+    "Haaland",
+    "N.Jackson",
+    "Barry",
+    "Trafford",
+    "Branthwaite",
+    "McGinn",
+    "De Cuyper"
+   ]
+  }
+ ]
+}
