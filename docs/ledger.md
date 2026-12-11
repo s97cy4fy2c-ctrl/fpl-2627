@@ -649,3 +649,97 @@ Still pending: `build.py`'s DefCon column reads the 2025/26 archive, not this se
 Code defects, open: `check_squad.py` budget uses now_cost v 100.0, not sell + bank. `n1.py` returns CAUSE on a zero base. `resolve_names.py` splits "B." so B.Fernandes fails. `collisions.py` rounds the median. **New:** `n1.py`'s minutes test has no single-match outlier rule; it read Mbeumo as ROLE from one red-card sub.
 
 Open doctrine challenges for ruling: a combining rule for scorecard axes; Bench Boost target as 15-man FDR; which N1 rate "paid-for xGI" means; N1 minimum change and earlier-window length; an outlier rule for N1's minutes test; whether the armband lock follows the ledger or the API record.
+
+## 1 Dec 2026 - GW13 ruling (pre-deadline line)
+
+*Copied verbatim from `runs/gw13/ledger_gw13_ruling_line.md` on branch `run-gw13` (9baa4df) on 11 Dec 2026. It was written before the GW13 deadline but never reached main (n=46).*
+
+**GW13 - RULED 1 Dec 2026, ~18:14 UTC, from the manager's Pick Team screenshot. Deadline 18:30 UTC [live].** Rudoni -> Barnes, 1 FT, no hit. FTs 3 (derived: 3 at GW12, 1 used, +1; cap 5 [live]; manager to confirm), 2 left. Bank 4.1 (derived).
+- XI 3-4-3: Leno; Hall, Van Hecke, Silva; Groß, Tavernier, Barnes, Belloumi; Haaland (C), N.Jackson (VC), Barry. Bench recommended: Trafford; Mbeumo, De Cuyper, Calafiori. Screenshot showed Calafiori, Mbeumo, De Cuyper; manager told to reorder. Verify from event/13/picks/.
+- Armband: Haaland. **Armband lock (doctrine s1, ruled 20 Nov) repealed by the manager, 1 Dec: the captain is the best choice each week.** Reason line: Haaland 0.79 v Jackson 0.52 xGI/90, pen 1 v pen 3, 75.9% owned and GW12's most-captained [live].
+- Cause: Rudoni N1 xGI CAUSE falling, 0.68 -> 0.26; 0.52 -> 0.23 without the largest match [live]. Barnes: set-piece change, pen order 1 since the 27 Nov snapshot [live]; scored the GW12 penalty [community, 29 Nov].
+- Pick changed after the prosecutor upheld charges 1 and 2 against Mbeumo -> Barnes.
+- Gut call (manager): Belloumi over Mbeumo. Logged `gut`.
+- Risk dial: neutral (manager).
+- Post-mortem, rejections, process errors and the plan amendment follow in the post-deadline commit to main.
+
+## 11 Dec 2026 - GW13 and GW14 record (backlog commit)
+
+All points [live, 11 Dec 2026 ~22:00 UTC] from `entry/50930/event/{13,14}/picks/`, `event/14/live/`, `element-summary/` history, `entry/50930/history/` and `transfers/`.
+
+### GW13 - as played
+
+Verified against `event/13/picks/` [live]. It matches the 1 Dec ruling. Bench order as played: Trafford, Calafiori, Mbeumo, De Cuyper. No chip. 57 pts v average 43. Bench 10. OR 122,592 -> 88,399. Bank 4.1.
+
+### GW13 post-mortem (doctrine s6)
+
+- **Rudoni -> Barnes.** Barnes 15 v Rudoni 10: +5. Cause on both sides (N1 sell cause, pen-order buy cause). Correct call, good outcome.
+- **Captain Haaland.** 8, so 16. Vice N.Jackson 2. Haaland was GW13's most-captained [live]. Correct call.
+- **Gut: Belloumi over Mbeumo.** Belloumi 2 (XI) v Mbeumo 4 (bench): -2. Logged `gut`. Grade at GW19 with the other gut calls.
+- **Leno over Trafford.** 1 v 1. Neutral.
+- Rejected options, GW13 points, record only: Hold (keep Rudoni) 10 v Barnes 15. Mbeumo -> Barnes: keeps Rudoni 10, loses Mbeumo 4. Mbeumo -> Gibbs-White: Gibbs-White 8. Rudoni -> McGinn: McGinn 2 v Barnes 15. Barry -> Evanilson: Evanilson 2 v Barry 5. Blind builder Mbeumo -> B.Fernandes: Fernandes 1. Jackson captain: 2 v 8.
+
+### GW14 - as played (no ruling line was written; n=50)
+
+Verified against `event/14/picks/` and `transfers/` [live].
+- **Transfers, 4 Dec 17:19 UTC.** Mbeumo (sold 7.7) -> Wirtz (7.8), **`gut`**. Van Hecke (sold 5.1) -> Muharemović (5.3). 2 of 3 FTs, no hit. Bank 3.8.
+- **Chip: Bench Boost** (played 5 Dec 09:06 UTC [live]).
+- **XI 3-4-3:** Trafford; Hall, Muharemović, Silva; Belloumi, Tavernier, Barnes, Wirtz; Haaland, N.Jackson, Barry. Bench: Leno, Calafiori, Groß, De Cuyper.
+- **Captain Wirtz, vice Haaland.** The review recommended Barnes. **The armband change has no ruling line and no recorded reason (n=52).**
+- The review pick was Mbeumo -> McGinn and Van Hecke -> Muharemović (scorecard v2, `run-gw14` 6af336b). The manager took Wirtz in McGinn's place as his gut call.
+- 52 pts v average 48. Bench 0 (Bench Boost). OR 88,399 -> 95,693.
+
+### GW14 post-mortem (doctrine s6)
+
+- **Mbeumo -> Wirtz (`gut`).** Wirtz 2. McGinn (review pick) 2. B.Fernandes (builder pick) 16. Mbeumo (hold) 2. One week: level with the pick and with Hold, -14 v the builder. Process: a gut call is allowed under the proposed gut slot (still for ruling). The process error is the missing ruling line (n=50), not the choice. Grade with the gut calls at GW19.
+- **Van Hecke -> Muharemović.** Muharemović 4 v Van Hecke 2 (+2) v Elvedi 8 (-4). Elvedi was dropped from v1 after the prosecutor showed his N1 CAUSE was an artifact (n=49). Correct call, bad outcome against Elvedi. Not a mistake.
+- **Captain Wirtz.** Wirtz 2, so 4. Barnes (recommended) 2: level. Haaland 6: -4. Haaland was GW14's most-captained [live], so the field gained 4 on us here. Bad process (no ruling line), neutral outcome v the recommendation. Still a mistake (s6: bad process).
+- **Bench Boost value.** The bench four scored 13: Leno 2, Calafiori 2, Groß 3, De Cuyper 6. All eleven starters played, so no autosub would have fired without the chip. The chip gained exactly 13.
+- **The gate, checked honestly.** The rule tests "all four bench players ... started both previous league games". On the bench as set in the app, Calafiori failed it: 0 minutes in GW13 [live]. The scorecard checked the gate on its own XI-rule bench (Leno, Hall, McGinn, Belloumi), which passed. So the chip was played on a bench that failed the gate as written (new n=55; extends n=54).
+- **Belloumi.** He passed the gate (started GW12 and GW13) but did not start GW14: a substitute appearance, 26 minutes, 7 pts [live]. A gate on "started the last two" cannot see the next selection. One non-start is a look. Two straight is a role cause.
+- **Rejected options, GW14 points, record only** (Bench Boost week, so all 15 count; captain held equal):
+  - Hold (keep Mbeumo, Van Hecke): 4 v 6. -2.
+  - M1 Mbeumo -> McGinn only: McGinn 2 + Van Hecke 2 v Wirtz 2 + Muharemović 4. -2.
+  - M2 review pick (McGinn + Muharemović): level.
+  - M2b B.Fernandes + Muharemović: +14.
+  - M2d McGinn + Elvedi: +4.
+  - M2e McGinn + Hill (1): -3.
+  - K v1 McGinn + Branthwaite (6) for Calafiori + Elvedi: +8.
+  - Builder D2 B.Fernandes + Elvedi for Calafiori + Hill for Van Hecke: +17.
+  - Prosecutor P Wirtz only: -2.
+  - Captain Barnes: 0. Captain Haaland: +4.
+
+### Benchmarks (doctrine s6)
+
+| GW | Actual | Frozen GW1 XI | Template XI | GW avg |
+|---|---|---|---|---|
+| 11 | 45 | 18 | 28 | 35 |
+| 12 | 50 | 34 | 41 | 46 |
+| 13 | 57 | 47 | 35 | 43 |
+| 14 | 52 | 51 | 46 | 48 |
+| **GW11-14** | **204** | **150** | **150** | |
+
+- Recomputed live on 11 Dec: frozen GW12 34, GW13 47; template GW12 41, GW13 35, GW14 46. Most-captained: Haaland each week [live]. GW11 is from the 27 Nov entry [repo].
+- GW14 frozen XI: Verbruggen 9, Gabriel 10, Shaw 1, Tarkowski 0, B.Fernandes 16, Ndiaye 1, E.Le Fée 0, Tzolis 0, Ampadu 2, Haaland (C) 6, João Pedro 0 = 51 [live].
+- GW14 template XI: Haaland (C), De Cuyper, Groß, Rogers, Raya, Calafiori, Tavernier, N.Jackson, Evanilson, Wirtz, Gabriel = 46 [live].
+- Said plainly: GW14 actual without the chip was 39, below frozen 51. Over GW11-14 actual leads both by 54. "Fewer transfers" does not fire.
+
+### Process errors - updated 11 Dec 2026
+
+- **n=42, prosecutor.** The Hold comparator benched Mbeumo, inflating the pick's edge (1 Dec).
+- **n=43, manager.** The Reddit agent ran alongside a 227-call bulk pull. Its first pass was lost to 429 (1 Dec).
+- **n=44, self.** The blind builder launched before ideas landed. Its datapack lacked Barnes and the set-piece before/after (1 Dec).
+- **n=45, self.** Sandbox restart ~18:14 UTC on 1 Dec. No loss, thanks to checkpoints.
+- **n=46, self.** The post-deadline GW13 commit was never made. Main went stale.
+- **n=47, self.** Sheet writes for GW11-13 were never made.
+- **n=48, blind builder.** Datapack Haaland sell price 15.7 v 15.6.
+- **n=49, prosecutor.** The v1 GW14 pick sold Calafiori with no cause and bought Elvedi on an N1 artifact.
+- **n=50, self.** No GW14 ruling line. The manager acted in the app without "confirmed"; the session waited.
+- **n=51, self.** The GW14 post-deadline commit was never made (n=46 repeat).
+- **n=52, manager.** GW14 captain changed to Wirtz with no ruling line or reason.
+- **n=53, self.** "Wirtz out (form)" overstated a 0.015 N1 miss. Conceded only when the manager pushed.
+- **n=54, self.** The Bench Boost gate result depended on an unnamed XI rule. Mine and the builder's differed.
+- **n=55, self (11 Dec).** The Bench Boost was played on a bench that failed the gate as written. Calafiori, on the app bench, had 0 minutes in GW13 [live]. The gate was only checked on the scorecard's XI-rule bench. Cost: none (+13). Fix: the gate wording ruling (for ruling).
+- **n=56, Reddit agent (11 Dec).** Ran 14 Reddit fetches against a ~12-call cap. No 429, no data loss. Self-reported by the agent.
+
+Fixes this session: ruling lines go to `run-gw15` the moment the manager rules or acts, and an UNCONFIRMED line at deadline - 15 min. The backlog commit no longer waits for the next ruling.

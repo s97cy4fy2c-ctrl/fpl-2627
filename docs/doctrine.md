@@ -20,9 +20,12 @@ given who else owns him."
 - **Differentials must be paid for** — low ownership *plus* a route to a haul:
   penalties, xGI >= 0.34 per 90 measured by N1 (s2), or proven DefCon delivery.
   Merely unpopular is a leak.
-- **Armband lock.** The armband stays at the last recorded call. A change needs a
-  named cause (availability or confirmed news) and a one-line reason written before
-  the deadline. Ruled 20 Nov 2026.
+- **Captain: best choice every week - armband lock REPEALED 1 Dec 2026.** Pick the
+  captain fresh each gameweek, in EO terms, with a one-line reason written before the
+  deadline. The lock (ruled 20 Nov 2026) is repealed by the manager. The record line
+  is still required (s7). Was: "The armband stays at the last recorded call. A change
+  needs a named cause (availability or confirmed news) and a one-line reason written
+  before the deadline."
 
 ## 2. Reading the numbers without being fooled
 
@@ -245,3 +248,16 @@ the pair when each beats his alternative on fixture-adjusted xGC. Log the reason
 
 Why: the bar lost all three times it fired (De Cuyper 36 v Shaw 11; Kadıoğlu 6 v 0,
 then 9 v 3), and the three Kadıoğlu overrides gained 15 [live, GW10 review].
+
+---
+
+## 11. Planning and transfer reasoning - RULED 1-4 Dec 2026
+
+Standing rules stated by the manager. Committed 11 Dec 2026 (they lived only in session notes until then).
+
+- **Upside first.** Forward planning asks "what are the most positive moves we can make?", not "how do we best guard against the negatives?". Ruled 1 Dec 2026.
+- **A sell cause is not a buy case.** The incoming player needs his own cause (role, set piece, N1 CAUSE) or a clear scorecard win over Hold. Ruled 4 Dec 2026, after n=39.
+- **Hold on its own best XI.** Score Hold and every candidate with the same XI rule, each on its own best XI. Never against a Hold XI that assumes the move's premise. Ruled 4 Dec 2026, after n=42.
+- **Two straight non-starts is a role cause.** Don't sell on one bad week. Ruled 4 Dec 2026.
+- **Check eye-test objections against the data.** Don't dismiss them. Ruled 4 Dec 2026.
+- **Overrides are written.** If the blind builder or the prosecutor disagrees with the pick, say in writing why it is overridden, or change the pick. Ruled 4 Dec 2026.
