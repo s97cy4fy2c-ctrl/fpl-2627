@@ -1,7 +1,7 @@
 {
  "built_at_utc": "2026-12-11T22:23:20Z",
- "version": "v1 (pre-builder, pre-prosecutor)",
- "provisional_pick": "HOLD (bank FT to 3); captain Haaland, vice Barnes; Free Hit kept for GW19",
+ "version": "v2 (after builder and prosecutor, 11 Dec ~22:40 UTC)",
+ "provisional_pick": "HOLD, bank FT (3 FTs at GW16). Free Hit kept for GW19. XI 3-4-3 Trafford; De Cuyper, Calafiori, Hall; Barnes, Belloumi, Wirtz, Gross; N.Jackson, Haaland, Barry. Bench Leno; Tavernier, Muharemovic, Silva. C Haaland, VC Barnes. Gut candidate: Leno->Verbruggen.",
  "xi_rule": "score = season FPL pts/90 x (1 + 0.15 x (3 - FDR_g)); a player who started neither of the last two league games (GW13, GW14) is benched if the formation allows; legal shape 1 GK, 3-5 DEF, 2-5 MID, 1-3 FWD; best scores fill. The sum of rule scores is a SCREEN; it never decides (doctrine s2). Blank = 0.",
  "screen_note": "screen = sum of XI-rule scores GW15-18, captain excluded. A screen, never a decider.",
  "states": {
@@ -772,6 +772,251 @@
     "B": 5,
     "B!": 1
    }
+  },
+  "S12_Silva-Vuskovic": {
+   "itb": 3.5,
+   "legal": true,
+   "screen": 273.1,
+   "dc_xi": 28,
+   "pens1_xi": 3,
+   "corr_def": {
+    "BHA": 2
+   },
+   "eur_xi": 7,
+   "own_xi": 357.0,
+   "coll_xi": {
+    "A": 0,
+    "B": 3,
+    "B!": 1
+   },
+   "max_club": 3,
+   "xi15": [
+    "Trafford",
+    "De Cuyper",
+    "Vuskovic",
+    "Calafiori",
+    "Hall",
+    "Barnes",
+    "Belloumi",
+    "Wirtz",
+    "Groß",
+    "N.Jackson",
+    "Haaland"
+   ]
+  },
+  "S13_Silva-Vuskovic+Barnes-ODango": {
+   "itb": 3.5,
+   "legal": true,
+   "screen": 278.6,
+   "dc_xi": 28,
+   "pens1_xi": 2,
+   "corr_def": {
+    "BHA": 2
+   },
+   "eur_xi": 7,
+   "own_xi": 335.2,
+   "coll_xi": {
+    "A": 0,
+    "B": 3,
+    "B!": 2
+   },
+   "max_club": 3,
+   "xi15": [
+    "Trafford",
+    "De Cuyper",
+    "Vuskovic",
+    "Calafiori",
+    "Hall",
+    "O.Dango",
+    "Belloumi",
+    "Wirtz",
+    "Groß",
+    "N.Jackson",
+    "Haaland"
+   ]
+  },
+  "S14_Silva-Konsa": {
+   "itb": 4.1,
+   "legal": true,
+   "screen": 269.7,
+   "dc_xi": 30,
+   "pens1_xi": 3,
+   "corr_def": {
+    "ARS": 2
+   },
+   "eur_xi": 7,
+   "own_xi": 365.2,
+   "coll_xi": {
+    "A": 0,
+    "B": 3,
+    "B!": 1
+   },
+   "max_club": 2,
+   "xi15": [
+    "Trafford",
+    "De Cuyper",
+    "Calafiori",
+    "Konsa",
+    "Hall",
+    "Barnes",
+    "Belloumi",
+    "Wirtz",
+    "Groß",
+    "N.Jackson",
+    "Haaland"
+   ]
+  },
+  "S15_Hall-Araujo": {
+   "itb": 3.5,
+   "legal": true,
+   "screen": 268.7,
+   "dc_xi": 16,
+   "pens1_xi": 4,
+   "corr_def": {},
+   "eur_xi": 7,
+   "own_xi": 343.3,
+   "coll_xi": {
+    "A": 1,
+    "B": 6,
+    "B!": 0
+   },
+   "max_club": 2,
+   "xi15": [
+    "Trafford",
+    "De Cuyper",
+    "Calafiori",
+    "Araujo",
+    "Barnes",
+    "Belloumi",
+    "Wirtz",
+    "Groß",
+    "N.Jackson",
+    "Haaland",
+    "Barry"
+   ]
+  },
+  "S16_Silva-Gabriel": {
+   "itb": 0.7,
+   "legal": true,
+   "screen": 270.3,
+   "dc_xi": 30,
+   "pens1_xi": 3,
+   "corr_def": {
+    "ARS": 2
+   },
+   "eur_xi": 7,
+   "own_xi": 373.1,
+   "coll_xi": {
+    "A": 0,
+    "B": 3,
+    "B!": 1
+   },
+   "max_club": 2,
+   "xi15": [
+    "Trafford",
+    "De Cuyper",
+    "Gabriel",
+    "Calafiori",
+    "Hall",
+    "Barnes",
+    "Belloumi",
+    "Wirtz",
+    "Groß",
+    "N.Jackson",
+    "Haaland"
+   ]
+  },
+  "S11_Leno-Verbruggen": {
+   "itb": 3.5,
+   "legal": true,
+   "screen": 270.7,
+   "dc_xi": 20,
+   "pens1_xi": 4,
+   "corr_def": {
+    "BHA": 2
+   },
+   "eur_xi": 7,
+   "own_xi": 372.6,
+   "coll_xi": {
+    "A": 0,
+    "B": 2,
+    "B!": 1
+   },
+   "max_club": 3,
+   "xi15": [
+    "Verbruggen",
+    "De Cuyper",
+    "Calafiori",
+    "Hall",
+    "Barnes",
+    "Belloumi",
+    "Wirtz",
+    "Groß",
+    "N.Jackson",
+    "Haaland",
+    "Barry"
+   ]
+  },
+  "S17_Leno-Verbruggen+Silva-Konsa": {
+   "itb": 3.8,
+   "legal": true,
+   "screen": 273.9,
+   "dc_xi": 30,
+   "pens1_xi": 3,
+   "corr_def": {
+    "BHA": 2,
+    "ARS": 2
+   },
+   "eur_xi": 8,
+   "own_xi": 382.3,
+   "coll_xi": {
+    "A": 0,
+    "B": 0,
+    "B!": 1
+   },
+   "max_club": 3,
+   "xi15": [
+    "Verbruggen",
+    "De Cuyper",
+    "Calafiori",
+    "Konsa",
+    "Hall",
+    "Barnes",
+    "Belloumi",
+    "Wirtz",
+    "Groß",
+    "N.Jackson",
+    "Haaland"
+   ]
+  },
+  "S6_Jackson-Isak": {
+   "itb": 1.3,
+   "legal": true,
+   "screen": 270.0,
+   "dc_xi": 20,
+   "pens1_xi": 4,
+   "corr_def": {},
+   "eur_xi": 6,
+   "own_xi": 352.0,
+   "coll_xi": {
+    "A": 0,
+    "B": 4,
+    "B!": 1
+   },
+   "max_club": 2,
+   "xi15": [
+    "Trafford",
+    "De Cuyper",
+    "Calafiori",
+    "Hall",
+    "Barnes",
+    "Belloumi",
+    "Wirtz",
+    "Groß",
+    "Isak",
+    "Haaland",
+    "Barry"
+   ]
   }
  },
  "free_hit": {
@@ -817,6 +1062,33 @@
     "gain_free": 11.3,
     "gain_haaland": 9.4
    }
+  },
+  "other_screens": {
+   "builder_nailed_filter (60+ mins in 5 of last 6, started GW14, 10+ starts, Haaland kept), gain v unimproved Hold": {
+    "15": 4.9,
+    "16": 6.1,
+    "17": 6.4,
+    "18": 5.5,
+    "19": 6.6
+   },
+   "prosecutor_strict (started GW13 and GW14, Haaland forced), gain v unimproved Hold": {
+    "15": 6.5,
+    "16": 4.3,
+    "17": 6.4,
+    "18": 3.7,
+    "19": 6.0
+   },
+   "prosecutor_strict gain v Hold improved by 2 nailed FTs": {
+    "16": 0.3,
+    "17": 3.0,
+    "18": 0.6,
+    "19": 2.0
+   }
   }
+ },
+ "ft_rule": "Saved FTs are kept through a Free Hit: \"If you had 2 saved free transfers, you will still have 2 ... the Gameweek after\" [community, FFS 24 Apr 2026, quoting the FPL site]; premierleague.com 2025/26 [official]. Not readable from the API.",
+ "freshness": {
+  "recheck_utc": "2026-12-11T22:37:12Z",
+  "changes_since_2159": "none"
  }
 }
