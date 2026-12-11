@@ -1,0 +1,822 @@
+{
+ "built_at_utc": "2026-12-11T22:23:20Z",
+ "version": "v1 (pre-builder, pre-prosecutor)",
+ "provisional_pick": "HOLD (bank FT to 3); captain Haaland, vice Barnes; Free Hit kept for GW19",
+ "xi_rule": "score = season FPL pts/90 x (1 + 0.15 x (3 - FDR_g)); a player who started neither of the last two league games (GW13, GW14) is benched if the formation allows; legal shape 1 GK, 3-5 DEF, 2-5 MID, 1-3 FWD; best scores fill. The sum of rule scores is a SCREEN; it never decides (doctrine s2). Blank = 0.",
+ "screen_note": "screen = sum of XI-rule scores GW15-18, captain excluded. A screen, never a decider.",
+ "states": {
+  "HOLD": {
+   "itb": 3.8,
+   "legal": true,
+   "screen": 266.5,
+   "xi": {
+    "15": [
+     "Trafford",
+     "De Cuyper",
+     "Calafiori",
+     "Hall",
+     "Barnes",
+     "Belloumi",
+     "Wirtz",
+     "Groß",
+     "N.Jackson",
+     "Haaland",
+     "Barry"
+    ],
+    "16": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Calafiori",
+     "Silva",
+     "Tavernier",
+     "Groß",
+     "Wirtz",
+     "Barnes",
+     "Haaland",
+     "Barry"
+    ],
+    "17": [
+     "Trafford",
+     "De Cuyper",
+     "Calafiori",
+     "Muharemović",
+     "Wirtz",
+     "Tavernier",
+     "Groß",
+     "Belloumi",
+     "Haaland",
+     "Barry",
+     "N.Jackson"
+    ],
+    "18": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Calafiori",
+     "Silva",
+     "Tavernier",
+     "Belloumi",
+     "Wirtz",
+     "Groß",
+     "Barnes",
+     "Haaland"
+    ]
+   },
+   "fdr": 119.0,
+   "bench15": [
+    "Leno",
+    "Tavernier",
+    "Muharemović",
+    "Silva"
+   ],
+   "form15": [
+    3,
+    4,
+    3
+   ],
+   "dc_xi": 20,
+   "dc_l6_xi": 10,
+   "pens1_xi": 4,
+   "pens1_sq": 4,
+   "corr_def": {},
+   "eur_xi": 6,
+   "bench_out_starts_l6": 18,
+   "own_xi": 355.5,
+   "coll_xi": {
+    "A": 0,
+    "B": 4,
+    "B!": 1
+   }
+  },
+  "S1_Calafiori-Murillo": {
+   "itb": 3.9,
+   "legal": true,
+   "screen": 261.3,
+   "xi": {
+    "15": [
+     "Trafford",
+     "De Cuyper",
+     "Hall",
+     "Muharemović",
+     "Barnes",
+     "Belloumi",
+     "Wirtz",
+     "Groß",
+     "N.Jackson",
+     "Haaland",
+     "Barry"
+    ],
+    "16": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Silva",
+     "Tavernier",
+     "Groß",
+     "Wirtz",
+     "Barnes",
+     "Haaland",
+     "Barry",
+     "N.Jackson"
+    ],
+    "17": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Silva",
+     "Wirtz",
+     "Tavernier",
+     "Groß",
+     "Belloumi",
+     "Haaland",
+     "Barry",
+     "N.Jackson"
+    ],
+    "18": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Silva",
+     "Tavernier",
+     "Belloumi",
+     "Wirtz",
+     "Groß",
+     "Barnes",
+     "Haaland",
+     "Barry"
+    ]
+   },
+   "fdr": 123.0,
+   "bench15": [
+    "Leno",
+    "Tavernier",
+    "Murillo",
+    "Silva"
+   ],
+   "form15": [
+    3,
+    4,
+    3
+   ],
+   "dc_xi": 38,
+   "dc_l6_xi": 18,
+   "pens1_xi": 4,
+   "pens1_sq": 4,
+   "corr_def": {
+    "LEE": 2
+   },
+   "eur_xi": 5,
+   "bench_out_starts_l6": 18,
+   "own_xi": 326.1,
+   "coll_xi": {
+    "A": 0,
+    "B": 7,
+    "B!": 1
+   }
+  },
+  "S2_Calafiori-Branthwaite": {
+   "itb": 3.9,
+   "legal": true,
+   "screen": 262.6,
+   "xi": {
+    "15": [
+     "Trafford",
+     "De Cuyper",
+     "Hall",
+     "Muharemović",
+     "Barnes",
+     "Belloumi",
+     "Wirtz",
+     "Groß",
+     "N.Jackson",
+     "Haaland",
+     "Barry"
+    ],
+    "16": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Branthwaite",
+     "Silva",
+     "Tavernier",
+     "Groß",
+     "Wirtz",
+     "Barnes",
+     "Haaland",
+     "Barry"
+    ],
+    "17": [
+     "Trafford",
+     "De Cuyper",
+     "Branthwaite",
+     "Muharemović",
+     "Wirtz",
+     "Tavernier",
+     "Groß",
+     "Belloumi",
+     "Haaland",
+     "Barry",
+     "N.Jackson"
+    ],
+    "18": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Silva",
+     "Tavernier",
+     "Belloumi",
+     "Wirtz",
+     "Groß",
+     "Barnes",
+     "Haaland",
+     "Barry"
+    ]
+   },
+   "fdr": 120.0,
+   "bench15": [
+    "Leno",
+    "Tavernier",
+    "Branthwaite",
+    "Silva"
+   ],
+   "form15": [
+    3,
+    4,
+    3
+   ],
+   "dc_xi": 38,
+   "dc_l6_xi": 18,
+   "pens1_xi": 4,
+   "pens1_sq": 4,
+   "corr_def": {
+    "LEE": 2
+   },
+   "eur_xi": 5,
+   "bench_out_starts_l6": 18,
+   "own_xi": 326.1,
+   "coll_xi": {
+    "A": 0,
+    "B": 7,
+    "B!": 1
+   }
+  },
+  "S3_Calafiori-Gabriel": {
+   "itb": 1.2,
+   "legal": true,
+   "screen": 267.0,
+   "xi": {
+    "15": [
+     "Trafford",
+     "De Cuyper",
+     "Gabriel",
+     "Hall",
+     "Barnes",
+     "Belloumi",
+     "Wirtz",
+     "Groß",
+     "N.Jackson",
+     "Haaland",
+     "Barry"
+    ],
+    "16": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Gabriel",
+     "Silva",
+     "Tavernier",
+     "Groß",
+     "Wirtz",
+     "Barnes",
+     "Haaland",
+     "Barry"
+    ],
+    "17": [
+     "Trafford",
+     "De Cuyper",
+     "Gabriel",
+     "Muharemović",
+     "Wirtz",
+     "Tavernier",
+     "Groß",
+     "Belloumi",
+     "Haaland",
+     "Barry",
+     "N.Jackson"
+    ],
+    "18": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Gabriel",
+     "Silva",
+     "Tavernier",
+     "Belloumi",
+     "Wirtz",
+     "Groß",
+     "Barnes",
+     "Haaland"
+    ]
+   },
+   "fdr": 119.0,
+   "bench15": [
+    "Leno",
+    "Tavernier",
+    "Muharemović",
+    "Silva"
+   ],
+   "form15": [
+    3,
+    4,
+    3
+   ],
+   "dc_xi": 30,
+   "dc_l6_xi": 12,
+   "pens1_xi": 4,
+   "pens1_sq": 4,
+   "corr_def": {},
+   "eur_xi": 6,
+   "bench_out_starts_l6": 18,
+   "own_xi": 343.5,
+   "coll_xi": {
+    "A": 0,
+    "B": 4,
+    "B!": 1
+   }
+  },
+  "S4_Calafiori-Mukiele": {
+   "itb": 4.1,
+   "legal": true,
+   "screen": 261.6,
+   "xi": {
+    "15": [
+     "Trafford",
+     "De Cuyper",
+     "Hall",
+     "Mukiele",
+     "Barnes",
+     "Belloumi",
+     "Wirtz",
+     "Groß",
+     "N.Jackson",
+     "Haaland",
+     "Barry"
+    ],
+    "16": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Silva",
+     "Mukiele",
+     "Tavernier",
+     "Groß",
+     "Wirtz",
+     "Barnes",
+     "Haaland",
+     "Barry"
+    ],
+    "17": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Silva",
+     "Wirtz",
+     "Tavernier",
+     "Groß",
+     "Belloumi",
+     "Haaland",
+     "Barry",
+     "N.Jackson"
+    ],
+    "18": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Silva",
+     "Tavernier",
+     "Belloumi",
+     "Wirtz",
+     "Groß",
+     "Barnes",
+     "Haaland",
+     "Barry"
+    ]
+   },
+   "fdr": 120.0,
+   "bench15": [
+    "Leno",
+    "Tavernier",
+    "Muharemović",
+    "Silva"
+   ],
+   "form15": [
+    3,
+    4,
+    3
+   ],
+   "dc_xi": 36,
+   "dc_l6_xi": 18,
+   "pens1_xi": 4,
+   "pens1_sq": 4,
+   "corr_def": {},
+   "eur_xi": 6,
+   "bench_out_starts_l6": 18,
+   "own_xi": 316.1,
+   "coll_xi": {
+    "A": 0,
+    "B": 5,
+    "B!": 1
+   }
+  },
+  "S5_Calafiori-Hill": {
+   "itb": 3.6,
+   "legal": true,
+   "screen": 263.8,
+   "xi": {
+    "15": [
+     "Trafford",
+     "De Cuyper",
+     "Hall",
+     "Muharemović",
+     "Barnes",
+     "Belloumi",
+     "Wirtz",
+     "Groß",
+     "N.Jackson",
+     "Haaland",
+     "Barry"
+    ],
+    "16": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Hill",
+     "Silva",
+     "Tavernier",
+     "Groß",
+     "Wirtz",
+     "Barnes",
+     "Haaland",
+     "Barry"
+    ],
+    "17": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Hill",
+     "Wirtz",
+     "Tavernier",
+     "Groß",
+     "Belloumi",
+     "Haaland",
+     "Barry",
+     "N.Jackson"
+    ],
+    "18": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Hill",
+     "Silva",
+     "Tavernier",
+     "Belloumi",
+     "Wirtz",
+     "Groß",
+     "Barnes",
+     "Haaland"
+    ]
+   },
+   "fdr": 119.0,
+   "bench15": [
+    "Leno",
+    "Tavernier",
+    "Hill",
+    "Silva"
+   ],
+   "form15": [
+    3,
+    4,
+    3
+   ],
+   "dc_xi": 38,
+   "dc_l6_xi": 18,
+   "pens1_xi": 4,
+   "pens1_sq": 4,
+   "corr_def": {
+    "LEE": 2
+   },
+   "eur_xi": 5,
+   "bench_out_starts_l6": 18,
+   "own_xi": 326.1,
+   "coll_xi": {
+    "A": 0,
+    "B": 7,
+    "B!": 1
+   }
+  },
+  "G1_S1+Jackson-Isak": {
+   "itb": 1.4,
+   "legal": true,
+   "screen": 265.3,
+   "xi": {
+    "15": [
+     "Trafford",
+     "De Cuyper",
+     "Hall",
+     "Muharemović",
+     "Barnes",
+     "Belloumi",
+     "Wirtz",
+     "Groß",
+     "Isak",
+     "Haaland",
+     "Barry"
+    ],
+    "16": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Silva",
+     "Tavernier",
+     "Groß",
+     "Wirtz",
+     "Barnes",
+     "Haaland",
+     "Barry",
+     "Isak"
+    ],
+    "17": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Silva",
+     "Wirtz",
+     "Tavernier",
+     "Groß",
+     "Belloumi",
+     "Isak",
+     "Haaland",
+     "Barry"
+    ],
+    "18": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Silva",
+     "Tavernier",
+     "Belloumi",
+     "Wirtz",
+     "Groß",
+     "Barnes",
+     "Haaland",
+     "Isak"
+    ]
+   },
+   "fdr": 121.0,
+   "bench15": [
+    "Leno",
+    "Tavernier",
+    "Murillo",
+    "Silva"
+   ],
+   "form15": [
+    3,
+    4,
+    3
+   ],
+   "dc_xi": 38,
+   "dc_l6_xi": 18,
+   "pens1_xi": 4,
+   "pens1_sq": 4,
+   "corr_def": {
+    "LEE": 2
+   },
+   "eur_xi": 5,
+   "bench_out_starts_l6": 18,
+   "own_xi": 322.6,
+   "coll_xi": {
+    "A": 0,
+    "B": 7,
+    "B!": 1
+   }
+  },
+  "G2_S1+Jackson-Thiago": {
+   "itb": 3.1,
+   "legal": true,
+   "screen": 258.5,
+   "xi": {
+    "15": [
+     "Trafford",
+     "De Cuyper",
+     "Hall",
+     "Muharemović",
+     "Barnes",
+     "Belloumi",
+     "Wirtz",
+     "Groß",
+     "Tavernier",
+     "Haaland",
+     "Barry"
+    ],
+    "16": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Silva",
+     "Tavernier",
+     "Groß",
+     "Wirtz",
+     "Barnes",
+     "Belloumi",
+     "Haaland",
+     "Barry"
+    ],
+    "17": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Silva",
+     "Wirtz",
+     "Tavernier",
+     "Groß",
+     "Belloumi",
+     "Barnes",
+     "Haaland",
+     "Barry"
+    ],
+    "18": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Silva",
+     "Tavernier",
+     "Belloumi",
+     "Wirtz",
+     "Groß",
+     "Barnes",
+     "Haaland",
+     "Barry"
+    ]
+   },
+   "fdr": 128.0,
+   "bench15": [
+    "Leno",
+    "Thiago",
+    "Murillo",
+    "Silva"
+   ],
+   "form15": [
+    3,
+    5,
+    2
+   ],
+   "dc_xi": 40,
+   "dc_l6_xi": 20,
+   "pens1_xi": 4,
+   "pens1_sq": 5,
+   "corr_def": {
+    "LEE": 2
+   },
+   "eur_xi": 5,
+   "bench_out_starts_l6": 15,
+   "own_xi": 330.7,
+   "coll_xi": {
+    "A": 0,
+    "B": 5,
+    "B!": 1
+   }
+  },
+  "G3_S1+Jackson-CalvertLewin": {
+   "itb": 4.5,
+   "legal": true,
+   "screen": 261.9,
+   "xi": {
+    "15": [
+     "Trafford",
+     "De Cuyper",
+     "Hall",
+     "Muharemović",
+     "Barnes",
+     "Belloumi",
+     "Wirtz",
+     "Groß",
+     "Tavernier",
+     "Haaland",
+     "Barry"
+    ],
+    "16": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Silva",
+     "Tavernier",
+     "Groß",
+     "Wirtz",
+     "Barnes",
+     "Haaland",
+     "Barry",
+     "Calvert-Lewin"
+    ],
+    "17": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Silva",
+     "Wirtz",
+     "Tavernier",
+     "Groß",
+     "Belloumi",
+     "Haaland",
+     "Barry",
+     "Calvert-Lewin"
+    ],
+    "18": [
+     "Trafford",
+     "De Cuyper",
+     "Muharemović",
+     "Silva",
+     "Tavernier",
+     "Belloumi",
+     "Wirtz",
+     "Groß",
+     "Barnes",
+     "Haaland",
+     "Calvert-Lewin"
+    ]
+   },
+   "fdr": 122.0,
+   "bench15": [
+    "Leno",
+    "Calvert-Lewin",
+    "Murillo",
+    "Silva"
+   ],
+   "form15": [
+    3,
+    5,
+    2
+   ],
+   "dc_xi": 40,
+   "dc_l6_xi": 20,
+   "pens1_xi": 4,
+   "pens1_sq": 5,
+   "corr_def": {
+    "LEE": 2
+   },
+   "eur_xi": 5,
+   "bench_out_starts_l6": 18,
+   "own_xi": 330.7,
+   "coll_xi": {
+    "A": 0,
+    "B": 5,
+    "B!": 1
+   }
+  }
+ },
+ "free_hit": {
+  "method": "ILP best XI under the XI rule, budget 100.2, max 3/club, candidates status a, >=6 starts, not ns2; captain = doubled best score. Hold captains Haaland.",
+  "by_gw": {
+   "15": {
+    "hold": 69.2,
+    "fh_free": 83.4,
+    "fh_free_cap": "Alysson",
+    "fh_haaland": 80.7,
+    "gain_free": 14.2,
+    "gain_haaland": 11.5
+   },
+   "16": {
+    "hold": 77.2,
+    "fh_free": 86.1,
+    "fh_free_cap": "De Cuyper",
+    "fh_haaland": 85.8,
+    "gain_free": 8.9,
+    "gain_haaland": 8.6
+   },
+   "17": {
+    "hold": 73.5,
+    "fh_free": 85.1,
+    "fh_free_cap": "White",
+    "fh_haaland": 83.2,
+    "gain_free": 11.6,
+    "gain_haaland": 9.7
+   },
+   "18": {
+    "hold": 74.0,
+    "fh_free": 83.3,
+    "fh_free_cap": "White",
+    "fh_haaland": 82.5,
+    "gain_free": 9.3,
+    "gain_haaland": 8.5
+   },
+   "19": {
+    "hold": 72.9,
+    "fh_free": 84.3,
+    "fh_free_cap": "White",
+    "fh_haaland": 82.4,
+    "gain_free": 11.3,
+    "gain_haaland": 9.4
+   }
+  }
+ }
+}
