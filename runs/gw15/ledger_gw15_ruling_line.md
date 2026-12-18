@@ -12,3 +12,10 @@
 - **Captain Haaland, vice Barnes** at risk dial Medium (s1: 77.3% owned ceiling asset [live]). At dial High: captain Barnes, vice Haaland (55/45).
 - Builder pick (Leno -> Verbruggen) overridden in writing: no cause, small edge, BHA bloc. Named as the gut-slot candidate.
 - To be replaced by the confirmed line, or by "as played" from event/15/picks/ after the deadline.
+
+### GW15 - AS PLAYED (verified 18 Dec 2026 16:22 UTC)
+
+- Verified against `entry/50930/event/15/picks/` and `transfers/` [live]. The manager's app matched the UNCONFIRMED recommendation exactly.
+- No transfers. No chip. XI, bench order (Leno; Tavernier, Muharemović, Silva) and armband (Haaland C, Barnes VC) as recommended. No autosubs.
+- No "confirmed" message reached the session before the deadline. The deadline - 15 min line covered it, so nothing went unrecorded (the n=50 fix held).
+- 78 pts v average 55. OR 95,693 -> 54,716. Bench 13. Bank 3.8 [live].
