@@ -743,3 +743,62 @@ Verified against `event/14/picks/` and `transfers/` [live].
 - **n=56, Reddit agent (11 Dec).** Ran 14 Reddit fetches against a ~12-call cap. No 429, no data loss. Self-reported by the agent.
 
 Fixes this session: ruling lines go to `run-gw15` the moment the manager rules or acts, and an UNCONFIRMED line at deadline - 15 min. The backlog commit no longer waits for the next ruling.
+
+## 18 Dec 2026 - GW15 ruling line, as played, and post-mortem (post-deadline commit)
+
+### GW15 ruling line
+
+*Copied verbatim from `runs/gw15/ledger_gw15_ruling_line.md` on branch `run-gw15` (8192224). The UNCONFIRMED line was written 12 Dec 13:10 UTC under the deadline - 15 min rule; the as-played section was added 18 Dec.*
+
+## GW15 ruling line - UNCONFIRMED - recommendation only
+
+**Written 2026-12-12 13:10 UTC by the deadline - 15 min commit-safety rule. The manager has not ruled or said he acted in the app. This is the recommendation, not a ruling.**
+
+- Deadline: Sat 12 Dec 2026 13:30 UTC [live, read 13:10 UTC]. All 15 status a, no news [live, 13:10 UTC]. No GW15 transfers in entry/50930/transfers/ [live, 13:10 UTC].
+- FTs: 2 (derived: 3 at GW14, 2 used, +1; cap 5 [live]; manager to confirm). Bank 3.8 [live].
+- **Transfers: none recommended.** Bank the FT (3 FTs into GW16). No state passed the s11 cause gate with a clear scorecard win (scorecard v2, run-gw15 0c42614).
+- **Chip: none. Free Hit kept for GW19.** Manager trigger 0 of 3. Stopping-rule screens split (loose +11.5 v +9.4; strict +6.5 v +6.0; nailed +4.9 v +6.6). Written override of the prosecutor's charge 1. 55/45.
+- **XI 3-4-3:** Trafford; De Cuyper, Calafiori, Hall; Barnes, Belloumi, Wirtz, Groß; N.Jackson, Haaland, Barry.
+- **Bench:** Leno (GK); 1 Tavernier, 2 Muharemović, 3 Silva.
+- **Captain Haaland, vice Barnes** at risk dial Medium (s1: 77.3% owned ceiling asset [live]). At dial High: captain Barnes, vice Haaland (55/45).
+- Builder pick (Leno -> Verbruggen) overridden in writing: no cause, small edge, BHA bloc. Named as the gut-slot candidate.
+- To be replaced by the confirmed line, or by "as played" from event/15/picks/ after the deadline.
+
+### GW15 - AS PLAYED (verified 18 Dec 2026 16:22 UTC)
+
+- Verified against `entry/50930/event/15/picks/` and `transfers/` [live]. The manager's app matched the UNCONFIRMED recommendation exactly.
+- No transfers. No chip. XI, bench order (Leno; Tavernier, Muharemović, Silva) and armband (Haaland C, Barnes VC) as recommended. No autosubs.
+- No "confirmed" message reached the session before the deadline. The deadline - 15 min line covered it, so nothing went unrecorded (the n=50 fix held).
+- 78 pts v average 55. OR 95,693 -> 54,716. Bench 13. Bank 3.8 [live].
+
+### GW15 post-mortem (doctrine s6)
+
+All points [live, 18 Dec 2026 16:22 UTC] from `event/15/live/`, `entry/50930/event/15/picks/` and `history/`.
+
+- **Hold (no transfers).** Correct call, good outcome. The two best-screen single moves would have lost: Leno -> Verbruggen -9 (Verbruggen 2 would have started over Trafford 11), N.Jackson -> Isak -18 (Isak 2 v Jackson 20).
+- **Free Hit held.** Correct call (trigger 0 of 3; prosecutor charge 1 overridden in writing). Good outcome on the one Free Hit XI saved: the loose-screen XI with Haaland (C) scores 56 v our 78. The strict and nailed Free Hit XIs were not saved, so they can't be graded.
+- **Captain Haaland.** 6, so 12. GW15's most-captained [live]. Barnes (vice, and the High-dial captain) 3. Correct call.
+- **XI v bench.** Muharemović (bench, LIV (a), FDR 4) scored 8. De Cuyper 2 and Calafiori 5 started. The XI rule benched him on fixture. Variance, not a mistake.
+- **Belloumi.** Second straight non-start: a substitute again, 22 minutes, 1 pt [live]. Under doctrine s11 this is now a role cause.
+- **Yellow cards.** Silva, Tavernier, Groß and De Cuyper are still on 4 [live]. No ban yet. Every club has played 15 [live].
+- **Rejected options, GW15 points, record only:**
+  - Free Hit GW15 (loose-screen XI, Haaland C): 56 v 78. -22.
+  - Leno -> Verbruggen (builder pick, gut candidate): -9.
+  - N.Jackson -> Isak: -18. N.Jackson -> Mateta: 13 v 20, -7. N.Jackson -> Thiago or Calvert-Lewin: 2 v 20, -18.
+  - Calafiori -> Gabriel: 2 v 5, -3. Calafiori -> Murillo or Branthwaite: those states start Muharemović (8) for Calafiori (5), +3.
+  - Silva -> Vuskovic: Vuskovic 4 v Silva 2 (bench). Silva -> Konsa: Konsa did not play. Hall -> Araujo: 8 v 9.
+  - Captain Barnes (High dial): 3 v 6, -3.
+
+### Benchmarks (doctrine s6)
+
+| GW | Actual | Frozen GW1 XI | Template XI | GW avg |
+|---|---|---|---|---|
+| 15 | 78 | 43 | 70 | 55 |
+| **GW11-15** | **282** | **193** | **220** | |
+
+- GW15 frozen XI: Verbruggen 2, Gabriel 2, Shaw 1, Tarkowski 3, B.Fernandes 3, Ndiaye 6, E.Le Fée 0, Tzolis 9, Ampadu 5, Haaland (C) 6, João Pedro 0 = 43 [live].
+- GW15 template XI: Haaland (C), De Cuyper, Groß, Raya, Calafiori, Rogers, Wirtz, Tavernier, N.Jackson, Evanilson, Gabriel = 70 [live].
+
+### Process errors - updated 18 Dec 2026
+
+- **n=57, prosecutor (11 Dec).** The v1 GW15 pick had no ranked table, cited a [community] consensus as a captaincy reason, gave the wrong reason for rejecting Calafiori's replacements (a LEE pair, when the screen deltas were the reason), and tested the Free Hit on the trigger only, not s4's stopping rule. All four were fixed before presentation. Cost: none.
