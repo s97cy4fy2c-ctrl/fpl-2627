@@ -13,3 +13,12 @@
 - Gut-slot candidate, not in the recommendation: Barry -> Mateta.
 - Evidence: datapack v3 and scorecard v2 on run-gw16 (372c584).
 - To be replaced by the confirmed line, or by "as played" from event/16/picks/ after the deadline.
+
+### GW16 - AS PLAYED (verified 2026-12-19 16:04 UTC)
+
+- Verified against `entry/50930/event/16/picks/` and `transfers/` [live]. No "confirmed" message reached the session before the deadline; the UNCONFIRMED line above stood.
+- **Transfers (2 of 3 FTs, cost 0):** Belloumi (sold 5.1) -> Ødegaard (6.7) at 2026-12-19 10:58 UTC; Barry (sold 5.7) -> Mateta (6.4) at 2026-12-19 10:58 UTC. Belloumi -> Ødegaard was the recommendation. **Barry -> Mateta was the named gut-slot candidate, played as `gut`.** Bank 1.5.
+- **Chip:** none.
+- **XI:** Trafford, Muharemović, De Cuyper, Calafiori, Ødegaard, Groß, Tavernier, Wirtz, Haaland, N.Jackson, Mateta.
+- **Bench order:** Leno, Barnes, Silva, Hall (recommended Leno; Silva, Barnes, Hall).
+- **Captain Haaland, vice Tavernier** (recommended vice Groß).
