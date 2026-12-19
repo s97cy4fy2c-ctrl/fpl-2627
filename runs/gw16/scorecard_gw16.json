@@ -1,7 +1,166 @@
 {
- "built_at_utc": "2026-12-19T08:07:47Z",
- "version": "v1 draft (pre-builder, pre-prosecutor)",
+ "built_at_utc": "2026-12-19T08:24:09Z",
+ "version": "v2 (after builder and prosecutor, 19 Dec)",
  "xi_rule": "score = season FPL pts/90 x (1 + 0.15 x (3 - FDR_g)); a player who started neither of the last two league games (GW14, GW15) is benched if the formation allows; legal shape 1 GK, 3-5 DEF, 2-5 MID, 1-3 FWD; best scores fill. Screen = sum GW16-19, captain excluded. Never decides (doctrine s2).",
+ "nailed_filter": "60+ mins in 5 of last 6 GWs (GW10-15), started GW15, 10+ starts",
+ "screen_note": "screen = sum of XI-rule scores GW16-19, captain excluded. A screen, never a decider.",
+ "provisional_pick": "B2: Belloumi -> Ødegaard (1 FT, bank 2, ITB 2.2). No chip; Free Hit held for GW19 (conditional). XI 3-4-3 Trafford; De Cuyper, Calafiori, Muharemović; Groß, Tavernier, Wirtz, Ødegaard; Haaland, N.Jackson, Barry. Bench Leno; Silva, Barnes, Hall. C Haaland, VC Groß. Gut candidate: Barry -> Mateta.",
+ "ranked": [
+  {
+   "state": "B1+R1+L1",
+   "screen": 287.5,
+   "delta_v_hold": 16.0,
+   "itb": 1.1,
+   "legal": true
+  },
+  {
+   "state": "B2+M1_Barry-Mateta",
+   "screen": 286.0,
+   "delta_v_hold": 14.5,
+   "itb": 1.5,
+   "legal": true
+  },
+  {
+   "state": "B2+D1_Barnes-ODango",
+   "screen": 284.9,
+   "delta_v_hold": 13.4,
+   "itb": 2.2,
+   "legal": true
+  },
+  {
+   "state": "B1+L1",
+   "screen": 284.5,
+   "delta_v_hold": 13.0,
+   "itb": 2.2,
+   "legal": true
+  },
+  {
+   "state": "B1+R1",
+   "screen": 284.4,
+   "delta_v_hold": 12.9,
+   "itb": 1.5,
+   "legal": true
+  },
+  {
+   "state": "B1+B3_ODango+LewisPotter_for_Belloumi+Barnes",
+   "screen": 283.9,
+   "delta_v_hold": 12.4,
+   "itb": 3.3,
+   "legal": true
+  },
+  {
+   "state": "B1+C1",
+   "screen": 283.0,
+   "delta_v_hold": 11.5,
+   "itb": 2.6,
+   "legal": true
+  },
+  {
+   "state": "B1_Belloumi-ODango",
+   "screen": 281.5,
+   "delta_v_hold": 10.0,
+   "itb": 2.6,
+   "legal": true
+  },
+  {
+   "state": "B2+L1",
+   "screen": 280.8,
+   "delta_v_hold": 9.3,
+   "itb": 1.8,
+   "legal": true
+  },
+  {
+   "state": "B2+R1",
+   "screen": 280.7,
+   "delta_v_hold": 9.2,
+   "itb": 1.1,
+   "legal": true
+  },
+  {
+   "state": "B3+R1",
+   "screen": 279.7,
+   "delta_v_hold": 8.2,
+   "itb": 2.2,
+   "legal": true
+  },
+  {
+   "state": "B3+L1",
+   "screen": 279.7,
+   "delta_v_hold": 8.2,
+   "itb": 2.9,
+   "legal": true
+  },
+  {
+   "state": "B2_Belloumi-Odegaard",
+   "screen": 277.7,
+   "delta_v_hold": 6.2,
+   "itb": 2.2,
+   "legal": true
+  },
+  {
+   "state": "B4_Belloumi-Anthony",
+   "screen": 276.9,
+   "delta_v_hold": 5.4,
+   "itb": 3.0,
+   "legal": true
+  },
+  {
+   "state": "B3_Belloumi-LewisPotter",
+   "screen": 276.7,
+   "delta_v_hold": 5.2,
+   "itb": 3.3,
+   "legal": true
+  },
+  {
+   "state": "B5_Belloumi-Neto",
+   "screen": 276.7,
+   "delta_v_hold": 5.2,
+   "itb": 2.4,
+   "legal": true
+  },
+  {
+   "state": "R1_Barry-Evanilson",
+   "screen": 274.9,
+   "delta_v_hold": 3.4,
+   "itb": 2.7,
+   "legal": true
+  },
+  {
+   "state": "L1_Leno-Verbruggen",
+   "screen": 274.5,
+   "delta_v_hold": 3.0,
+   "itb": 3.4,
+   "legal": true
+  },
+  {
+   "state": "R2_Barry-Isak",
+   "screen": 274.1,
+   "delta_v_hold": 2.6,
+   "itb": 0.2,
+   "legal": true
+  },
+  {
+   "state": "C1_Calafiori-Vuskovic",
+   "screen": 273.0,
+   "delta_v_hold": 1.5,
+   "itb": 3.8,
+   "legal": true
+  },
+  {
+   "state": "HOLD",
+   "screen": 271.5,
+   "delta_v_hold": 0.0,
+   "itb": 3.8,
+   "legal": true
+  },
+  {
+   "state": "C2_Calafiori-Gabriel",
+   "screen": 270.5,
+   "delta_v_hold": -1.0,
+   "itb": 1.1,
+   "legal": true
+  }
+ ],
  "states": {
   "HOLD": {
    "itb": 3.8,
@@ -1721,10 +1880,283 @@
     "Belloumi->Lewis-Potter",
     "Leno->Verbruggen"
    ]
+  },
+  "B2+M1_Barry-Mateta": {
+   "itb": 1.5,
+   "legal": true,
+   "screen": 286.0,
+   "screen16": 73.29,
+   "xi": {
+    "16": [
+     "Trafford",
+     "De Cuyper",
+     "Calafiori",
+     "Muharemović",
+     "Groß",
+     "Tavernier",
+     "Ødegaard",
+     "Wirtz",
+     "Mateta",
+     "Haaland",
+     "N.Jackson"
+    ],
+    "17": [
+     "Trafford",
+     "De Cuyper",
+     "Calafiori",
+     "Muharemović",
+     "Groß",
+     "Ødegaard",
+     "Tavernier",
+     "Wirtz",
+     "Mateta",
+     "Haaland",
+     "N.Jackson"
+    ],
+    "18": [
+     "Trafford",
+     "De Cuyper",
+     "Calafiori",
+     "Hall",
+     "Tavernier",
+     "Ødegaard",
+     "Barnes",
+     "Groß",
+     "Wirtz",
+     "Mateta",
+     "Haaland"
+    ],
+    "19": [
+     "Trafford",
+     "De Cuyper",
+     "Calafiori",
+     "Muharemović",
+     "Groß",
+     "Wirtz",
+     "Ødegaard",
+     "Tavernier",
+     "Mateta",
+     "Haaland",
+     "N.Jackson"
+    ]
+   },
+   "fdr": 114,
+   "bench16": [
+    "Leno",
+    "Silva",
+    "Barnes",
+    "Hall"
+   ],
+   "form16": [
+    3,
+    4,
+    3
+   ],
+   "dc_xi": 24,
+   "dc_l6_xi": 12,
+   "pens1_xi": 3,
+   "pens1_sq": 4,
+   "corr_def": {
+    "LEE": 2
+   },
+   "eur_xi": 9,
+   "bench_out_starts_l6": 18,
+   "own_xi": 376.0,
+   "coll_xi": {
+    "A": 0,
+    "B": 3,
+    "B!": 0
+   },
+   "moves": [
+    "Belloumi->Ødegaard",
+    "Barry->Mateta"
+   ]
+  },
+  "B2+D1_Barnes-ODango": {
+   "itb": 2.2,
+   "legal": true,
+   "screen": 284.9,
+   "screen16": 71.77,
+   "xi": {
+    "16": [
+     "Trafford",
+     "De Cuyper",
+     "Calafiori",
+     "Muharemović",
+     "Groß",
+     "Tavernier",
+     "O.Dango",
+     "Ødegaard",
+     "Wirtz",
+     "Haaland",
+     "N.Jackson"
+    ],
+    "17": [
+     "Trafford",
+     "De Cuyper",
+     "Calafiori",
+     "Muharemović",
+     "O.Dango",
+     "Groß",
+     "Ødegaard",
+     "Tavernier",
+     "Haaland",
+     "N.Jackson",
+     "Barry"
+    ],
+    "18": [
+     "Trafford",
+     "De Cuyper",
+     "Calafiori",
+     "Hall",
+     "O.Dango",
+     "Tavernier",
+     "Ødegaard",
+     "Groß",
+     "Wirtz",
+     "Haaland",
+     "N.Jackson"
+    ],
+    "19": [
+     "Trafford",
+     "De Cuyper",
+     "Calafiori",
+     "Muharemović",
+     "O.Dango",
+     "Groß",
+     "Wirtz",
+     "Ødegaard",
+     "Tavernier",
+     "Haaland",
+     "N.Jackson"
+    ]
+   },
+   "fdr": 110,
+   "bench16": [
+    "Leno",
+    "Barry",
+    "Silva",
+    "Hall"
+   ],
+   "form16": [
+    3,
+    5,
+    2
+   ],
+   "dc_xi": 24,
+   "dc_l6_xi": 12,
+   "pens1_xi": 2,
+   "pens1_sq": 3,
+   "corr_def": {
+    "LEE": 2
+   },
+   "eur_xi": 8,
+   "bench_out_starts_l6": 18,
+   "own_xi": 375.1,
+   "coll_xi": {
+    "A": 0,
+    "B": 2,
+    "B!": 0
+   },
+   "moves": [
+    "Belloumi->Ødegaard",
+    "Barnes->O.Dango"
+   ]
+  },
+  "B1+B3_ODango+LewisPotter_for_Belloumi+Barnes": {
+   "itb": 3.3,
+   "legal": true,
+   "screen": 283.9,
+   "screen16": 70.9,
+   "xi": {
+    "16": [
+     "Trafford",
+     "De Cuyper",
+     "Calafiori",
+     "Muharemović",
+     "Groß",
+     "Tavernier",
+     "O.Dango",
+     "Wirtz",
+     "Lewis-Potter",
+     "Haaland",
+     "N.Jackson"
+    ],
+    "17": [
+     "Trafford",
+     "De Cuyper",
+     "Calafiori",
+     "Muharemović",
+     "O.Dango",
+     "Groß",
+     "Lewis-Potter",
+     "Tavernier",
+     "Haaland",
+     "N.Jackson",
+     "Barry"
+    ],
+    "18": [
+     "Trafford",
+     "De Cuyper",
+     "Calafiori",
+     "Hall",
+     "O.Dango",
+     "Tavernier",
+     "Lewis-Potter",
+     "Groß",
+     "Wirtz",
+     "Haaland",
+     "N.Jackson"
+    ],
+    "19": [
+     "Trafford",
+     "De Cuyper",
+     "Calafiori",
+     "Muharemović",
+     "O.Dango",
+     "Groß",
+     "Wirtz",
+     "Lewis-Potter",
+     "Tavernier",
+     "Haaland",
+     "N.Jackson"
+    ]
+   },
+   "fdr": 111,
+   "bench16": [
+    "Leno",
+    "Barry",
+    "Silva",
+    "Hall"
+   ],
+   "form16": [
+    3,
+    5,
+    2
+   ],
+   "dc_xi": 24,
+   "dc_l6_xi": 12,
+   "pens1_xi": 2,
+   "pens1_sq": 3,
+   "corr_def": {
+    "LEE": 2
+   },
+   "eur_xi": 7,
+   "bench_out_starts_l6": 18,
+   "own_xi": 360.1,
+   "coll_xi": {
+    "A": 0,
+    "B": 2,
+    "B!": 0
+   },
+   "moves": [
+    "Belloumi->O.Dango",
+    "Barnes->Lewis-Potter"
+   ]
   }
  },
  "free_hit": {
-  "method": "MILP best XI under the XI rule; XI candidates = nailed filter + Haaland, status a; bench = cheapest status-a; budget 100.2; max 3/club; Haaland forced as captain (doubled). Bases: (a) Hold best XI + Haaland C; (b) B1 / B3 state best XI + Haaland C.",
+  "method": "MILP best XI under the XI rule; XI candidates = nailed filter + Haaland, status a; bench = cheapest status-a; budget 100.2; max 3/club; Haaland forced captain (doubled). Bases: (a) Hold best XI + Haaland C; (b) pick-state best XI + Haaland C.",
   "by_gw": {
    "16": {
     "fh": 81.06,
@@ -1754,7 +2186,24 @@
      "Dubravka"
     ],
     "cost": 94.6,
-    "n": 15
+    "n": 15,
+    "base_B2": 77.32,
+    "gain_b_B2": 3.74,
+    "fh_free": 81.94,
+    "fh_free_cap": "De Cuyper",
+    "fh_free_xi": [
+     "Gabriel",
+     "Ødegaard",
+     "Tavernier",
+     "Evanilson",
+     "O.Dango",
+     "De Cuyper",
+     "Groß",
+     "Bogle",
+     "Trafford",
+     "Haaland",
+     "Vuskovic"
+    ]
    },
    "17": {
     "fh": 80.96,
@@ -1784,7 +2233,9 @@
      "Dubravka"
     ],
     "cost": 94.0,
-    "n": 15
+    "n": 15,
+    "base_B2": 76.64,
+    "gain_b_B2": 4.32
    },
    "18": {
     "fh": 78.98,
@@ -1814,7 +2265,9 @@
      "Greaves"
     ],
     "cost": 94.8,
-    "n": 15
+    "n": 15,
+    "base_B2": 74.91,
+    "gain_b_B2": 4.07
    },
    "19": {
     "fh": 81.73,
@@ -1844,8 +2297,27 @@
      "Dubravka"
     ],
     "cost": 96.8,
-    "n": 15
+    "n": 15,
+    "base_B2": 76.01,
+    "gain_b_B2": 5.72,
+    "fh_free": 82.61,
+    "fh_free_cap": "De Cuyper",
+    "fh_free_xi": [
+     "Ødegaard",
+     "O.Dango",
+     "De Cuyper",
+     "Groß",
+     "N.Jackson",
+     "Wirtz",
+     "Isak",
+     "Haaland",
+     "Vuskovic",
+     "Tzolakis",
+     "Araujo"
+    ]
    }
-  }
- }
+  },
+  "conditional": "GW19 holds only if no banked FT is spent on an outfield upgrade before GW19 (prosecutor charge 2: one such move narrows FH16-FH19 to -0.53 in GW16s favour... recompute at GW17)."
+ },
+ "ft_rule": "Saved FTs kept through a Free Hit [community, FFS 24 Apr 2026, quoting the FPL site]. Not readable from the API. Unverified."
 }
