@@ -853,3 +853,53 @@ All points [live, 18 Dec 2026 16:22 UTC] from `event/15/live/`, `entry/50930/eve
 - **n=61, prosecutor (19 Dec).** The v1 Ødegaard set-piece reason restated a community pitch. Live orders showed depth (pen 3, cor 3), not duty. Struck before presentation.
 - **n=62, manager (19 Dec).** The XI rule benched Barnes, Silva and Hall. All three had rising N1 trends, which the review had used as reasons not to sell them. Season pts/90 cannot see a trend. The prosecutor passed the bench. Cost: bench 32 (Barnes 18, Hall 7, Leno 7); Silva came on for Calafiori. Fix: XI rule v2 for ruling (recent-window rate where N1 shows CAUSE; backtest GW11-16).
 - **n=63, self (25 Dec).** The GW16 post-deadline commit waited 6 days (19 -> 25 Dec). After the manager stopped a pre-deadline wait, the session asked for a go-ahead instead of running the standing commit. Main was stale for 6 days. Fix: for ruling (does an interrupt pause the standing post-deadline commit?).
+
+## 26 Dec 2026 - GW17 deadline day
+
+### GW17 ruling line
+
+*Copied verbatim from `runs/gw17/ruling_gw17.md` on branch `run-gw17` (188416d).*
+
+- 2026-12-26 10:01 UTC - STATED INTENT, not yet confirmed in the app. Manager (10:00 UTC): "I think I may gut move it to Thiago today." Mateta -> Thiago. reason_type gut. Uses the weekly gut slot.
+- Recommended with it: no chip. XI Trafford; De Cuyper, Calafiori, Silva; Groß, Ødegaard, Wirtz, Barnes; Haaland (C), N.Jackson, Thiago. Bench Leno; 1 Tavernier, 2 Muharemović, 3 Hall. Vice Groß.
+- João Pedro wanted for GW18, funded by a downgrade elsewhere (manager, 10:00 UTC).
+- 2026-12-26 10:45 UTC - UNCONFIRMED - recommendation only. Mateta -> Thiago (manager's stated intent, 10:00 UTC). No chip. XI Trafford; De Cuyper, Calafiori, Silva; Groß, Ødegaard, Wirtz, Barnes; Haaland (C), N.Jackson, Thiago. Bench Leno; 1 Tavernier, 2 Muharemović, 3 Hall. Vice Groß. No app confirmation received. Public transfers feed at this time: 0 GW17 rows (it may not show moves before the deadline).
+
+### GW17 - AS PLAYED (verified 2026-12-26 12:01 UTC)
+
+- Verified against `entry/50930/event/17/picks/` and `transfers/` [live]. No "done" message reached the session before the deadline.
+- **Transfer (1 of 2 FTs, cost 0):** Mateta (sold 6.4) -> Thiago (7.9) at 2026-12-26 10:02 UTC. The v4 recommendation, played as the manager's gut call. Bank 0.0.
+- **Chip:** none. Free Hit held.
+- **XI:** Trafford; Silva, De Cuyper, Calafiori; Ødegaard, Groß, Barnes, Wirtz; Haaland, N.Jackson, Thiago. As recommended.
+- **Bench order:** Leno, Tavernier, Muharemović, Hall. As recommended.
+- **Captain Haaland, vice N.Jackson** (recommended vice Groß). No reason recorded.
+
+### GW17 review - summary
+
+- Full record: `runs/gw17/findings_gw17.md` on `run-gw17`. Scorecard, Free Hit XIs and rejections are there.
+- The pick moved four times. v1/v2: Mateta -> Calvert-Lewin. v3: Barnes starts over Tavernier. v4: Mateta -> Thiago. The manager's challenges caused v3 and v4.
+- **v4 reason:** xGI screen on opponents' last-six xG against. GW17 Thiago 0.90 v Calvert-Lewin 0.43; GW18 0.93 v 0.70; GW19 0.78 v 0.87 [live]. A screen, not a decision (s2).
+- **Written overrides:** Barnes over Tavernier against the XI rule (5.31 v 5.93) and the prosecutor. Silva over Muharemović against the XI rule (4.62 v 5.31), on s10. Thiago over Calvert-Lewin against the builder and the prosecutor.
+- **Free Hit held.** Gain over the squad with Calvert-Lewin in: GW17 +5.0, GW18 +3.9, GW19 +4.6 (v1); v2 over Hold +7.6, +7.4, +7.7 [live screens]. Not rerun with Thiago. Four starters were one booking from a ban.
+- **Official rule text found** [live, fantasy.premierleague.com/en/help/rules, 26 Dec]: saved free transfers are kept through a Free Hit or Wildcard (2 stays 2). A Free Hit cannot be played in consecutive gameweeks. Recording it in s4 is for ruling.
+- **XI rule v2 backtest, GW11-16** (our squads, no armband, no autosubs): v1 312, v2 299, last-six for all 291 [live]. Six weeks is a small sample. Recommend: do not adopt v2. For ruling.
+
+### GW16 post-mortem (s6)
+
+- **Belloumi -> Ødegaard.** Right process (role cause). 2 v 2 pts. Variance.
+- **Barry -> Mateta (gut).** 2 v 2 pts, then injured. Variance.
+- **Free Hit held.** Right. The GW16 Free Hit XI scored 84 v our 85.
+- **Captain Haaland.** Right. 13, so 26.
+- **Vice Tavernier.** Not used. No reason was recorded.
+- **Bench order.** Cost nothing. Barnes was skipped for formation. Silva came on for 10.
+- **XI-rule bench.** Barnes 18 left out. Already logged as n=62.
+- **Rejected options, GW16 points (record only) [live]:** O.Dango 7, Lewis-Potter 2, Anthony 2, Neto 2 v Ødegaard 2. Vuskovic 6 v Hall 7 and v Calafiori 0. O.Dango 7 v Barnes 18. Evanilson 2 v Barry 2. Gabriel 3 v Calafiori 0. Verbruggen 8 v Trafford 6. Captain Groß 8 v Haaland 13. Barry 2 v Mateta 2. Neither vice was used.
+- **Benchmarks GW16:** actual 85, frozen 68, template 68, average 68. GW11-16: actual 367, frozen 261, template 288 [live].
+
+### Process errors - updated 26 Dec 2026
+
+- **n=64, prosecutor.** The v1 pick quoted the transfer's +0.2 screen beside an XI that did not earn it. Fixed before presentation.
+- **n=65, prosecutor.** The v1 pick left out the v2 Free Hit numbers and Calvert-Lewin's home/away split. Fixed before presentation.
+- **n=66, self.** The News and Experts agents ran about 25 and 29 web calls against a ~20 cap. No cost.
+- **n=67, manager.** v2 and v3 used season averages where recent form had moved: Barnes v Tavernier, and Villa's defence for Calvert-Lewin. The manager caught both. Fix: show season and last-six rates for player and opponent in the datapack.
+- **n=68, self.** At 10:45 UTC the session read "no GW17 transfers" from the public feed. The transfer had been made at 10:02. The feed hides moves until the deadline. Fix: never use `transfers/` before the deadline to say whether the manager has acted.
