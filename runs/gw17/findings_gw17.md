@@ -140,3 +140,15 @@ RECOMMENDATION ONLY. The manager raised an eye-test objection (Bournemouth decli
 - **Caution:** Barnes has 6 goals from 3.0 xG in his last six. The v2 rule still lost the backtest. This is one override, not a rule change.
 - **Bournemouth, GW1-10 v GW11-16:** goals 1.60 -> 1.00 a game, xG 1.93 -> 1.87. xG against 1.13 -> 1.76 (1.37 without the Arsenal match). Winless in four.
 - **Silva v Muharemović is now a coin flip.** Last-six xG against: Leeds 0.90, Bournemouth 1.76. Silva kept: DefCon in 4 of last 6 v 3, xGI 0.32 v 0.12, and he splits the Leeds pair (s10).
+
+## Update 2026-12-26 09:58 UTC - pick v4: Mateta -> Thiago, not Calvert-Lewin
+
+RECOMMENDATION ONLY. The manager challenged Calvert-Lewin's away form against in-form Villa. Checked on the data [live].
+
+- **Transfer:** Mateta (6.4) -> Thiago (7.9). 1 FT. Bank 0.0. XI as v3 with Thiago in for Calvert-Lewin. Bench: Leno; 1 Tavernier, 2 Muharemović, 3 Hall. Haaland (C), Groß (V).
+- **Why:** xGI screen using opponents' last-six xG against. GW17: Thiago 0.90 v Calvert-Lewin 0.43. GW18: 0.93 v 0.70. GW19: 0.78 v 0.87.
+- Villa last six: 1.00 xG against, 1.00 goals against. Ipswich last six: 2.08 and 2.50. The season Villa rate (1.54) hid this.
+- Calvert-Lewin away: 1 goal in 8 starts, 2.6 pts a start. Leeds xG for: 1.19 away, 2.01 home.
+- **Against:** Thiago has 0 goals in 6 away starts (2.0 pts a start), 4 yellows (4 in 13 starts), bank 0.0. The XI rule benches him (4.39 v Tavernier 5.93).
+- **Override** of the builder and prosecutor: both ranked Calvert-Lewin first on season rates, availability and bank. The last-six opponent numbers were not in their datapack.
+- **João Pedro (v3 plan):** not bought in GW17. Start decision due 26 Dec, after or near the deadline [community]. From bank 0.0, N.Jackson -> João Pedro needs funds from a second move at GW18. N.Jackson -> Calvert-Lewin (home GW19, GW20) is affordable.
