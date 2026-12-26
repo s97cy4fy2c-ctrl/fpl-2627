@@ -1,0 +1,135 @@
+{
+ "built": "2026-12-26T00:35Z",
+ "rows": [
+  {
+   "State": "Mateta>Calvert-Lewin + Calafiori>White",
+   "v1 rule": "+6.7",
+   "v2 (N1 cause)": "+10.2",
+   "Bank": "1.7",
+   "Fit": "15",
+   "Pens": "4",
+   "Nailed": "14",
+   "Best-7 xGI GW17-19": "13.06"
+  },
+  {
+   "State": "Mateta>Calvert-Lewin + Tavernier>O.Dango",
+   "v1 rule": "+4.9",
+   "v2 (N1 cause)": "+4.7",
+   "Bank": "1.8",
+   "Fit": "15",
+   "Pens": "4",
+   "Nailed": "14",
+   "Best-7 xGI GW17-19": "13.00"
+  },
+  {
+   "State": "Mateta>Calvert-Lewin + Leno>Verbruggen",
+   "v1 rule": "+4.4",
+   "v2 (N1 cause)": "+5.6",
+   "Bank": "0.9",
+   "Fit": "15",
+   "Pens": "4",
+   "Nailed": "14",
+   "Best-7 xGI GW17-19": "13.06"
+  },
+  {
+   "State": "Leno>Verbruggen",
+   "v1 rule": "+4.3",
+   "v2 (N1 cause)": "+5.5",
+   "Bank": "1.0",
+   "Fit": "14",
+   "Pens": "3",
+   "Nailed": "13",
+   "Best-7 xGI GW17-19": "12.21"
+  },
+  {
+   "State": "Mateta>Calvert-Lewin + Tavernier>Gomez",
+   "v1 rule": "+2.1",
+   "v2 (N1 cause)": "+7.5",
+   "Bank": "3.1",
+   "Fit": "15",
+   "Pens": "4",
+   "Nailed": "14",
+   "Best-7 xGI GW17-19": "12.64"
+  },
+  {
+   "State": "Mateta>Havertz",
+   "v1 rule": "+1.7",
+   "v2 (N1 cause)": "+0.5",
+   "Bank": "0.4",
+   "Fit": "15",
+   "Pens": "3",
+   "Nailed": "14",
+   "Best-7 xGI GW17-19": "12.61"
+  },
+  {
+   "State": "Mateta>Evanilson",
+   "v1 rule": "+1.7",
+   "v2 (N1 cause)": "+1.1",
+   "Bank": "1.2",
+   "Fit": "15",
+   "Pens": "3",
+   "Nailed": "14",
+   "Best-7 xGI GW17-19": "12.48"
+  },
+  {
+   "State": "Mateta>Barry",
+   "v1 rule": "+0.7",
+   "v2 (N1 cause)": "0.0",
+   "Bank": "2.2",
+   "Fit": "15",
+   "Pens": "4",
+   "Nailed": "14",
+   "Best-7 xGI GW17-19": "12.71"
+  },
+  {
+   "State": "PICK Mateta>Calvert-Lewin",
+   "v1 rule": "+0.2",
+   "v2 (N1 cause)": "0.0",
+   "Bank": "1.4",
+   "Fit": "15",
+   "Pens": "4",
+   "Nailed": "14",
+   "Best-7 xGI GW17-19": "13.06"
+  },
+  {
+   "State": "HOLD",
+   "v1 rule": "0.0",
+   "v2 (N1 cause)": "0.0",
+   "Bank": "1.5",
+   "Fit": "14",
+   "Pens": "3",
+   "Nailed": "13",
+   "Best-7 xGI GW17-19": "12.21"
+  },
+  {
+   "State": "Mateta>Thiago",
+   "v1 rule": "0.0",
+   "v2 (N1 cause)": "0.0",
+   "Bank": "0.0",
+   "Fit": "15",
+   "Pens": "4",
+   "Nailed": "13",
+   "Best-7 xGI GW17-19": "13.37"
+  },
+  {
+   "State": "Mateta>João Pedro",
+   "v1 rule": "0.0",
+   "v2 (N1 cause)": "0.0",
+   "Bank": "0.4",
+   "Fit": "15",
+   "Pens": "3",
+   "Nailed": "13",
+   "Best-7 xGI GW17-19": "12.92"
+  },
+  {
+   "State": "Pick + N.Jackson>Thiago (gut)",
+   "v1 rule": "-3.5",
+   "v2 (N1 cause)": "-3.6",
+   "Bank": "0.3",
+   "Fit": "15",
+   "Pens": "5",
+   "Nailed": "13",
+   "Best-7 xGI GW17-19": "14.03"
+  }
+ ]
+}
