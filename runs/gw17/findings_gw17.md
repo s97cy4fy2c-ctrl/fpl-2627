@@ -129,3 +129,14 @@ The pick is not top on the screen. The screen never decides (s2). The states abo
 - No press-conference news later than 23 Dec was found. Villa, Fulham, Everton, Man Utd and Ipswich pressers not found.
 - Mateta's return date: "some weeks" only [community, 23 Dec].
 - Effective ownership: not measurable.
+
+## Update 2026-12-26 01:26 UTC - pick v3: Barnes starts, Tavernier bench 1
+
+RECOMMENDATION ONLY. The manager raised an eye-test objection (Bournemouth declining, start Barnes). Checked on the data [live].
+
+- **Replaces** "XI 3-4-3 ... Wirtz, Tavernier" and "Bench ... 1 Barnes". New XI: Trafford; De Cuyper, Calafiori, Silva; Groß, Ødegaard, Wirtz, Barnes; Haaland, N.Jackson, Calvert-Lewin. Bench: Leno; 1 Tavernier, 2 Muharemović, 3 Hall.
+- **Overrides** the current XI rule (Tavernier 5.93 v Barnes 5.31) and the prosecutor. Agrees with the builder.
+- **Why:** last-six xGI, opponent-adjusted, for this fixture: Barnes 0.61 v Tavernier 0.35. The "level" figure above (0.43 v 0.41) used season rates and hid the trend. Barnes in 5 FDR 4 starts: 7.6 pts a game. Tavernier in GW13-16: 1, 2, 2, 3 pts, 71-80 mins in the last three. Barnes is first on pens.
+- **Caution:** Barnes has 6 goals from 3.0 xG in his last six. The v2 rule still lost the backtest. This is one override, not a rule change.
+- **Bournemouth, GW1-10 v GW11-16:** goals 1.60 -> 1.00 a game, xG 1.93 -> 1.87. xG against 1.13 -> 1.76 (1.37 without the Arsenal match). Winless in four.
+- **Silva v Muharemović is now a coin flip.** Last-six xG against: Leeds 0.90, Bournemouth 1.76. Silva kept: DefCon in 4 of last 6 v 3, xGI 0.32 v 0.12, and he splits the Leeds pair (s10).
