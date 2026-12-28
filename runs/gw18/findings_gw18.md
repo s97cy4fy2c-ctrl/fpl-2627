@@ -82,3 +82,23 @@ RECOMMENDATION ONLY. The manager rejected selling Thiago before COV (a). He is r
 - **Why Jackson:** LIV (h) this week. His xGI/90 is 0.38 at home, 0.87 away [live]. Against: 20, 2 and 9 pts in the last three.
 - **COV** have conceded 13 in the last four [live].
 - **O.Dango over Elvedi was close.** He was off at 60, 62 and 58 minutes in the last three, and has 8 returns from 4.6 xGI [live].
+
+## Update 2026-12-28 23:20 UTC - GW20-24 check (manager's question)
+
+RECOMMENDATION ONLY. v4 had counted GW20-21 at half weight and nothing after. Rerun to GW24 with each plan's best follow-up transfers. Screens only; they flatter transfers.
+
+Total v Hold, GW18 plus GW20-24 (weights 1, 1, 0.9, 0.8, 0.7), xG / blend:
+
+| Plan | FTs at GW20 | Total |
+|---|---|---|
+| Hold, Thiago out in GW20 | 3 | 0.0 / 0.0 |
+| Thiago -> João Pedro now | 2 | -0.3 / +1.2 |
+| v4: Jackson -> João Pedro + Calafiori -> Elvedi | 1 | -3.8 / -10.4 |
+| Jackson -> João Pedro + Wirtz -> O.Dango | 1 | -8.3 / -12.2 |
+
+- v4 wins this week (+1.4 / +1.2) and loses after, because Jackson has EVE (a), MUN (h), FUL (a), IPS (h) and two fewer FTs are left.
+- A GW20 Wildcard removes that cost: every plan can then reach the same squad. The Wildcard adds about 10 over GW20-24 on both screens for the Hold squad.
+- Break-even: v4 needs about a 74% chance of a GW20 Wildcard on the xG screen (1.4 v 3.8).
+- **Pick:** v4 with a planned GW20 Wildcard (60/40). Without that plan, hold both FTs and make Thiago -> João Pedro in GW20.
+- No confirmed blank or double before GW25 [live fixture list: 10 matches in each of GW20-26].
+- Wildcard targets named by both screens: João Pedro, Hinshelwood, Maddison.
