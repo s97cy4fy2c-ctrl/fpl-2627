@@ -65,3 +65,20 @@ RECOMMENDATION ONLY. The manager challenged the hold: a no-show is covered by th
 - **GW20 watch:** Tavernier -> Hinshelwood (5 starts, 5 goals, xGI 5.06; third BHA) or Maddison (FUL a).
 - **Ideas read and tested:** official Scout Selection (Trafford; De Cuyper, Hall, Ajer; B.Fernandes C, Rogers, Rashford, Barnes, Schade; Haaland, Thiago), FFS differentials (Rashford, Yeremy, Garner), Scout transfer radar (Barnes, Rashford, Neto, Ajer), Fix transfer tips, fplconsensus and one Reddit Free Hit model, and 12 r/FantasyPL threads (about 850 comments) [community, 28 Dec].
 - B.Fernandes (11.7) needs 3.8 more than Wirtz sells for. Out of reach without a hit.
+
+## Update 2026-12-28 23:10 UTC - pick v4: keep Thiago for Coventry, sell N.Jackson
+
+RECOMMENDATION ONLY. The manager rejected selling Thiago before COV (a). He is right on the order: GW19 is a Free Hit, so COV is the last week Thiago matters before ARS (a) in GW20. Sell him then.
+
+- **Transfers:** N.Jackson (sells 6.8) -> João Pedro (7.7) and Calafiori (sells 5.5) -> Elvedi (4.5). Bank 0.1. Both FTs, no hit. 1 FT at GW20 (derived: 0 left + 1, kept through the Free Hit).
+- **Abort:** if João Pedro is ruled out or called unlikely before 18:00 UTC on 29 Dec, keep Jackson.
+- **XI 3-4-3:** Trafford; De Cuyper, Muharemović, Silva; Barnes, Tavernier, Ødegaard, Groß; Haaland (C), Thiago, João Pedro. Bench: Leno; 1 Wirtz, 2 Hall, 3 Elvedi. Vice Barnes.
+- **Screens v Hold, João Pedro 75%** (GW18 xG / GW18 rule / GW18 plus half of GW20-21 xG):
+  - Jackson -> João Pedro + Calafiori -> Elvedi: +1.4 / +2.6 / +2.3.
+  - Jackson -> João Pedro + Wirtz -> O.Dango: +1.1 / +5.2 / +0.5.
+  - Thiago -> João Pedro (v3): +0.5 / +3.6 / +1.9.
+  - No João Pedro, Calafiori -> Bogle: +0.7 / -0.5 / +0.8.
+- At 50% to start: +1.0 / +0.9 / +1.9, +0.8 / +3.4 / +0.1.
+- **Why Jackson:** LIV (h) this week. His xGI/90 is 0.38 at home, 0.87 away [live]. Against: 20, 2 and 9 pts in the last three.
+- **COV** have conceded 13 in the last four [live].
+- **O.Dango over Elvedi was close.** He was off at 60, 62 and 58 minutes in the last three, and has 8 returns from 4.6 xGI [live].
