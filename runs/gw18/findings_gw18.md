@@ -47,3 +47,21 @@ Built 28 Dec 2026, 22:50 UTC. Live pull 22:40 UTC [live]. Deadline Tue 29 Dec 18
 - João Pedro rejected on minutes doubt. He started, scored 17 and went off injured at 65. The reason was sound; the outcome cost 15. Variance.
 - Barnes over Tavernier: 2 v 2. Silva over Muharemović: 2 v 1. Calafiori 0 (56 mins, booked).
 - Free Hit held: the GW17 Free Hit XI scored 78 with Haaland captain, 17 more than us. It was the best week on the v1 screen (+5.0 v +4.6). Grade with GW19.
+
+## Update 2026-12-28 23:04 UTC - pick v3: BUY João Pedro by default
+
+RECOMMENDATION ONLY. The manager challenged the hold: a no-show is covered by the bench, and GW19 is a Free Hit. He is right. v2 is replaced.
+
+- **Transfer:** Thiago (7.9) -> João Pedro (7.7). Default is BUY. Abort only if he is ruled out, or called unlikely, before 18:00 UTC on 29 Dec. Bank 0.2. 2 FTs at GW20 (derived: 1 left + 1, kept through the Free Hit).
+- **What was wrong:** v1/v2 scored a no-show as 0 and compared one week only. The search also needed 7+ starts, so Rashford and Hinshelwood never entered it.
+- **Search rerun:** 178 players, every 1, 2 and 3 move combination, -4 hits included, three screens, João Pedro at 50%, 75% and 100% to start. No hit combination won.
+- **Thiago -> João Pedro v Hold**, GW18 / GW18 plus half of GW20-21, no-show scored 4.0 [live, screens]:
+  - 40% to start: xG -0.1 / +1.3; rule +1.2; blend +0.2 / +2.5.
+  - 75%: xG +0.5 / +1.9; rule +3.6; blend +1.2 / +3.5.
+  - 100%: xG +0.9 / +2.3; rule +5.4; blend +1.9 / +4.2.
+- **Second move (75%), extra over Thiago -> João Pedro in GW18, xG / rule:** Calafiori -> Bogle +0.6 / -0.5; Calafiori -> White 0.0 / +1.5; Tavernier -> O.Dango -0.3 / +1.0; Tavernier -> Rashford -0.5 / -0.9; Tavernier -> Neto -0.4 / -0.5; Tavernier -> Manzambi -0.5 / +0.1; Tavernier -> Maddison -0.3 / +0.1; Tavernier -> Hinshelwood +0.1 / -0.9 (but +1.8 xG over the horizon); Wirtz -> Rogers -0.1 / -0.4; Wirtz -> Gibbs-White +0.9 / -0.4. None is clear on both. Keep the second FT.
+- **Upside alternative:** N.Jackson -> João Pedro + Calafiori -> Elvedi. Keeps Thiago for COV. 75%: xG +1.4 / +2.3; rule +2.6; blend +1.2 / +2.1. Uses both FTs.
+- **Free Hit week, rechecked with João Pedro in both squads:** gain GW18 +3.3 / +5.2 / +3.6; GW19 +3.3 / +6.8 / +4.9 (rule / v2 / xG). GW19 stands.
+- **GW20 watch:** Tavernier -> Hinshelwood (5 starts, 5 goals, xGI 5.06; third BHA) or Maddison (FUL a).
+- **Ideas read and tested:** official Scout Selection (Trafford; De Cuyper, Hall, Ajer; B.Fernandes C, Rogers, Rashford, Barnes, Schade; Haaland, Thiago), FFS differentials (Rashford, Yeremy, Garner), Scout transfer radar (Barnes, Rashford, Neto, Ajer), Fix transfer tips, fplconsensus and one Reddit Free Hit model, and 12 r/FantasyPL threads (about 850 comments) [community, 28 Dec].
+- B.Fernandes (11.7) needs 3.8 more than Wirtz sells for. Out of reach without a hit.
