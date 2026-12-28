@@ -1,0 +1,134 @@
+"""planner.py - whole-path FPL planner for entry 50930. Screen only: it ranks plans, it never decides (doctrine s2).
+Usage: python3 planner.py [--gw N] [--to N+6] [--p "João Pedro:CHE=0.75"] [--keep "Thiago:BRE"] [--buy "João Pedro:CHE"] [--paths fh19,fh19wc20] [--ft 2] [--xi] [--first "N.Jackson>João Pedro:CHE;Calafiori>Elvedi" | --first roll] [--alts 4]
+One score per player per week: xG screen blended with FPL pts/90, the points half shrunk for few starts. No price moves modelled."""
+import argparse,json,math,os,statistics as S,time,urllib.request as U
+from concurrent.futures import ThreadPoolExecutor as TP
+import numpy as np
+from scipy.optimize import milp,LinearConstraint,Bounds
+from scipy.sparse import coo_matrix
+API='https://fantasy.premierleague.com/api/'; ENTRY=50930; CACHE='/tmp/planner_cache.json'
+def get(p): return json.loads(U.urlopen(U.Request(API+p,headers={'User-Agent':'Mozilla/5.0'}),timeout=45).read())
+def pull():
+    if os.path.exists(CACHE) and time.time()-os.path.getmtime(CACHE)<900: return json.load(open(CACHE))
+    b=get('bootstrap-static/'); done=max([e['id'] for e in b['events'] if e['finished']] or [0]); cur=max([e['id'] for e in b['events'] if e['is_current']] or [done])
+    ids=[e['id'] for e in b['elements'] if e['starts']>=3]; pk=get(f'entry/{ENTRY}/event/{cur}/picks/'); ids+=[p['element'] for p in pk['picks'] if p['element'] not in ids]
+    with TP(12) as ex: h=dict(zip(map(str,ids),ex.map(lambda i:get(f'element-summary/{i}/')['history'],ids)))
+    d=dict(b=b,fx=get('fixtures/'),h=h,pk=pk,tr=get(f'entry/{ENTRY}/transfers/')); json.dump(d,open(CACHE,'w')); return d
+ap=argparse.ArgumentParser(); [ap.add_argument('--'+a,type=t,default=v) for a,t,v in [('gw',int,0),('to',int,0),('p',str,''),('keep',str,''),('buy',str,''),('ban',str,''),('paths',str,''),('ft',int,2),('first',str,''),('alts',int,0),('disc',float,.92),('ftval',float,.8),('pool',int,26)]]; ap.add_argument('--xi',action='store_true'); A=ap.parse_args()
+D=pull(); b=D['b']; T={t['id']:t['short_name'] for t in b['teams']}; E={e['id']:e for e in b['elements'] if str(e['id']) in D['h']}
+GW=A.gw or next(e['id'] for e in b['events'] if e['is_next']); TO=A.to or GW+6; WK=list(range(GW,TO+1))
+own=[p['element'] for p in D['pk']['picks']]; BANK=D['pk']['entry_history']['bank']/10
+buy={}; [buy.__setitem__(t['element_in'],t['element_in_cost']) for t in sorted(D['tr'],key=lambda t:t['time'])]
+def sell(i):
+    n=E[i]['now_cost']; q=buy.get(i,155 if E[i]['web_name']=='Haaland' else n); return (q+(n-q)//2 if n>q else n)/10
+COST={i:(sell(i) if i in own else e['now_cost']/10) for i,e in E.items()}
+def find(s):
+    n,_,c=s.strip().partition(':'); r=[i for i,e in E.items() if e['web_name']==n and (not c or T[e['team']]==c)]; assert r,'unknown player '+s; return max(r,key=lambda i:E[i]['minutes'])
+lst=lambda s:[find(x) for x in s.split(',') if x.strip()]
+PST={find(x.split('=')[0]):float(x.split('=')[1]) for x in A.p.split(',') if '=' in x}
+for i,e in E.items():
+    if e['status']=='d' and i not in PST: PST[i]=(e['chance_of_playing_next_round'] or 0)/100
+# team rates: 50/50 season and last six
+xc={}; FX={}
+for i,e in E.items():
+    for h in D['h'][str(i)]:
+        if h['minutes']>=90: xc.setdefault(e['team'],{})[h['round']]=float(h['expected_goals_conceded'])
+for f in D['fx']:
+    if f['event']: FX.setdefault((f['team_h'],f['event']),[]).append((f['team_a'],1,f['team_h_difficulty'])); FX.setdefault((f['team_a'],f['event']),[]).append((f['team_h'],0,f['team_a_difficulty']))
+xf={}
+for (t,g),l in FX.items():
+    for o,_,_ in l:
+        if g in xc.get(o,{}): xf.setdefault(t,{})[g]=xc[o][g]
+def mix(x):
+    a={t:S.mean(v.values()) for t,v in x.items()}; r={t:S.mean([v[g] for g in sorted(v)][-6:]) for t,v in x.items()}; m=S.mean(a.values()); n=S.mean(r.values()); return {t:.5*a[t]/m+.5*r[t]/n for t in x},m
+DEFI,mx=mix(xc); ATT,_=mix(xf); PG={1:10,2:6,3:5,4:4}; CS={1:4,2:4,3:1,4:0}; DC={2:10,3:12,4:12}
+def base(i):
+    e=E[i]; h=[x for x in D['h'][str(i)] if x['starts']]; k=e['element_type']
+    if len(h)<3: return None
+    def r(L):
+        w=sum(x['minutes']/90*DEFI[x['opponent_team']] for x in L) or 1; return sum(float(x['expected_goals']) for x in L)/w,sum(float(x['expected_assists']) for x in L)/w
+    s,l=r(h),r(h[-6:]); m=min(1,sum(x['minutes'] for x in h[-6:])/len(h[-6:])/90)
+    return dict(G=(s[0]+l[0])/2,A=(s[1]+l[1])/2,m=m,dc=sum((x['defensive_contribution'] or 0)>=DC.get(k,99) for x in h)/len(h),sv=sum(x['saves'] or 0 for x in h[-6:])/len(h[-6:])/3 if k==1 else 0,p90=e['total_points']/max(e['minutes'],1)*90,w=len(h)/(len(h)+10),recent=sum(x['minutes'] for x in D['h'][str(i)][-3:]))
+BS={i:base(i) for i in E}
+def score(i,g,fit=False):
+    q=BS[i]; e=E[i]; k=e['element_type']
+    if q is None or (e['status'] in 'isun' and g<=GW+1): return 0.
+    t=0
+    for o,home,fd in FX.get((e['team'],g),[]):
+        d=DEFI[o]*(1.09 if home else .91)*q['m']; gp,ap_=PG[k]*q['G']*d,3*q['A']*d; lam=mx*DEFI[e['team']]*ATT[o]*(.91 if home else 1.09); cs=math.exp(-lam)
+        x=2+gp+ap_+CS[k]*cs-(.4*lam if k<3 else 0)+2*q['dc']+q['sv']+.14*(gp+ap_); y=q['p90']*(1+.15*(3-fd))*.85
+        t+=.5*x+.5*(q['w']*y+(1-q['w'])*x)
+    p=PST.get(i,1) if g==GW and not fit else 1
+    return p*t+(1-p)*3.8  # a no-show is covered by the first sub
+elig=[i for i,e in E.items() if BS[i] and (i in own or e['web_name'] in A.first or i in lst(A.buy) or (e['status'] in 'ad' and BS[i]['recent']>=90))]
+SC={(i,g):score(i,g) for i in elig for g in WK}; tot={i:sum(SC[i,g]*A.disc**(g-GW) for g in WK) for i in elig}
+FIRST=None if not A.first else [] if A.first=='roll' else [tuple(find(z) for z in m.split('>')) for m in A.first.split(';')]
+P=set(own)|set(lst(A.keep))|set(lst(A.buy))|{x for m in FIRST or [] for x in m}
+for k in (1,2,3,4):
+    L=[i for i in elig if E[i]['element_type']==k]
+    for key in (tot.get,lambda i:SC[i,GW],lambda i:tot[i]/COST[i]): P|=set(sorted(L,key=key,reverse=True)[:A.pool//(3 if k==1 else 1)//2])
+P=[i for i in P if i not in lst(A.ban)]; n=len(P); nm=lambda i:f"{E[i]['web_name']}[{T[E[i]['team']]}]"
+FORM={1:(2,1,1),2:(5,3,5),3:(5,2,5),4:(3,1,3)}; CAP=next((i for i in own if E[i]['web_name']=='Haaland'),None)
+def freehit(g):
+    c=np.r_[np.zeros(n),[-SC[i,g] for i in P]]; R=[];lo=[];hi=[]
+    def con(v,l,h): R.append(v);lo.append(l);hi.append(h)
+    for k,(q,l,h) in FORM.items():
+        f=np.array([E[i]['element_type']==k for i in P],float); con(np.r_[f,np.zeros(n)],q,q); con(np.r_[np.zeros(n),f],l,h)
+    for t in {E[i]['team'] for i in P}: con(np.r_[[E[i]['team']==t for i in P],np.zeros(n)],0,3)
+    con(np.r_[[COST[i] for i in P],np.zeros(n)],0,sum(COST[i] for i in own)+BANK+1e-6); con(np.r_[np.zeros(n),np.ones(n)],11,11); R=np.vstack(R+[np.c_[-np.eye(n),np.eye(n)]]); s=milp(c,constraints=LinearConstraint(R,lo+[-1]*n,hi+[0]*n),integrality=np.ones(2*n),bounds=Bounds(0,1))
+    y=[P[j] for j in range(n) if s.x[n+j]>.5]; return -s.fun+max(SC[i,g] for i in y),y
+def solve(fh=None,wc=None,first=None,limit=40,cuts=()):
+    """first: list of (out,in) forced in the opening week, [] = no move, None = free choice"""
+    W=[g for g in WK if g!=fh]; K=len(W); N=4*n*K+2*K; Z=lambda k,j:3*n*K+2*K+k*n+j; X=lambda k,j:k*n+j; Y=lambda k,j:(K+k)*n+j; B=lambda k,j:(2*K+k)*n+j; F=lambda k:3*n*K+k; H=lambda k:3*n*K+K+k
+    c=np.zeros(N); r,q,v,lo,hi=[],[],[],[],[]
+    def con(t,l,h):
+        for a,x in t: r.append(len(lo)); q.append(a); v.append(x)
+        lo.append(l); hi.append(h)
+    ub=np.ones(N)
+    for k,g in enumerate(W):
+        w=A.disc**(g-GW)
+        for j,i in enumerate(P): c[Y(k,j)]-=w*SC[i,g]*.95; c[X(k,j)]-=w*SC[i,g]*.05; con([(Y(k,j),1),(X(k,j),-1)],-1,0); c[Z(k,j)]-=w*SC[i,g]; con([(Z(k,j),1),(Y(k,j),-1)],-1,0)
+        for t,(a,l,h) in FORM.items():
+            J=[j for j in range(n) if E[P[j]]['element_type']==t]; con([(X(k,j),1) for j in J],a,a); con([(Y(k,j),1) for j in J],l,h)
+        con([(Y(k,j),1) for j in range(n)],11,11); con([(Z(k,j),1) for j in range(n)],1,1); con([(X(k,j),COST[P[j]]) for j in range(n)],0,sum(COST[i] for i in own)+BANK+1e-6)
+        for t in {E[i]['team'] for i in P}: con([(X(k,j),1) for j in range(n) if E[P[j]]['team']==t],0,3)
+        for j,i in enumerate(P):
+            if k: con([(B(k,j),1),(X(k,j),-1),(X(k-1,j),1)],0,9)
+            else: con([(B(k,j),1),(X(k,j),-1)],-float(i in own),9)
+        ub[F(k)]=5; ub[H(k)]=0 if g!=wc else 15; c[H(k)]=0
+        con([(B(k,j),1) for j in range(n)]+[(F(k),-1),(H(k),-1)],-99,0)
+        if k: 
+            gain=1-(W[k-1]==wc)  # official rules: no extra transfer after a Free Hit or Wildcard week, saved ones are kept
+            con([(F(k),1),(F(k-1),-1)]+[(B(k-1,j),1) for j in range(n)]+[(H(k-1),-1)],-9,gain)
+        else: con([(F(0),1)],A.ft,A.ft)
+    c[F(K-1)]-=A.ftval; [c.__setitem__(B(K-1,j),c[B(K-1,j)]+A.ftval) for j in range(n)]
+    for i in lst(A.keep): con([(X(0,P.index(i)),1)],1,1)
+    for i in lst(A.buy): con([(X(0,P.index(i)),1)],1,1)
+    if first is not None:
+        sq=set(own)-{o for o,_ in first}|{x for _,x in first}; [con([(X(0,j),1)],float(i in sq),float(i in sq)) for j,i in enumerate(P)]
+    for u in cuts: con([(B(0,P.index(i)),1) for i in u],0,len(u)-1) if u else con([(B(0,j),1) for j in range(n)],1,9)
+    s=milp(c,constraints=LinearConstraint(coo_matrix((v,(r,q)),shape=(len(lo),N)).tocsr(),lo,hi),integrality=np.r_[np.ones(3*n*K),np.zeros(2*K),np.ones(n*K)],bounds=Bounds(np.zeros(N),ub),options=dict(time_limit=limit,mip_rel_gap=.0015))
+    if s.x is None: return None
+    val=-s.fun; prev=set(own); log=[]
+    for k,g in enumerate(W):
+        sq={P[j] for j in range(n) if s.x[X(k,j)]>.5}; y=[P[j] for j in range(n) if s.x[Y(k,j)]>.5]; log.append((g,sorted(prev-sq,key=lambda i:E[i]['element_type']),sorted(sq-prev,key=lambda i:E[i]['element_type']),y,sorted(sq-set(y),key=lambda i:-SC[i,g]))); prev=sq
+    if fh: z,fx_=freehit(fh); val+=z*A.disc**(fh-GW)
+    return dict(val=val,log=log,fh=(fh,fx_) if fh else None)
+def show(t,r,base):
+    print(f"\n{t}: total {r['val']:.1f} ({r['val']-base:+.1f} v first path)"); 
+    for g,o,i,y,be in r['log']:
+        if o or A.xi and g==GW: print(f"  GW{g}: "+(', '.join(map(nm,o))+' -> '+', '.join(map(nm,i)) if o else 'roll')+(f"\n     XI {', '.join(map(nm,y))} | bench {', '.join(map(nm,be))}" if A.xi and g==GW else ''))
+        elif g==GW: print(f'  GW{g}: roll')
+if __name__=='__main__':
+    print(f"GW{GW}-{TO} | bank {BANK} | FTs {A.ft} | pool {n} | doubts {{ {', '.join(f'{nm(i)} {p}' for i,p in PST.items() if i in P)} }}")
+    paths=[x for x in A.paths.split(',') if x] or ['none']; base=None
+    for x in paths:
+        fh=int(x[2:4]) if x.startswith('fh') else None; wc=int(x.split('wc')[1]) if 'wc' in x else None; r=solve(fh,wc,FIRST)
+        if r is None: print(x,'no solution'); continue
+        base=r['val'] if base is None else base; show(x,r,base)
+        cut=[r['log'][0][2]]
+        for a in range(A.alts):
+            q=solve(fh,wc,cuts=cut)
+            if q is None: break
+            o,i=q['log'][0][1:3]; cut.append(i); print(f"  alt GW{GW}: {q['val']-r['val']:+.1f} "+(', '.join(map(nm,o))+' -> '+', '.join(map(nm,i)) if o else 'roll'))
+        if r['fh']: print(f"  Free Hit GW{r['fh'][0]}: "+', '.join(map(nm,sorted(r['fh'][1],key=lambda i:E[i]['element_type']))))
