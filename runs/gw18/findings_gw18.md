@@ -102,3 +102,21 @@ Total v Hold, GW18 plus GW20-24 (weights 1, 1, 0.9, 0.8, 0.7), xG / blend:
 - **Pick:** v4 with a planned GW20 Wildcard (60/40). Without that plan, hold both FTs and make Thiago -> João Pedro in GW20.
 - No confirmed blank or double before GW25 [live fixture list: 10 matches in each of GW20-26].
 - Wildcard targets named by both screens: João Pedro, Hinshelwood, Maddison.
+
+## Update 2026-12-28 23:25 UTC - whole-path totals from planner.py (replaces every earlier screen)
+
+One score, GW18-24, chips and later transfers optimised together. João Pedro 75%, 2 FTs, screens only. Points:
+
+| First move (GW18) | FH19, no Wildcard | FH19 + WC20 | FH19 + WC22 |
+|---|---|---|---|
+| Roll | 369.0 | 377.3 | 375.4 |
+| Thiago > João Pedro | 370.2 | 378.5 | 376.6 |
+| Jackson > João Pedro + Calafiori > Elvedi | 366.3 | 378.5 | 374.6 |
+| Jackson > João Pedro + Wirtz > O.Dango | 364.4 | 378.9 | 373.5 |
+| Jackson > João Pedro + Wirtz > Hinshelwood | 367.8 | 379.2 | 375.5 |
+| Thiago > João Pedro + Ødegaard > Hinshelwood | 370.6 | 378.9 | 377.0 |
+
+- Free Hit GW19 beats GW18 by 4.5 (roll line).
+- A GW20 Wildcard is worth about 8. The GW18 move is worth 1 to 2.
+- With WC20, selling Thiago or Jackson is level. Without it, selling Jackson costs about 3 to 6.
+- Limits: no price moves, no bans, no doubles, doubts applied to GW18 only.
