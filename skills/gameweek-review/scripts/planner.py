@@ -7,7 +7,9 @@ TARGET SQUAD:         planner.py --paths fh19wc20 --squad 20
 CAPTAIN:              printed every run for the opening week
 CHIP TIMING:          planner.py --to 37 --paths fh19wc20,fh19wc31 --moves "MCI-MUN:30>32,FUL-LIV:30>32" --bb 32   expected blanks and doubles, and a Bench Boost week. Slow.
 Other options: --gw N --to N --p "João Pedro:CHE=0.75" --keep --buy --ban --xi --save file.json (projections, for grading later)
-Free transfers, bank and selling prices come from fpl_state.py. Not modelled: price moves, bans, doubles after the opening week's doubts."""
+Free transfers, bank and selling prices come from fpl_state.py. Not modelled: price moves, bans, why a player missed matches.
+Start chance and thin records: availability.py. --start "Name:CLB=0.85" sets a player's chance for every week (use it after an injury).
+--sweep N   every legal single swap against making no move, finalists re-run a fifth worse. Run this before naming anyone."""
 import sys
 import argparse,json,math,os,statistics as S,time,urllib.request as U
 from concurrent.futures import ThreadPoolExecutor as TP
@@ -15,7 +17,7 @@ import numpy as np
 from scipy.optimize import milp,LinearConstraint,Bounds
 from scipy.sparse import coo_matrix
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-import fpl_state as FS
+import fpl_state as FS, availability as AV
 API='https://fantasy.premierleague.com/api/'; ENTRY=50930; CACHE='/tmp/planner_cache_v2.json'
 def get(p): return json.loads(U.urlopen(U.Request(API+p,headers={'User-Agent':'Mozilla/5.0'}),timeout=45).read())
 def pull():
@@ -24,7 +26,7 @@ def pull():
     ids=[e['id'] for e in b['elements'] if e['starts']>=3]; hi=get(f'entry/{ENTRY}/history/'); pk=get(f"entry/{ENTRY}/event/{FS.squad_event(hi['chips'],cur)}/picks/"); ids+=[p['element'] for p in pk['picks'] if p['element'] not in ids]
     with TP(12) as ex: h=dict(zip(map(str,ids),ex.map(lambda i:get(f'element-summary/{i}/')['history'],ids)))
     d=dict(b=b,fx=get('fixtures/'),h=h,pk=pk,hi=hi,tr=get(f'entry/{ENTRY}/transfers/')); json.dump(d,open(CACHE,'w')); return d
-ap=argparse.ArgumentParser(); [ap.add_argument('--'+a,type=t,default=v) for a,t,v in [('gw',int,0),('to',int,0),('p',str,''),('keep',str,''),('buy',str,''),('ban',str,''),('paths',str,''),('ft',int,-1),('compare',str,''),('weeks',str,''),('squad',int,0),('moves',str,''),('bb',int,0),('save',str,''),('first',str,''),('alts',int,0),('disc',float,.92),('ftval',float,.8),('pool',int,26)]]; ap.add_argument('--xi',action='store_true'); A=ap.parse_args()
+ap=argparse.ArgumentParser(); [ap.add_argument('--'+a,type=t,default=v) for a,t,v in [('gw',int,0),('to',int,0),('p',str,''),('keep',str,''),('buy',str,''),('ban',str,''),('paths',str,''),('ft',int,-1),('compare',str,''),('weeks',str,''),('squad',int,0),('moves',str,''),('bb',int,0),('save',str,''),('first',str,''),('start',str,''),('sweep',int,0),('alts',int,0),('disc',float,.92),('ftval',float,.8),('pool',int,26)]]; ap.add_argument('--xi',action='store_true'); A=ap.parse_args()
 D=pull(); b=D['b']; T={t['id']:t['short_name'] for t in b['teams']}; E={e['id']:e for e in b['elements'] if str(e['id']) in D['h']}
 GW=A.gw or next(e['id'] for e in b['events'] if e['is_next']); TO=A.to or GW+6; WK=list(range(GW,TO+1))
 own=[p['element'] for p in D['pk']['picks']]; BANK=D['pk']['entry_history']['bank']/10
@@ -36,7 +38,9 @@ def find(s):
 lst=lambda s:[find(x) for x in s.split(',') if x.strip()]
 PST={find(x.split('=')[0]):float(x.split('=')[1]) for x in A.p.split(',') if '=' in x}
 for i,e in E.items():
-    if e['status']=='d' and i not in PST: PST[i]=(e['chance_of_playing_next_round'] or 0)/100
+    if e['status']=='d' and i not in PST: PST[i]=(e['chance_of_playing_next_round'] or 0)/100*AV.start_chance(D['h'][str(i)])
+START={i:AV.start_chance(D['h'][str(i)]) for i in E}; START.update({find(x.split('=')[0]):float(x.split('=')[1]) for x in A.start.split(',') if '=' in x})
+MINS={i:sum(x['minutes'] for x in D['h'][str(i)]) for i in E}
 # team rates: 50/50 season and last six
 xc={}; FX={}
 for i,e in E.items():
@@ -63,7 +67,7 @@ def base(i):
     s,l=r(h),r(h[-6:]); m=min(1,sum(x['minutes'] for x in h[-6:])/len(h[-6:])/90)
     return dict(G=(s[0]+l[0])/2,A=(s[1]+l[1])/2,m=m,dc=sum((x['defensive_contribution'] or 0)>=DC.get(k,99) for x in h)/len(h),sv=sum(x['saves'] or 0 for x in h[-6:])/len(h[-6:])/3 if k==1 else 0,p90=e['total_points']/max(e['minutes'],1)*90,w=len(h)/(len(h)+10),recent=sum(x['minutes'] for x in D['h'][str(i)][-3:]))
 BS={i:base(i) for i in E}
-def score(i,g,fit=False):
+def raw(i,g):
     q=BS[i]; e=E[i]; k=e['element_type']
     if q is None or (e['status'] in 'isun' and g<=GW+1): return 0.
     t=0
@@ -71,8 +75,13 @@ def score(i,g,fit=False):
         d=DEFI[o]*(1.09 if home else .91)*q['m']; gp,ap_=PG[k]*q['G']*d,3*q['A']*d; lam=mx*DEFI[e['team']]*ATT[o]*(.91 if home else 1.09); cs=math.exp(-lam)
         x=2+gp+ap_+CS[k]*cs-(.4*lam if k<3 else 0)+2*q['dc']+q['sv']+.14*(gp+ap_); y=q['p90']*(1+.15*(3-fd))*.85
         t+=.5*x+.5*(q['w']*y+(1-q['w'])*x)
-    p=PST.get(i,1) if g==GW and not fit else 1
-    return p*t+(1-p)*3.8  # a no-show is covered by the first sub
+    return t
+AVG={k:S.mean([raw(i,GW) for i in E if BS[i] and E[i]['element_type']==k and BS[i]['recent']>=90 and FX.get((E[i]['team'],GW))] or [3.5]) for k in (1,2,3,4)}
+def score(i,g,fit=False):
+    t=raw(i,g)
+    if not t: return 0.
+    n_=len(FX.get((E[i]['team'],g),[])) or 1; p=PST.get(i,START[i]) if g==GW and not fit else START[i]
+    return n_*AV.expected(AV.trust(t/n_,MINS[i],AVG[E[i]['element_type']]),p)
 elig=[i for i,e in E.items() if BS[i] and (i in own or e['web_name'] in A.first or e['web_name'] in A.compare or i in lst(A.buy) or (e['status'] in 'ad' and BS[i]['recent']>=90))]
 SC={(i,g):score(i,g) for i in elig for g in WK}; tot={i:sum(SC[i,g]*A.disc**(g-GW) for g in WK) for i in elig}
 FIRST=None if not A.first else [] if A.first=='roll' else [tuple(find(z) for z in m.split('>')) for m in A.first.split(';')]
@@ -80,6 +89,28 @@ P=set(own)|set(lst(A.keep))|set(lst(A.buy))|{x for m in FIRST or [] for x in m}
 for k in (1,2,3,4):
     L=[i for i in elig if E[i]['element_type']==k]
     for key in (tot.get,lambda i:SC[i,GW],lambda i:tot[i]/COST[i]): P|=set(sorted(L,key=key,reverse=True)[:A.pool//(3 if k==1 else 1)//2])
+def best_xi(sq,g):
+    by={k:sorted((SC[i,g] for i in sq if E[i]['element_type']==k),reverse=True) for k in (1,2,3,4)}
+    return by[1][0]+max(sum(by[2][:d])+sum(by[3][:m])+sum(by[4][:10-d-m]) for d in range(3,6) for m in range(2,6) if 1<=10-d-m<=3)
+def swaps():
+    """every legal affordable single swap: (gain this week, gain a week over the four after next, out, in)"""
+    team=lambda i:E[i]['team']; W=[g for g in WK if g>GW+1][:4]; h0=best_xi(own,GW); h1={g:best_xi(own,g) for g in W}; r=[]
+    for o in own:
+        for i in elig:
+            if i in own or i in lst(A.ban) or E[i]['element_type']!=E[o]['element_type'] or COST[i]>COST[o]+BANK+1e-9: continue
+            q=[x for x in own if x!=o]+[i]
+            if sum(team(x)==team(i) for x in q)<=3: r.append((best_xi(q,GW)-h0,S.mean(best_xi(q,g)-h1[g] for g in W),o,i))
+    return r
+def shortlist(r,k):
+    out=[]
+    for key in (lambda x:x[0]+4*x[1],lambda x:x[0]):
+        seen=set()
+        for x in sorted(r,key=key,reverse=True):
+            if x[3] in seen: continue
+            seen.add(x[3]); out+=[x] if x not in out else []
+            if len(seen)==k: break
+    return out
+SWEEP=swaps() if A.sweep else []; SHORT=shortlist(SWEEP,A.sweep) if A.sweep else []; P|={x[3] for x in SHORT}
 P=[i for i in P if i not in lst(A.ban)]; n=len(P); nm=lambda i:f"{E[i]['web_name']}[{T[E[i]['team']]}]"
 FORM={1:(2,1,1),2:(5,3,5),3:(5,2,5),4:(3,1,3)}; CAP=next((i for i in own if E[i]['web_name']=='Haaland'),None)
 def freehit(g):
@@ -137,6 +168,18 @@ def compare():
     a,_,z=(A.weeks or f'{GW}-{GW+3}').partition('-'); wk=range(int(a),int(z or a)+1); L=lst(A.compare); m={i:S.mean(score(i,g,True) for g in wk) for i in L}
     print(f'\nWHO, GW{a}-{z or a}, points a game if fit. Plan: {nm(L[0])} {m[L[0]]:.2f}')
     for i in sorted(L[1:],key=lambda i:-m[i]): print(f"  {nm(i):24s} {m[i]:.2f}  edge {m[i]-m[L[0]]:+.2f}  {FS.verdict(m[i]-m[L[0]])}  | price {COST[i]:.1f} v {COST[L[0]]:.1f} | owned {E[i]['selected_by_percent']}%")
+def sweep(fh=None):
+    """the whole market against doing nothing, each finalist re-run with its projection cut by a fifth"""
+    hold=solve(fh,None,[])['val']; print(f'MARKET SWEEP: {len(SWEEP)} legal single swaps tested. Value to GW{TO} against making no move:'); rows=[]
+    for a,b_,o,i in SHORT:
+        r=solve(fh,None,[(o,i)]); keep={g:SC[i,g] for g in WK}
+        for g in WK: SC[i,g]*=.8
+        q=solve(fh,None,[(o,i)])
+        for g in WK: SC[i,g]=keep[g]
+        if r and q: rows.append((r['val']-hold,q['val']-hold,a,b_,o,i))
+    for v,w,a,b_,o,i in sorted(rows,reverse=True):
+        tag='STANDS' if min(v,w)>=0 else 'FRAGILE' if v>0 else 'no'
+        print(f'  {tag:8s}{nm(o)} -> {nm(i)}: {v:+.1f}, a fifth worse {w:+.1f} | GW{GW} {a:+.1f} | later {b_:+.1f} a week | starts {START[i]:.0%}, {MINS[i]} mins')
 def captains():
     r=sorted(((E[i]['web_name'],score(i,GW)) for i in own if BS[i]),key=lambda x:-x[1])[:4]; hh=[x for x in ((E[i]['web_name'],score(i,GW)) for i in own if BS[i]) if x[0]=='Haaland']
     print(f"CAPTAIN GW{GW}: {FS.captain(r+[h for h in hh if h not in r])} | "+', '.join(f'{n_} {v:.1f}' for n_,v in r)+' (single points)')
@@ -144,6 +187,7 @@ if __name__=='__main__':
     print(f"GW{GW}-{TO} | bank {BANK} | FTs {A.ft} | pool {n} | doubts {{ {', '.join(f'{nm(i)} {p}' for i,p in PST.items() if i in P)} }}")
     captains()
     if A.save: json.dump(dict(gw=GW,made=time.strftime('%Y-%m-%dT%H:%MZ',time.gmtime()),next=[[i,E[i]['web_name'],round(score(i,GW),2),round(S.mean(score(i,g,True) for g in range(GW,GW+4)),2)] for i in elig]),open(A.save,'w'),ensure_ascii=False)
+    if A.sweep: sweep(int(A.paths[2:4]) if A.paths.startswith('fh') else None); sys.exit()
     if A.compare: compare(); sys.exit()
     paths=[x for x in A.paths.split(',') if x] or ['none']; base=None
     for x in paths:

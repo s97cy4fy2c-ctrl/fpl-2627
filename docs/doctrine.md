@@ -269,7 +269,8 @@ Option A of `case_study_gw17.md`. Ben ruled it at 00:15 UTC. It replaces "look a
 - **Captain:** Haaland unless beaten by 1 point. Ben can overrule; the running cost is shown.
 - **A doubt is a cost, not a ban.** Price it. The bench covers a no-show.
 - **Why these numbers:** in 81,000 past pairs, edges under 0.5 won 50% of the time, 0.5 to 1.0 won 57%, and above 1.0 about 65%. They were measured on a simpler score, so recheck them after GW28.
-- **What the score can't see:** players with few starts, price moves, bans, doubles. Say so when it matters.
+- **Test before you name (29 Dec).** No transfer is named until `planner.py --sweep` has tried every legal swap against making no move, and the pick survives a fifth off its projection. The planner now prices the chance of starting and pulls thin records towards the average.
+- **What the score can't see:** why someone missed matches, price moves, bans, doubles. Say so when it matters.
 
 **The advisor's job.** Ben asked for a consultant, not a calculator.
 - Give your own view first, with how sure you are and what would change it.

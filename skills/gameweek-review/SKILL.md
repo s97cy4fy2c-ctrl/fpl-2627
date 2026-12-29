@@ -46,7 +46,10 @@ Do all the checking first. Show the pick once.
 
 1. **Facts and stats.** `fpl_state.py`; `setpieces.py` against the latest snapshot; `evidence.py <targets> --pool 12`. That prints team xG for and against, and each player's points, xGI, minutes, DefCon, penalties and next four opponents: season, last six, home and away.
 2. **Every source, every week.** All of the list below. None is skipped because the pick looks obvious. Names go to step 3. Injury and role news changes the slot.
-3. **Who.** `planner.py --compare "<plan player>,<challengers>" --weeks <the block>`. It prints the verdict.
+3. **Who: the whole market first.** `planner.py --sweep 5 --paths <plan's chips> --to <N+8> --p <doubts> --start "<player back from injury>=0.85"`. It tests every legal single swap against making no move, then reruns each finalist with his projection cut by a fifth. **No name goes to Ben before this has run.**
+   - STANDS: recommend it. FRAGILE: show it as a gamble, never as the pick. Nothing stands: say hold, and say it was tested.
+   - Where one of our players or a finalist is more than 1 point from two outside projections, find out why and say so.
+   - Then, for the plan's own names: `planner.py --compare "<plan player>,<challengers>" --weeks <the block>`. It prints the verdict.
 4. **When.** `planner.py --paths <plan's chips> --first ... ` for the planned move, `roll`, and any challenger. A gap under 2 points is level. If the move is in the plan and the timing is level, make it now.
 5. **Doubts.** Give a doubtful player a start chance and rerun at 25 points either side. The bench covers a no-show, so a doubt is a cost and not a ban.
 6. **Legal.** `check_squad.py`.
@@ -85,7 +88,7 @@ SOURCES        what was read, with the best idea from each, and what was missed
 
 ## C. Challenge
 
-One round. Check the point against live data, then answer with one of these:
+One round. Rerun the sweep with his point in it before answering. The answer to "why not X?" is always X against making no move, never X against the last favourite. If his point shows something the tools should have caught, fix it the same day with a test and a replay on past gameweeks, and log it. A promise to be more careful is not a fix. Check the point against live data, then answer with one of these:
 - **New fact**: it changes the slot. Replan it.
 - **Beats the margin**: change the pick and say by how much.
 - **Level, your choice**: give your lean and stop. Don't present a new favourite.
@@ -116,7 +119,7 @@ At a **method review** (after GW19 and GW28), also check the margins against `pl
 
 - After a Free Hit, the API shows the one-week team. `fpl_state.py` handles it; a raw picks call doesn't.
 - The public transfers feed hides moves until the deadline. Never use it to say Ben hasn't acted.
-- The planner ignores price moves, bans and doubles, and can't judge a player with few starts. Check those by eye and say so.
+- The planner ignores price moves, bans and doubles, and doesn't know why someone missed matches. It reads recent starts, so give a player back from injury his real chance with `--start`.
 - Sandbox files vanish. Commit work to the run branch as you go. Prefix your variables if agents share the sandbox.
 - Reddit goes one call at a time, never beside a bulk pull.
 - Read this file from the repo, not `/mnt/skills`.

@@ -930,7 +930,14 @@ Settled by this ruling: `planner.py` goes to main. The official Free Hit rule te
 - **n=74, manager (29 Dec).** The advisor recommended a GW20 Wildcard at "about 8 points" from a planner that stopped at GW24, and then asked Ben to decide it. It never counted what saving the chip is worth. Simulated to GW37, GW20 v saving runs from +4 to -8. Advice reversed at 01:30 UTC: keep it. Fix: s4 and SKILL.md, chips are valued to the end of the window and given as advice; planner options `--moves` and `--bb`.
 - **n=75, manager (29 Dec).** The SKILL.md rewrite cut the source list to Reddit and Scout. Ben asked. Restored as a fixed table with a SOURCES line in every brief; `evidence.py` added for team and player stats.
 
+- **n=76, manager (29 Dec).** The planner had no chance of starting. Anyone with three starts was scored as if he plays every match, using only the matches he started. Ben asked why Hinshelwood's ten quiet gameweeks were ignored: this is why. Replayed over GW6-17 (2,866 player-matches, earlier data only), the planner's top 20 a week was predicted 5.3 and returned 4.18. Players who had started under 60% of matches were predicted 3.4 and returned 2.2. Fix: `availability.py` (start chance, thin records pulled to the average). Top 20 now returns 4.75, better in both halves and in 8 of 12 gameweeks. Hinshelwood falls to 29th for GW18.
+- **n=77, manager (29 Dec).** Transfers were recommended after testing about a dozen names. Fix: `planner.py --sweep` tests every legal swap against making no move and reruns finalists a fifth worse.
+- **n=78, manager (29 Dec).** Advice moved whenever Ben pushed, because each answer was compared with the last favourite and not with making no move. Fix: SKILL.md C.
+
 ### For the next method review
+
+- `plans/proj_gw18.json` is the old method and `plans/proj_gw18_v2.json` the fixed one, both saved before the deadline. Grade both.
+- The planner had Thiago 1 to 1.5 points below outside projections for GW18. See who was nearer.
 
 - Does the margin hold on the planner's own projections (`plans/proj_*.json`)?
 - The two XI-rule tests disagree. Leave the rule until more weeks are in.
