@@ -47,3 +47,10 @@ For the review: when a source disagrees, look for a third source. Don't explain 
 Planner / FPL Brain / Solio, then average: Barnes 4.6/5.22/5.26 (5.0); Thiago 3.9/5.33/5.40 (4.9); Tavernier 4.2/5.48/4.76 (4.8); Odegaard 4.3/4.95/4.80 (4.7); N.Jackson 4.0/5.23/4.72 (4.7); Gross 4.1/4.81/4.14 (4.4); Hall 3.8/4.15/4.36 (4.1); Wirtz 3.7/3.44/4.34 (3.8).
 XI unchanged. BENCH ORDER CHANGED: Hall first, then Wirtz, then Calafiori.
 CURRENT RECOMMENDATION: no transfer. Trafford; De Cuyper, Silva, Muharemovic; Barnes (V), Tavernier, Odegaard, Gross; Haaland (C), N.Jackson, Thiago. Bench: Leno; Hall, Wirtz, Calafiori.
+
+
+## 16:35 UTC, 29 Dec - BEN'S RULING: HALL STARTS OVER TAVERNIER (overrides the advice)
+XI (4-3-3): Trafford; De Cuyper, Silva, Muharemovic, Hall; Barnes, Odegaard, Gross; Haaland, N.Jackson, Thiago.
+Bench, advised order: Leno; Tavernier, Wirtz, Calafiori.
+Ruled by Ben: Hall in, Tavernier out. Not yet confirmed by him: no transfer, Haaland (C), Barnes (V), bench order, and that it is set in the app.
+Advice was Tavernier: average of three projections 4.8 v 4.1, so about 0.7 against. To log in plans/advice.csv after the deadline: Ben Hall, advisor Tavernier (xi).
