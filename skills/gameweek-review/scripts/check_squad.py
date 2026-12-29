@@ -8,7 +8,11 @@ Usage:  python3 check_squad.py squad.json
         {"xi": [...11 web_names...], "bench": [...4...], "captain": "...", "gw": 5}
 """
 import json, sys, urllib.request
+import os
 from collections import Counter
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import fpl_state as F
 
 CFG = "https://raw.githubusercontent.com/s97cy4fy2c-ctrl/fpl-2627/main/config.json"
 API = "https://fantasy.premierleague.com/api/bootstrap-static/"
@@ -35,8 +39,10 @@ def main(path):
         by_name.setdefault(e["web_name"], []).append(e)
 
     fails, warns, rows = [], [], []
-    for n in sq["xi"] + sq["bench"]:
-        c = by_name.get(n)
+    for raw in sq["xi"] + sq["bench"]:
+        n = raw
+        n, _, club = n.partition(":")
+        c = [e for e in by_name.get(n, []) if not club or TEAMS[e["team"]] == club]
         if not c:
             fails.append(f"NOT FOUND: {n} - renamed, sold, or left the league")
             continue
@@ -44,16 +50,18 @@ def main(path):
             warns.append(f"AMBIGUOUS: {n} matches {len(c)} - {[TEAMS[x['team']] for x in c]}")
         e = c[0]
         rows.append({"name": n, "club": TEAMS[e["team"]], "pos": POS[e["element_type"]],
-                     "price": e["now_cost"] / 10, "status": e["status"],
+                     "id": e["id"], "price": e["now_cost"] / 10, "status": e["status"],
                      "chance": e.get("chance_of_playing_next_round"),
-                     "news": (e.get("news") or "")[:70], "xi": n in sq["xi"]})
+                     "news": (e.get("news") or "")[:70], "xi": raw in sq["xi"]})
     if fails:
         print(chr(10).join(fails))
         sys.exit(1)
 
     cost = sum(r["price"] for r in rows)
-    if cost > 100.0:
-        fails.append(f"BUDGET: GBP {cost:.1f}m exceeds 100.0m")
+    st = F.load()   # selling prices plus bank, not 100.0m (fixed 29 Dec 2026)
+    over = F.over_budget([r["id"] for r in rows], st["own"], st["now"], st["sell"], st["bank"])
+    if over > 0:
+        fails.append(f"BUDGET: GBP {over/10:.1f}m over selling prices plus bank")
     pc = Counter(r["pos"] for r in rows)
     for p, n in NEED.items():
         if pc[p] != n:
@@ -74,11 +82,11 @@ def main(path):
         fails.append(f"CAPTAIN {sq.get('captain')} is not in the XI")
 
     for r in rows:
-        if r["status"] != "a":
-            tgt = fails if r["xi"] else warns
-            tgt.append(f"UNAVAILABLE{' (XI)' if r['xi'] else ' (bench)'}: "
-                       f"{r['name']} status={r['status']} {r['news']}")
-        elif r["chance"] is not None and r["chance"] < 100:
+        av = F.availability(r["status"], r["chance"])
+        if av == "fail":
+            (fails if r["xi"] else warns).append(f"UNAVAILABLE{' (XI)' if r['xi'] else ' (bench)'}: "
+                                                 f"{r['name']} status={r['status']} {r['news']}")
+        elif av == "warn":
             warns.append(f"DOUBTFUL: {r['name']} {r['chance']}% - {r['news']}")
 
     dcl = [r["club"] for r in xi if r["pos"] in ("GKP", "DEF")]

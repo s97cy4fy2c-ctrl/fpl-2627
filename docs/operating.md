@@ -11,8 +11,21 @@ Anything longer lives behind a skill or script and loads on demand.
 curl -sfL https://raw.githubusercontent.com/s97cy4fy2c-ctrl/fpl-2627/main/bootstrap.sh -o bs.sh && bash bs.sh
 ```
 
-Then read `config.json` — sheet ID, schemed API endpoints, verified European
-qualification. Don't re-derive what's in there.
+Then read, in this order:
+1. `docs/plan_rolling.md` — where we are and what's next. One page.
+2. `docs/doctrine.md` — s12 first.
+3. `config.json` — sheet ID, endpoints, European clubs. Don't re-derive it.
+4. `skills/gameweek-review/SKILL.md` — for any gameweek, transfer, captain or chip question.
+
+Ben never needs to paste a prompt. "GW19" or "what's the plan?" is enough. The ledger is
+the record: open it only to look something up.
+
+Run scripts in the Composio workbench. Run the same bootstrap there first. `fpl_state.py`
+gives the real squad, bank, free transfers and chips. Never derive those by hand.
+
+**Saving work.** The container can't push. Commit through Composio's GitHub connection
+(`proxy_execute`, contents or git-trees API), then read back and compare SHA256. Update
+MANIFEST whenever a file is added or moved, because the bootstrap only pulls what it lists.
 
 ---
 
@@ -111,9 +124,9 @@ If a rule can be checked, something that fails must check it.
 - `docs/operating.md` — this file.
 - `docs/doctrine.md` — judgment only. Short and arguable.
 - `docs/ledger.md` — squad, decisions, process errors. Append-only.
-- `docs/plan_rolling.md` — the rolling ~3-4 GW plan. The weekly loop consults it
-  (step 6) and amends it (step 10).
-- `docs/plan_gw1_gw10.md` — CLOSED 20 Nov 2026 at its GW10 sunset. Record only.
+- `docs/plan_rolling.md` — THE plan. One page, rewritten each gameweek.
+- `plans/` — every past version, block reviews, projections and the advice record.
+- `docs/case_study_gw17.md` — why the setup changed on 29 Dec 2026.
 - `docs/review_gw10.md` — the GW10 review and its rulings.
 - `skills/` — the mechanical rules, as code, plus the gameweek-review and squad-build
   loops. Load on trigger. **Read the skill body from the repo — the mounted `/mnt/skills` copy is an unsynced snapshot and lagged the 10-step redesign by a full loop version (process error n=14); the repo is authoritative.**

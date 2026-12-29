@@ -3,7 +3,9 @@
 Judgment only. Anything a script can check lives in `skills/*/scripts/`, not here.
 What remains is reasoning that can't be automated — and it is meant to be argued with.
 
-Manager 50930 · objective: **top 100k overall**.
+Manager 50930 · objective: **top 100k overall, or better**.
+
+**Section 12 is how we decide.** Where an older section disagrees with it, s12 wins.
 
 ---
 
@@ -20,6 +22,8 @@ given who else owns him."
 - **Differentials must be paid for** — low ownership *plus* a route to a haul:
   penalties, xGI >= 0.34 per 90 measured by N1 (s2), or proven DefCon delivery.
   Merely unpopular is a leak.
+- **Captain margin (29 Dec 2026, s12): Haaland unless another beats him by 1 point on the
+  one score.** The rest of this bullet is the record.
 - **Captain: best choice every week - armband lock REPEALED 1 Dec 2026.** Pick the
   captain fresh each gameweek, in EO terms, with a one-line reason written before the
   deadline. The lock (ruled 20 Nov 2026) is repealed by the manager. The record line
@@ -35,7 +39,7 @@ given who else owns him."
 - **Form is a trigger to look, never a reason to act.** There are three causes:
   this player's role, his set pieces, or a volume shift that passes N1. Team xG is
   not a cause. A manager change is not a cause. A window of fewer than six starts is
-  a look. A cause → act. None → it is variance, and you hold *having checked*.
+  a look. A cause → act. None → the margin (s12) can still justify the move.
   Amended 20 Nov 2026. This is how the squad stays agile
   without chasing form, and how a broken hold gets dropped without dogma.
 - **Sample size.** Don't act on underlying data before ~6 starts unless role has
@@ -46,8 +50,10 @@ given who else owns him."
   promoted clubs. Adjust, or don't compare.
 - **Set-piece changes outrank statistical trends.** A new penalty taker is a
   step-change in ceiling no per-90 surfaces for weeks.
-- **Ownership is never evidence of quality.** Input to variance, nothing else.
-- **No projection decides.** A model may screen candidates, as the solver does (s3).
+- **Ownership may break a level call.** Amended 29 Dec 2026: for attackers it was the best
+  single guide we tested to the next four gameweeks (0.32). Was "never evidence of quality".
+- **One fixed score decides above the margin; Ben decides below it (29 Dec 2026, s12).**
+  Replaces "no projection decides". Was: A model may screen candidates, as the solver does (s3).
   Its numbers never enter a scorecard, a decision-log line or a captaincy call. A
   pipeline that runs one says so in its spec. Amended 20 Nov 2026.
 
@@ -100,6 +106,8 @@ next review says so rather than quietly moving on.
   unknowable before a Saturday deadline. Amended 20 Nov 2026.
 - **Triple Captain** - a premium on a home fixture rated 2, and only if he started and
   completed the previous two. Never in a gameweek of maximum uncertainty.
+- **Official rules, 26 Dec 2026 [live]:** saved free transfers survive a Wildcard or a Free Hit
+  (2 stays 2) and none is added that week. No Free Hit in two consecutive gameweeks.
 - **Free Hit** - **fixture-targeting is the primary use.** Upside, not damage
   limitation. Ruled 7 Sep 2026, superseding "a blank gameweek. Nothing else", which
   guaranteed the chip expired unused. The bar: our normal XI is structurally
@@ -174,37 +182,9 @@ redo the answer without defending the original.
 Spearman of pts/90: 0.33 at new-manager clubs v 0.44 elsewhere; 90% CI of the gap
 [-0.39, +0.18]. Top quartile: 0.75 v 0.63 [live, 20 Nov]. All four covered buys were
 overridden. A manager change is not a cause to buy, sell or bench. Only this player's
-visible role change is (s2). The text below is the record.
+visible role change is (s2).
 
-### Record - RULED 21 Aug 2026
-
-**Demoted from hard exclusion to a confidence discount.** Manager's call at the GW1
-deadline. Supersedes the provisional block.
-
-**The rule now.** A player at a new-manager club is not banned. He needs independent
-role confirmation — pre-season minutes, set-piece duty, or a predicted XI. No
-confirmation, no pick. Confirmed, his prior numbers count.
-
-**Why demoted** — recorded so GW10 grades the reasoning, not just the result:
-
-1. As coded it banned Haaland. It couldn't tell *club changed manager* from *this
-   player's role is uncertain*. Different claims.
-2. Its inputs were wrong. Brentford was listed new-manager though Andrews managed them
-   all 2025/26; every Brentford asset was silently banned.
-3. Counter-evidence exists. Glasner at Forest *raised* Ola Aina's ceiling by moving him
-   to wing-back. New managers create value too.
-4. It halved the pool at GW1, when the pool can least afford it.
-
-**The cost, stated plainly.** A hard rule is testable; a discount is not. Case-by-case
-judgment gets fudged whenever fudging is convenient — that was the real argument for
-the binary, and it wasn't weak. Mitigation: every override is named in writing, so the
-fudges are countable at GW10.
-
-**Unchanged.** Decay: tiebreaker from GW7, dropped at GW10.
-
-**Falsification at GW10.** If new-manager clubs outperformed, the thesis was wrong, and
-the review says so rather than quietly dropping it. Judge the demotion too: count the
-overrides, ask whether the discount was applied honestly or used as an excuse.
+Full record: `plans/archive/doctrine_s8_transferability_record.md`.
 
 ---
 
@@ -255,9 +235,42 @@ then 9 v 3), and the three Kadıoğlu overrides gained 15 [live, GW10 review].
 
 Standing rules stated by the manager. Committed 11 Dec 2026 (they lived only in session notes until then).
 
-- **Upside first.** Forward planning asks "what are the most positive moves we can make?", not "how do we best guard against the negatives?". Ruled 1 Dec 2026.
-- **A sell cause is not a buy case.** The incoming player needs his own cause (role, set piece, N1 CAUSE) or a clear scorecard win over Hold. Ruled 4 Dec 2026, after n=39.
+- **Upside first.** This is how options are found; s12 decides between them. Forward planning asks "what are the most positive moves we can make?", not "how do we best guard against the negatives?". Ruled 1 Dec 2026.
+- **A sell cause is not a buy case.** The incoming player needs his own cause, or to beat the margin (s12). Ruled 4 Dec 2026, after n=39.
 - **Hold on its own best XI.** Score Hold and every candidate with the same XI rule, each on its own best XI. Never against a Hold XI that assumes the move's premise. Ruled 4 Dec 2026, after n=42.
 - **Two straight non-starts is a role cause.** Don't sell on one bad week. Ruled 4 Dec 2026.
 - **Check eye-test objections against the data.** Don't dismiss them. Ruled 4 Dec 2026.
 - **Overrides are written.** If the blind builder or the prosecutor disagrees with the pick, say in writing why it is overridden, or change the pick. Ruled 4 Dec 2026.
+
+---
+
+## 12. How we decide - RULED 29 Dec 2026
+
+Option A of `case_study_gw17.md`. Ben ruled it at 00:15 UTC. It replaces "look agile, act conservative".
+
+**One plan.** `plan_rolling.md` is one page: the target squad, next transfers by name, chips, captain shortlist, and what would change each. It is rewritten, not appended. Every deadline's version is kept in `plans/`.
+
+**Short blocks.** We plan four or five gameweeks at a time. Each block has one aim. A block review closes it and sets the next. Beyond the block we hold only chip ideas.
+
+**One score.** `planner.py`. The method is frozen between method reviews (after GW19 and GW28). Bug fixes are allowed any time.
+
+**One margin.** Points a game over four gameweeks, against the player in the plan:
+
+| What turns up | What happens |
+|---|---|
+| New fact: injury, lost place, club move, set-piece change | Replan that slot now |
+| 1.0 or more | Change the plan |
+| 0.5 to 1.0 | Only if he fits the target squad |
+| Under 0.5 | Level. Ben's call, gut included. No preference: the plan stands |
+
+- **Timing:** a path gap under 2 points is level. A planned move with level timing is made now, so holding is never the default.
+- **Captain:** Haaland unless beaten by 1 point. Ben can overrule; the running cost is shown.
+- **A doubt is a cost, not a ban.** Price it. The bench covers a no-show.
+- **Why these numbers:** in 81,000 past pairs, edges under 0.5 won 50% of the time, 0.5 to 1.0 won 57%, and above 1.0 about 65%. They were measured on a simpler score, so recheck them after GW28.
+- **What the score can't see:** players with few starts, price moves, bans, doubles. Say so when it matters.
+
+**The advisor's job.** Ben asked for a consultant, not a calculator.
+- Give your own view first, with how sure you are and what would change it.
+- Raise what he hasn't asked about.
+- Tell him when his choice costs points, and by how much. Then it is his choice.
+- Keep score of your advice and his in `plans/advice.csv`, and say what it shows.

@@ -903,3 +903,33 @@ All points [live, 18 Dec 2026 16:22 UTC] from `event/15/live/`, `entry/50930/eve
 - **n=66, self.** The News and Experts agents ran about 25 and 29 web calls against a ~20 cap. No cost.
 - **n=67, manager.** v2 and v3 used season averages where recent form had moved: Barnes v Tavernier, and Villa's defence for Calvert-Lewin. The manager caught both. Fix: show season and last-six rates for player and opponent in the datapack.
 - **n=68, self.** At 10:45 UTC the session read "no GW17 transfers" from the public feed. The transfer had been made at 10:02. The feed hides moves until the deadline. Fix: never use `transfers/` before the deadline to say whether the manager has acted.
+
+## 29 Dec 2026 - new operating model, and the GW17 grade
+
+### Ruling
+
+**Option A, plan first. RULED by the manager, 29 Dec 2026, 00:15 UTC.** Record: `case_study_gw17.md`, design in `docs/superpowers/specs/2026-12-29-operating-model-design.md`, rules in doctrine s12. He added: repeatable and consistent, plans retrievable, short blocks with re-evaluation, and the advisor's own evaluation should help drive decisions.
+
+Settled by this ruling: `planner.py` goes to main. The official Free Hit rule text goes in s4. XI rule v2 is not adopted. The gut slot becomes "level calls are Ben's". The risk dial and the whole-squad scorecard are retired. "Look agile, act conservative" is retired. The old plan log is in `plans/archive/`.
+
+### GW17 - final [live, 28 Dec]
+
+- 61 v average 60. OR 71,622 -> 97,642. Bench 5. Frozen XI 66, template 68. GW11-17: actual 428, frozen 327, template 356.
+- Mateta -> Thiago: 2 points. Calvert-Lewin 2. João Pedro 17: the manager raised him, the review advised against. The doubt was fair; treating it as a no was the mistake.
+- Barnes over Tavernier 2 v 2. Silva over Muharemović 2 v 1. Haaland captain 12.
+- Free Hit held. The GW17 Free Hit XI would have scored 78.
+
+### Process errors - 29 Dec 2026
+
+- **n=69, manager (28 Dec).** The GW18 pick changed four times. Players were chosen before the path, and the options were level. Fix: s12.
+- **n=70, manager (28 Dec).** GW18 v1 and v2 scored a no-show as 0. Fix: the planner prices the bench cover.
+- **n=71, self (29 Dec).** `check_squad.py` compared prices with 100.0. It failed an affordable B.Fernandes squad in GW14 and almost certainly in GW13. He went on to outscore the players we had by 21 to 28 over four gameweeks. Logged as a defect on 27 Nov and left. Fixed and tested.
+- **n=72, self (29 Dec).** `check_squad.py` failed any doubtful starter. Now a warning. Fixed and tested.
+- **n=73, self (29 Dec).** `planner.py` would have planned GW20 from the one-week Free Hit team. Caught before use. Fixed and tested in `fpl_state.py`.
+
+### For the next method review
+
+- Does the margin hold on the planner's own projections (`plans/proj_*.json`)?
+- The two XI-rule tests disagree. Leave the rule until more weeks are in.
+- Is 1 point the right captain margin?
+- `n1.py`: zero-base CAUSE, and no outlier rule for minutes. `resolve_names.py` splits "B.".

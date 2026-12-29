@@ -5,6 +5,9 @@ description: Build or rebuild a full 15-man FPL squad for manager 50930 under ev
 
 # Squad build
 
+> **29 Dec 2026:** for a Wildcard or Free Hit, start from `planner.py --squad <gw>` and the target squad in
+> `docs/plan_rolling.md` (doctrine s12). Use this skill as the independent second build.
+
 Generates 15-man squad candidates for manager 50930. Objective: top 100k.
 
 **The solver is a candidate generator, not a recommendation.** It screens on

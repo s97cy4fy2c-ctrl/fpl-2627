@@ -4,6 +4,7 @@ FPL 2026/27. Manager 50930. Objective: top 100k overall.
 
 ## Layout
 - `docs/` — strategy and operating rules. `operating.md` loads every session; `doctrine.md` holds judgment; `ledger.md` is the append-only record.
+- `docs/plan_rolling.md` — the plan, one page. Start here. Past versions and the advice record are in `plans/`.
 - `skills/` — the mechanical rules, as executable code. `squad-build/scripts/build.py` and
   `gameweek-review/scripts/check_squad.py`. There is no `pipeline/` directory; it was
   superseded by skill scripts and both v1 and v2 were retired uncommitted.
