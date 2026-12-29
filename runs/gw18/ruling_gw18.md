@@ -41,3 +41,9 @@ FPL Scout starts Hall from every defender in the league. The advisor waved that 
 Muharemovic 4.3 / 4.66 / 5.00; Silva 4.6 / 4.60 / 4.62; De Cuyper 4.5 / 4.09 / 4.44; Hall 3.8 / 4.15 / 4.36.
 Newcastle clean sheet: our 24% is low, outside 30-33%. Hall stays on the bench. Withdrawn: the advice that Muharemovic is the one to drop for him.
 For the review: when a source disagrees, look for a third source. Don't explain it away.
+
+
+## 16:27 UTC, 29 Dec - Hall v the midfielders and forwards (4-3-3 option). STILL NOT RULED.
+Planner / FPL Brain / Solio, then average: Barnes 4.6/5.22/5.26 (5.0); Thiago 3.9/5.33/5.40 (4.9); Tavernier 4.2/5.48/4.76 (4.8); Odegaard 4.3/4.95/4.80 (4.7); N.Jackson 4.0/5.23/4.72 (4.7); Gross 4.1/4.81/4.14 (4.4); Hall 3.8/4.15/4.36 (4.1); Wirtz 3.7/3.44/4.34 (3.8).
+XI unchanged. BENCH ORDER CHANGED: Hall first, then Wirtz, then Calafiori.
+CURRENT RECOMMENDATION: no transfer. Trafford; De Cuyper, Silva, Muharemovic; Barnes (V), Tavernier, Odegaard, Gross; Haaland (C), N.Jackson, Thiago. Bench: Leno; Hall, Wirtz, Calafiori.
