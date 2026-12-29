@@ -14,3 +14,6 @@
   - Planner at a 50% start chance, against no transfer [live 15:50]: Hinshelwood only +0.4; João Pedro and Hinshelwood -0.9; Maddison for Tavernier -0.5; Van Hecke for Calafiori 0.0; Calvert-Lewin for Thiago -1.9.
   - João Pedro is projected to rise tonight [live]; the 0.9 in the bank covers it. He can also go in the GW19 Free Hit, because Chelsea play before that deadline.
   - Team: Trafford; De Cuyper, Silva, Muharemović; Barnes, Ødegaard, Groß, Hinshelwood; Haaland (C), N.Jackson, Thiago. Bench Leno; Wirtz, Calafiori, Hall. Vice Barnes.
+- 2026-12-29 16:00 UTC - RECOMMENDATION: NO TRANSFER. NOT RULED. At 15:51 Ben challenged Hinshelwood: 16 points last week and little since GW7. Checked [live]: he is right. 5 starts all season; GW8-16 gave 1,1,1,1,0,3,1,2,2. Recent chances are good (0.71 xGI/90 over his last four starts, Tavernier 0.28), but against weak sides. The planner's +0.4 depends on full trust in 505 minutes: cut his rate by 20% and it is -1.9.
+  - Team: Trafford; De Cuyper, Silva, Muharemović; Barnes, Tavernier, Ødegaard, Groß; Haaland (C), N.Jackson, Thiago. Bench Leno; Wirtz, Hall, Calafiori. Vice Barnes. 3 free transfers in GW20.
+  - For the next method review: the planner over-trusts players with few starts. Every named buy needs a "20% worse" rerun until then.
