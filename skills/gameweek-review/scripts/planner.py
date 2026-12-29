@@ -18,14 +18,14 @@ from scipy.optimize import milp,LinearConstraint,Bounds
 from scipy.sparse import coo_matrix
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import fpl_state as FS, availability as AV
-API='https://fantasy.premierleague.com/api/'; ENTRY=50930; CACHE='/tmp/planner_cache_v2.json'
+API='https://fantasy.premierleague.com/api/'; ENTRY=50930; CACHE='/tmp/planner_cache_v3.json'
 def get(p): return json.loads(U.urlopen(U.Request(API+p,headers={'User-Agent':'Mozilla/5.0'}),timeout=45).read())
 def pull():
     if os.path.exists(CACHE) and time.time()-os.path.getmtime(CACHE)<900: return json.load(open(CACHE))
     b=get('bootstrap-static/'); done=max([e['id'] for e in b['events'] if e['finished']] or [0]); cur=max([e['id'] for e in b['events'] if e['is_current']] or [done])
     ids=[e['id'] for e in b['elements'] if e['starts']>=3]; hi=get(f'entry/{ENTRY}/history/'); pk=get(f"entry/{ENTRY}/event/{FS.squad_event(hi['chips'],cur)}/picks/"); ids+=[p['element'] for p in pk['picks'] if p['element'] not in ids]
-    with TP(12) as ex: h=dict(zip(map(str,ids),ex.map(lambda i:get(f'element-summary/{i}/')['history'],ids)))
-    d=dict(b=b,fx=get('fixtures/'),h=h,pk=pk,hi=hi,tr=get(f'entry/{ENTRY}/transfers/')); json.dump(d,open(CACHE,'w')); return d
+    with TP(12) as ex: full=dict(zip(map(str,ids),ex.map(lambda i:get(f'element-summary/{i}/'),ids))); h={i:v['history'] for i,v in full.items()}; past={i:v['history_past'][-2:] for i,v in full.items()}
+    d=dict(past=past,b=b,fx=get('fixtures/'),h=h,pk=pk,hi=hi,tr=get(f'entry/{ENTRY}/transfers/')); json.dump(d,open(CACHE,'w')); return d
 ap=argparse.ArgumentParser(); [ap.add_argument('--'+a,type=t,default=v) for a,t,v in [('gw',int,0),('to',int,0),('p',str,''),('keep',str,''),('buy',str,''),('ban',str,''),('paths',str,''),('ft',int,-1),('compare',str,''),('weeks',str,''),('squad',int,0),('moves',str,''),('bb',int,0),('save',str,''),('first',str,''),('start',str,''),('sweep',int,0),('alts',int,0),('disc',float,.92),('ftval',float,.8),('pool',int,26)]]; ap.add_argument('--xi',action='store_true'); A=ap.parse_args()
 D=pull(); b=D['b']; T={t['id']:t['short_name'] for t in b['teams']}; E={e['id']:e for e in b['elements'] if str(e['id']) in D['h']}
 GW=A.gw or next(e['id'] for e in b['events'] if e['is_next']); TO=A.to or GW+6; WK=list(range(GW,TO+1))
@@ -168,6 +168,12 @@ def compare():
     a,_,z=(A.weeks or f'{GW}-{GW+3}').partition('-'); wk=range(int(a),int(z or a)+1); L=lst(A.compare); m={i:S.mean(score(i,g,True) for g in wk) for i in L}
     print(f'\nWHO, GW{a}-{z or a}, points a game if fit. Plan: {nm(L[0])} {m[L[0]]:.2f}')
     for i in sorted(L[1:],key=lambda i:-m[i]): print(f"  {nm(i):24s} {m[i]:.2f}  edge {m[i]-m[L[0]]:+.2f}  {FS.verdict(m[i]-m[L[0]])}  | price {COST[i]:.1f} v {COST[L[0]]:.1f} | owned {E[i]['selected_by_percent']}%")
+    q={i:S.mean(raw(i,g) for g in wk) for i in L}; pa={}
+    for i in L:
+        v=D['past'].get(str(i),[]); mm=sum(p['minutes'] for p in v); pa[i]=f"{sum(p['total_points'] for p in v)/mm*90:.1f}" if mm>=900 else 'n/a'
+    print('SENSE TEST: if every one of them were fit, starting and as good as he has looked'); r1=sorted(L,key=lambda i:-q[i]); r2=sorted(L,key=lambda i:-m[i])
+    for i in r1: print(f"  {nm(i):24s} {q[i]:.2f}  | last two seasons {pa[i]} per 90 | {MINS[i]} mins this season, start chance {START[i]:.0%}")
+    if r1!=r2: print('  The two orders differ. The gap is doubt (minutes, thin record), not quality. That judgement goes to Ben, with a lean.')
 def sweep(fh=None):
     """the whole market against doing nothing, each finalist re-run with its projection cut by a fifth"""
     hold=solve(fh,None,[])['val']; print(f'MARKET SWEEP: {len(SWEEP)} legal single swaps tested. Value to GW{TO} against making no move:'); rows=[]

@@ -50,6 +50,7 @@ Do all the checking first. Show the pick once.
    - STANDS: recommend it. FRAGILE: show it as a gamble, never as the pick. Nothing stands: say hold, and say it was tested.
    - Where one of our players or a finalist is more than 1 point from two outside projections, find out why and say so.
    - Then, for the plan's own names: `planner.py --compare "<plan player>,<challengers>" --weeks <the block>`. It prints the verdict.
+   - **Sense test, before the numbers are shown to Ben.** Write one line a slot on what a football watcher would say: role, fitness, who the opponent is, who is on penalties. Compare it with the planner. Where they disagree, `--compare` prints quality if fit beside the discounted score; say which discount makes the difference and give a lean. Don't bend the score to match the instinct. Log both sides in `plans/advice.csv` so the record shows which to trust.
 4. **When.** `planner.py --paths <plan's chips> --first ... ` for the planned move, `roll`, and any challenger. A gap under 2 points is level. If the move is in the plan and the timing is level, make it now.
 5. **Doubts.** Give a doubtful player a start chance and rerun at 25 points either side. The bench covers a no-show, so a doubt is a cost and not a ban.
 6. **Legal.** `check_squad.py`.

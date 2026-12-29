@@ -934,8 +934,11 @@ Settled by this ruling: `planner.py` goes to main. The official Free Hit rule te
 - **n=77, manager (29 Dec).** Transfers were recommended after testing about a dozen names. Fix: `planner.py --sweep` tests every legal swap against making no move and reruns finalists a fifth worse.
 - **n=78, manager (29 Dec).** Advice moved whenever Ben pushed, because each answer was compared with the last favourite and not with making no move. Fix: SKILL.md C.
 
+- **n=79, manager (29 Dec).** Ben: a fully fit Joao Pedro is plainly better than Calvert-Lewin, yet the planner had them level. He was right about quality. Fit and trusted, GW20-23: 5.7 v 4.8 a game. The planner's 4.3 v 4.4 is a discount for a thin record and an 85% start chance, and the output hid that. Fix: `--compare` prints both, and the brief has a sense test. Tested and rejected: using past seasons in the score. Over GW6-17 it did not help, and proven players with thin records returned 3.1 against 3.5 predicted.
+
 ### For the next method review
 
+- Does Ben's instinct or the planner win where they disagree? Count it from `plans/advice.csv`.
 - `plans/proj_gw18.json` is the old method and `plans/proj_gw18_v2.json` the fixed one, both saved before the deadline. Grade both.
 - The planner had Thiago 1 to 1.5 points below outside projections for GW18. See who was nearer.
 
