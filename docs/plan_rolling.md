@@ -1,6 +1,6 @@
 # The plan
 
-One page. Rewritten, not appended. Last updated 29 Dec 2026, 01:00 UTC, before the GW18 deadline.
+One page. Rewritten, not appended. Last updated 29 Dec 2026, 01:30 UTC, before the GW18 deadline.
 Old versions: `plans/` (one saved at every deadline). Rules for changing it: `doctrine.md` s12.
 Points are planner points [live, 29 Dec], a screen and not a promise. Deadlines are read live, never typed here.
 
@@ -12,24 +12,25 @@ Rank 97,642 after GW17. 1,120 points. Bank 0.0. 2 free transfers. Chips: Free Hi
 
 | GW | Plan | State | What would change it |
 |---|---|---|---|
-| 18 | N.Jackson -> João Pedro, Calafiori -> Elvedi. Keep Thiago for Coventry (a). Captain Haaland | **OPEN, your call.** Level with every other option (0 to 2 points) | João Pedro ruled out or unlikely: keep N.Jackson and roll |
+| 18 | No transfer. Keep Thiago for Coventry (a) and carry 3 free transfers to GW20. Captain Haaland | **Recommended, not ruled.** Thiago -> João Pedro today is 1.2 better on paper: level, so your call | João Pedro declared fit and you want him today |
 | 19 | Free Hit. Captain chosen on the day | Planned | Nothing: the chip dies here. Earlier use in GW18 scored 4.5 less |
 
 Free Hit GW19 first draft: Raya; Saliba, Araujo, De Cuyper; Wirtz, Gakpo, Hinshelwood, Groß, Gibbs-White; Haaland, João Pedro. Rebuilt from live data at GW19.
 
 ## Next block: GW20-23
 
-**Aim:** open with the Wildcard and own the right forwards for good fixtures.
+**Aim:** rebuild with three free transfers, own the right forwards, and keep the Wildcard.
 
 | GW | Plan | State | What would change it |
 |---|---|---|---|
-| 20 | **Wildcard** to the target squad below | **Recommended, not ruled.** Worth 8 points over no Wildcard, 2 to 4 over GW22 | A confirmed double or blank that suits it better. GW22 is the fallback |
-| 21-23 | 1 free transfer a week, used on the target list | Outline | The block review |
+| 20 | Thiago -> João Pedro, Calafiori -> Van Hecke, Hall -> Araujo | Planned | João Pedro still unfit. Or 5+ changes needed: then Wildcard |
+| 21 | Ødegaard -> Gakpo or Manzambi | Outline | News, form, price |
+| 22-23 | Barnes or Tavernier -> Manzambi or Maddison | Outline | The block review |
 
-**Target squad (first draft, 98.2 of 100.3).**
-- Kinsky, Tzolakis
-- De Cuyper, Van Hecke, Araujo, Silva, Bogle
-- Hinshelwood, Maddison, Manzambi, Barnes, Gibbs-White
+**Target squad by GW22, on free transfers.**
+- Trafford, Leno
+- De Cuyper, Van Hecke, Araujo, Silva, Muharemović
+- Groß, Wirtz, Manzambi, Gakpo or Hinshelwood, Barnes or Tavernier
 - Haaland, João Pedro, N.Jackson
 
 **Buy next, in order** (edge is points a game over GW20-23):
@@ -39,7 +40,7 @@ Free Hit GW19 first draft: Raya; Saliba, Araujo, De Cuyper; Wirtz, Gakpo, Hinshe
 4. **Van Hecke**, for Calafiori: +1.4. CHANGE.
 
 **Sell next:** Thiago after Coventry (Arsenal a, Brighton h next), Calafiori, Hall, Ødegaard, Leno.
-**Keep N.Jackson if the Wildcard isn't played.** He is 1.5 points a game better than Thiago in this block, and selling him then costs about 4 points.
+**Keep N.Jackson.** He is 1.5 points a game better than Thiago in this block. Selling him now costs about 3 points.
 
 **Captain shortlist:** Haaland. João Pedro in GW20 and GW21 is the likeliest to challenge him.
 
@@ -48,8 +49,14 @@ Free Hit GW19 first draft: Raya; Saliba, Araujo, De Cuyper; Wirtz, Gakpo, Hinshe
 | Chip | Planned | Why |
 |---|---|---|
 | Free Hit (first set) | GW19 | Dies there |
-| Wildcard 2 | GW20 | Resets the squad for the new block |
-| Bench Boost 2, Triple Captain 2, Free Hit 2 | Not set | No double or blank is confirmed up to GW26. Decide at each block review |
+| Wildcard 2 | **Keep. Likely GW31 to GW35** | See below |
+| Bench Boost 2 | The week after the Wildcard, in a double | GW32 or GW36 |
+| Free Hit 2 | A blank, GW30 or GW33 | Four clubs very likely blank in GW30 |
+| Triple Captain 2 | A double for Haaland | GW32, GW35 or GW36 |
+
+**Why the Wildcard is kept (65% sure).** Playing it in GW20 rather than saving it, simulated to GW37 with a Bench Boost: +4 with no doubles, 0 to +3 with a small double, -4 to -8 with a big spring double. Three free transfers in GW20 do most of its job. Keeping it also covers injuries and January transfers.
+**Expected, not confirmed [community, 9 and 17 Dec]:** blanks GW30 (EFL Cup final) and GW33 (FA Cup semis); doubles GW32, 35, 36, perhaps GW25-26. The EFL semi-finals are Everton v Man City and Liverpool v Palace, settled by GW24.
+**What flips it:** five or more changes wanted in one week, or no doubles in sight at the GW20-23 block review.
 
 ## Blocks
 

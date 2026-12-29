@@ -34,6 +34,7 @@ skills/gameweek-review/SKILL.md
 skills/gameweek-review/scripts/check_squad.py
 skills/gameweek-review/scripts/collisions.py
 skills/gameweek-review/scripts/deadline.py
+skills/gameweek-review/scripts/evidence.py
 skills/gameweek-review/scripts/fpl_state.py
 skills/gameweek-review/scripts/grade.py
 skills/gameweek-review/scripts/n1.py
@@ -42,6 +43,7 @@ skills/gameweek-review/scripts/resolve_names.py
 skills/gameweek-review/scripts/setpieces.py
 skills/gameweek-review/tests/test_collisions.py
 skills/gameweek-review/tests/test_deadline.py
+skills/gameweek-review/tests/test_evidence.py
 skills/gameweek-review/tests/test_fpl_state.py
 skills/gameweek-review/tests/test_grade.py
 skills/gameweek-review/tests/test_n1.py

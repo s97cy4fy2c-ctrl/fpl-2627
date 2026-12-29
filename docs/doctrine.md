@@ -106,6 +106,8 @@ next review says so rather than quietly moving on.
   unknowable before a Saturday deadline. Amended 20 Nov 2026.
 - **Triple Captain** - a premium on a home fixture rated 2, and only if he started and
   completed the previous two. Never in a gameweek of maximum uncertainty.
+- **Value a chip to the end of its window (29 Dec 2026, n=74).** Include the blanks and
+  doubles the sources expect. The advisor says play or keep, how sure, and what flips it.
 - **Official rules, 26 Dec 2026 [live]:** saved free transfers survive a Wildcard or a Free Hit
   (2 stays 2) and none is added that week. No Free Hit in two consecutive gameweeks.
 - **Free Hit** - **fixture-targeting is the primary use.** Upside, not damage

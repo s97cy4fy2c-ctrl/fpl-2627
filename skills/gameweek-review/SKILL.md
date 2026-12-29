@@ -44,14 +44,29 @@ If a `run-gw<N>` branch exists for the current gameweek, read its ruling file. A
 
 Do all the checking first. Show the pick once.
 
-1. **Facts.** `fpl_state.py`; `setpieces.py` against the latest snapshot; team news for the 15 and every named target (about 10 web calls).
-2. **Ideas.** r/FantasyPL's top threads, Scout's team and Ben's own names. They supply names, never reasons. Run every serious one through step 3.
+1. **Facts and stats.** `fpl_state.py`; `setpieces.py` against the latest snapshot; `evidence.py <targets> --pool 12`. That prints team xG for and against, and each player's points, xGI, minutes, DefCon, penalties and next four opponents: season, last six, home and away.
+2. **Every source, every week.** All of the list below. None is skipped because the pick looks obvious. Names go to step 3. Injury and role news changes the slot.
 3. **Who.** `planner.py --compare "<plan player>,<challengers>" --weeks <the block>`. It prints the verdict.
 4. **When.** `planner.py --paths <plan's chips> --first ... ` for the planned move, `roll`, and any challenger. A gap under 2 points is level. If the move is in the plan and the timing is level, make it now.
 5. **Doubts.** Give a doubtful player a start chance and rerun at 25 points either side. The bench covers a no-show, so a doubt is a cost and not a ban.
 6. **Legal.** `check_squad.py`.
 7. **Second opinion, only for a chip, a Wildcard or the first gameweek of a block.** One blind agent builds from the raw numbers without seeing the pick. Report its pick and the gap, even when you overrule it.
 8. `planner.py --save plans/proj_gw<N>.json`, and add the calls to `plans/advice.csv`.
+
+**The sources (step 2).** Tag each [live] or [community, date].
+
+| Source | What to take | Budget |
+|---|---|---|
+| Club sites and press conferences | Injuries, bans, rotation, roles, penalties: our 15 and every target | 8 web calls |
+| News sites (BBC, Sky, ESPN, local press) | Anything the clubs leave out, transfer talk in January | 4 |
+| Official FPL and Scout | Scout Selection, rule or fixture changes, price news | 2 |
+| Fantasy Football Scout, Fantasy Football Hub, OneFPL, FPL Copilot | Ideas, predicted line-ups, blanks and doubles, chip timing | 6 |
+| r/FantasyPL | Rate My Team, team news and discussion threads, read with comments. Ideas, leaks and mood | 12 calls through Composio, one at a time |
+| Ben | His eye test and any names | Ask if he has any |
+
+- Opinions give names and questions. They never decide. A team-news fact needs a club source or two independent ones.
+- **Home and away:** the planner gives everyone the standard home boost. A player's own split predicted his next match slightly worse than that in our test (670 starts), so show it and don't lean on it.
+- Out of time: do clubs, then Reddit, then Scout, and say what was missed.
 
 **Show it like this, on one screen:**
 
@@ -63,7 +78,10 @@ MY VIEW        what I'd do in his place, how sure, and what would change my mind
 LEVEL CALLS    the ones that are his, each with my lean
 THE PLAN       next gameweeks, and what moved since last time
 RISK I SEE     one thing he hasn't asked about, if there is one
+SOURCES        what was read, with the best idea from each, and what was missed
 ```
+
+**Chips are advice, not a question.** Say play it or keep it, how sure, and what would flip it. Value a chip to the END of its window, with the blanks and doubles the sources expect: `planner.py --to 37 --moves "MCI-MUN:30>32,FUL-LIV:30>32" --bb 32`. Run at least two versions of the future. It is slow, so run it in the background (n=74).
 
 ## C. Challenge
 
@@ -103,6 +121,6 @@ At a **method review** (after GW19 and GW28), also check the margins against `pl
 - Reddit goes one call at a time, never beside a bulk pull.
 - Read this file from the repo, not `/mnt/skills`.
 
-Other scripts: `n1.py` (is a trend real), `collisions.py` (our players facing each other), `resolve_names.py` (names in forum text). They explain a pick. They don't make one.
+Other scripts: `evidence.py` (raw numbers), `n1.py` (is a trend real), `collisions.py` (our players facing each other), `resolve_names.py` (names in forum text). They explain a pick. They don't make one.
 
 Tests: `python3 -m pytest skills/gameweek-review`.

@@ -5,6 +5,7 @@ WHEN and WHICH PATH:  planner.py --paths fh19wc20 [--first "N.Jackson>João Pedr
 WHO (the margin):     planner.py --compare "Groß,Palmer:CHE,Rogers" --weeks 20-23     first name is the plan, the rest challenge it
 TARGET SQUAD:         planner.py --paths fh19wc20 --squad 20
 CAPTAIN:              printed every run for the opening week
+CHIP TIMING:          planner.py --to 37 --paths fh19wc20,fh19wc31 --moves "MCI-MUN:30>32,FUL-LIV:30>32" --bb 32   expected blanks and doubles, and a Bench Boost week. Slow.
 Other options: --gw N --to N --p "João Pedro:CHE=0.75" --keep --buy --ban --xi --save file.json (projections, for grading later)
 Free transfers, bank and selling prices come from fpl_state.py. Not modelled: price moves, bans, doubles after the opening week's doubts."""
 import sys
@@ -23,7 +24,7 @@ def pull():
     ids=[e['id'] for e in b['elements'] if e['starts']>=3]; hi=get(f'entry/{ENTRY}/history/'); pk=get(f"entry/{ENTRY}/event/{FS.squad_event(hi['chips'],cur)}/picks/"); ids+=[p['element'] for p in pk['picks'] if p['element'] not in ids]
     with TP(12) as ex: h=dict(zip(map(str,ids),ex.map(lambda i:get(f'element-summary/{i}/')['history'],ids)))
     d=dict(b=b,fx=get('fixtures/'),h=h,pk=pk,hi=hi,tr=get(f'entry/{ENTRY}/transfers/')); json.dump(d,open(CACHE,'w')); return d
-ap=argparse.ArgumentParser(); [ap.add_argument('--'+a,type=t,default=v) for a,t,v in [('gw',int,0),('to',int,0),('p',str,''),('keep',str,''),('buy',str,''),('ban',str,''),('paths',str,''),('ft',int,-1),('compare',str,''),('weeks',str,''),('squad',int,0),('save',str,''),('first',str,''),('alts',int,0),('disc',float,.92),('ftval',float,.8),('pool',int,26)]]; ap.add_argument('--xi',action='store_true'); A=ap.parse_args()
+ap=argparse.ArgumentParser(); [ap.add_argument('--'+a,type=t,default=v) for a,t,v in [('gw',int,0),('to',int,0),('p',str,''),('keep',str,''),('buy',str,''),('ban',str,''),('paths',str,''),('ft',int,-1),('compare',str,''),('weeks',str,''),('squad',int,0),('moves',str,''),('bb',int,0),('save',str,''),('first',str,''),('alts',int,0),('disc',float,.92),('ftval',float,.8),('pool',int,26)]]; ap.add_argument('--xi',action='store_true'); A=ap.parse_args()
 D=pull(); b=D['b']; T={t['id']:t['short_name'] for t in b['teams']}; E={e['id']:e for e in b['elements'] if str(e['id']) in D['h']}
 GW=A.gw or next(e['id'] for e in b['events'] if e['is_next']); TO=A.to or GW+6; WK=list(range(GW,TO+1))
 own=[p['element'] for p in D['pk']['picks']]; BANK=D['pk']['entry_history']['bank']/10
@@ -43,6 +44,10 @@ for i,e in E.items():
         if h['minutes']>=90: xc.setdefault(e['team'],{})[h['round']]=float(h['expected_goals_conceded'])
 for f in D['fx']:
     if f['event']: FX.setdefault((f['team_h'],f['event']),[]).append((f['team_a'],1,f['team_h_difficulty'])); FX.setdefault((f['team_a'],f['event']),[]).append((f['team_h'],0,f['team_a_difficulty']))
+TI={v:k for k,v in T.items()}
+for mv in A.moves.split(',') if A.moves else []:
+    t_,g_=mv.strip().split(':'); h_,a_=(TI[x] for x in t_.split('-')); g0,g1=map(int,g_.split('>'))
+    for u,v in ((h_,a_),(a_,h_)): r_=next(x for x in FX[(u,g0)] if x[0]==v); FX[(u,g0)].remove(r_); FX.setdefault((u,g1),[]).append(r_)
 xf={}
 for (t,g),l in FX.items():
     for o,_,_ in l:
@@ -95,7 +100,7 @@ def solve(fh=None,wc=None,first=None,limit=40,cuts=()):
     ub=np.ones(N)
     for k,g in enumerate(W):
         w=A.disc**(g-GW)
-        for j,i in enumerate(P): c[Y(k,j)]-=w*SC[i,g]*.95; c[X(k,j)]-=w*SC[i,g]*.05; con([(Y(k,j),1),(X(k,j),-1)],-1,0); c[Z(k,j)]-=w*SC[i,g]; con([(Z(k,j),1),(Y(k,j),-1)],-1,0)
+        for j,i in enumerate(P): c[Y(k,j)]-=w*SC[i,g]*(0 if g==A.bb else .95); c[X(k,j)]-=w*SC[i,g]*(1 if g==A.bb else .05); con([(Y(k,j),1),(X(k,j),-1)],-1,0); c[Z(k,j)]-=w*SC[i,g]; con([(Z(k,j),1),(Y(k,j),-1)],-1,0)
         for t,(a,l,h) in FORM.items():
             J=[j for j in range(n) if E[P[j]]['element_type']==t]; con([(X(k,j),1) for j in J],a,a); con([(Y(k,j),1) for j in J],l,h)
         con([(Y(k,j),1) for j in range(n)],11,11); con([(Z(k,j),1) for j in range(n)],1,1); con([(X(k,j),COST[P[j]]) for j in range(n)],0,sum(COST[i] for i in own)+BANK+1e-6)

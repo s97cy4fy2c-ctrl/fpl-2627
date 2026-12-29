@@ -927,6 +927,9 @@ Settled by this ruling: `planner.py` goes to main. The official Free Hit rule te
 - **n=72, self (29 Dec).** `check_squad.py` failed any doubtful starter. Now a warning. Fixed and tested.
 - **n=73, self (29 Dec).** `planner.py` would have planned GW20 from the one-week Free Hit team. Caught before use. Fixed and tested in `fpl_state.py`.
 
+- **n=74, manager (29 Dec).** The advisor recommended a GW20 Wildcard at "about 8 points" from a planner that stopped at GW24, and then asked Ben to decide it. It never counted what saving the chip is worth. Simulated to GW37, GW20 v saving runs from +4 to -8. Advice reversed at 01:30 UTC: keep it. Fix: s4 and SKILL.md, chips are valued to the end of the window and given as advice; planner options `--moves` and `--bb`.
+- **n=75, manager (29 Dec).** The SKILL.md rewrite cut the source list to Reddit and Scout. Ben asked. Restored as a fixed table with a SOURCES line in every brief; `evidence.py` added for team and player stats.
+
 ### For the next method review
 
 - Does the margin hold on the planner's own projections (`plans/proj_*.json`)?
