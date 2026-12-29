@@ -34,3 +34,10 @@ Before this only about a dozen named players had been tested. Now tested: all 88
 - Palmer checked at 15:59: no route, -4 to -7 to GW26.
 - Best squad for GW18-20 at our budget beats ours by about half a point in GW18.
 - FPL Scout Selection GW18 read. Differs from our XI: B.Fernandes (C), Rogers, Rashford, Schade, Ajer, Hall.
+
+
+## 16:23 UTC, 29 Dec - Hall v our three starting defenders. STILL NOT RULED.
+FPL Scout starts Hall from every defender in the league. The advisor waved that away because Scout has a wider choice; Ben pointed out that makes it stronger evidence, not weaker. He is right. Settled with outside projections instead (planner / FPL Brain / Solio):
+Muharemovic 4.3 / 4.66 / 5.00; Silva 4.6 / 4.60 / 4.62; De Cuyper 4.5 / 4.09 / 4.44; Hall 3.8 / 4.15 / 4.36.
+Newcastle clean sheet: our 24% is low, outside 30-33%. Hall stays on the bench. Withdrawn: the advice that Muharemovic is the one to drop for him.
+For the review: when a source disagrees, look for a third source. Don't explain it away.
