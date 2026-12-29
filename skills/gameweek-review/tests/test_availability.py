@@ -26,5 +26,11 @@ def test_thin_record_moves_towards_average_and_long_one_barely_moves():
     assert thin < full < 7.3 and thin < 5.6
 
 
+def test_match_not_yet_played_is_not_a_missed_start():
+    r = [{"starts": 1, "fixture": n} for n in range(17)] + [{"starts": 0, "fixture": 17}]
+    fx = [{"id": n, "finished_provisional": n < 17} for n in range(18)]
+    assert A.start_chance(A.finished_only(r, fx)) > 0.9
+
+
 def test_doubt_is_a_cost():
     assert A.expected(5.0, 0.5) < 4.0 < A.expected(5.0, 1.0)

@@ -1,5 +1,9 @@
 gw,kind,by,call,over,taken,note
-18,transfer,Ben,João Pedro:CHE,N.Jackson:AVL,open,His call: fit in João Pedro and Thiago. Advisor said keep Jackson
-18,transfer,advisor,Hinshelwood:BHA,Tavernier:BOU,open,Best way to fund it
-18,xi,Ben,Thiago:BRE,Wirtz:LIV,open,Coventry leak goals to strikers. Level on the planner
-18,captain,advisor,Haaland:MCI,Barnes:NEW,open,Barnes was next best in the XI
+18,transfer,Ben,João Pedro:CHE,N.Jackson:AVL,no,His first idea. He dropped it after no team news came
+18,transfer,advisor,Hinshelwood:BHA,Tavernier:BOU,no,Withdrawn at 16:00 after Ben challenged it. The advice became no transfer
+18,xi,Ben,Thiago:BRE,Wirtz:LIV,yes,Coventry leak goals to strikers. Level on the planner. Wirtz started as well in the end
+18,xi,Ben,Hall:NEW,Tavernier:BOU,yes,Ruled 16:35. Advisor said Tavernier by about 0.7
+18,xi,Ben,Wirtz:LIV,Groß:BHA,yes,Seen after the deadline. Advisor had Groß by about 0.5
+18,xi,advisor,Tavernier:BOU,Hall:NEW,no,Average of three projections 4.8 v 4.1
+18,xi,advisor,Groß:BHA,Wirtz:LIV,no,Average of three projections 4.4 v 3.8. On penalties and corners
+18,captain,advisor,Haaland:MCI,Barnes:NEW,yes,Barnes was next best in the XI

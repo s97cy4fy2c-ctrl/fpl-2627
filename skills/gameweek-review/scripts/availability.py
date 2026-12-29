@@ -9,6 +9,12 @@ NO_START = 2.2      # what a slot is worth when the player does not start: 45% c
 TRUST_MINUTES = 450  # minutes at which a player's own record and the position average count equally
 
 
+def finished_only(rows, fixtures):
+    """Drop matches that are not over. Mid-gameweek the API lists them with 0 minutes and 0 starts."""
+    over = {f["id"] for f in fixtures if f.get("finished_provisional") or f.get("finished")}
+    return [x for x in rows if x["fixture"] in over]
+
+
 def start_chance(rows):
     """rows: match history, oldest first, bench weeks included. Recent matches count most."""
     if not rows:

@@ -1,50 +1,52 @@
 # The plan
 
-One page. Rewritten, not appended. Last updated 29 Dec 2026, 02:00 UTC, before the GW18 deadline.
+One page. Rewritten, not appended. Last updated 29 Dec 2026, 19:32 UTC, after the GW18 deadline and before its results.
 Old versions: `plans/` (one saved at every deadline). Rules for changing it: `doctrine.md` s12.
 Points are planner points [live, 29 Dec], a screen and not a promise. Deadlines are read live, never typed here.
 
 ## Where we are
 
-Rank 97,642 after GW17. 1,120 points. Bank 0.0. 2 free transfers. Chips: Free Hit (dies at the GW19 deadline), then a full new set from GW20.
+Rank 97,642 after GW17. 1,120 points. Bank 0.0. No transfer in GW18, so 3 free transfers. They survive the Free Hit. Chips: Free Hit (dies at the GW19 deadline), then a full new set from GW20.
 
 ## This block: GW18-19, close-out
 
 | GW | Plan | State | What would change it |
 |---|---|---|---|
-| 18 | N.Jackson -> João Pedro, Tavernier -> Hinshelwood. Thiago starts at Coventry. Captain Haaland | **Your stated intent**, after João Pedro's news. Level with no transfer (-0.2) | João Pedro ruled out or unlikely: no transfer, carry 3 free transfers |
-| 19 | Free Hit. Captain chosen on the day | Planned | Nothing: the chip dies here. Earlier use in GW18 scored 4.5 less |
+| 18 | No transfer. Haaland captain | **Done.** `plans/gw18.md` | - |
+| 19 | Free Hit. Captain chosen on the day | Planned | Nothing: the chip dies here |
 
-Free Hit GW19 first draft: Raya; Saliba, Araujo, De Cuyper; Wirtz, Gakpo, Hinshelwood, Groß, Gibbs-White; Haaland, João Pedro. Rebuilt from live data at GW19.
+Free Hit GW19, planner's first draft: Raya; Gabriel, Muharemović, De Cuyper; Szoboszlai, Hinshelwood, Groß, Gibbs-White; Haaland, Isak, Calvert-Lewin. A draft only. Rebuilt from live data once GW18 is over, then checked against outside projections and the sense test. Palmer and João Pedro get scored for it.
 
 ## Next block: GW20-23
 
-**Aim:** own the right forwards, refresh midfield and defence, and keep the Wildcard.
+**Aim:** replace Thiago and Calafiori, refresh midfield, and keep the Wildcard.
 
 | GW | Plan | State | What would change it |
 |---|---|---|---|
-| 20 | 1 free transfer: Thiago -> N.Jackson | Planned | News. Or 5+ changes needed: then Wildcard |
-| 21 | Calafiori -> Van Hecke | Outline | News, form, price |
-| 22-23 | Ødegaard -> Maddison or Manzambi, Hall -> Araujo | Outline | The block review |
+| 20 | **Thiago -> João Pedro** if he is starting again. If not, **Thiago -> Calvert-Lewin** | Planned. The two are level on the path (338.7 v 340.0 with his partner move) | His knee, and his GW18-19 minutes |
+| 20 | **Calafiori -> a starting defender.** Van Hecke is the holder; Vuskovic, Bogle and Hill are level with him | Planned: the slot, not the name | Block review |
+| 20-21 | Ødegaard -> Manzambi | Outline, +0.7 a game | Form, minutes |
+| 22-23 | Wirtz -> Gibbs-White, Hall -> Hill or Vuskovic | Outline, level | The block review |
 
-If no transfer is made in GW18, there are 3 in GW20: Thiago -> João Pedro, Calafiori -> Van Hecke, Hall -> Araujo.
+Every GW20 opening tested to GW27 lands within 3.5 points, and using none that week costs 1.4. So nothing is urgent, and team news decides.
 
-**Target squad by GW22, on free transfers.**
+**Target squad by GW23, on free transfers.**
 - Trafford, Leno
-- De Cuyper, Van Hecke, Araujo, Silva, Muharemović
-- Groß, Wirtz, Hinshelwood, Barnes, Maddison or Manzambi
-- Haaland, João Pedro, N.Jackson
+- De Cuyper, Silva, Muharemović, Van Hecke or Vuskovic, Hall or Hill
+- Groß, Barnes, Manzambi, Wirtz or Gibbs-White, Tavernier
+- Haaland, João Pedro or Calvert-Lewin, N.Jackson
 
-**Buy next, in order** (edge is points a game over GW20-23):
-1. **João Pedro**, in now for N.Jackson. Then **N.Jackson back for Thiago**: +1.5. CHANGE.
-2. **Hinshelwood**, for Groß: +1.3. CHANGE, but few starts behind it. Check minutes before trusting it.
-3. **Maddison**, for Groß or Ødegaard: +0.7 and +1.4.
-4. **Van Hecke**, for Calafiori: +1.4. CHANGE.
+**Buy next** (points a game over GW20-23, against the player he replaces; the second number is if fit and trusted):
+1. **João Pedro** for Thiago: +0.8 (5.7 v 3.8).
+2. **Calvert-Lewin** for Thiago: +0.9 (4.8 v 3.8).
+3. **Hill** +1.1, **Bogle** +1.0, **Vuskovic** +0.9, **Van Hecke** +0.9, for Calafiori.
+4. **Manzambi** for Ødegaard: +0.7.
 
-**Sell next:** Thiago after Coventry (Arsenal a, Brighton h next), Calafiori, Hall, Ødegaard, Leno.
-**N.Jackson goes for one week only.** He is 1.5 points a game better than Thiago in this block, so he comes back when Thiago leaves. He sells at 6.8 and costs 7.0.
+Dropped: Hinshelwood (five starts all season), selling N.Jackson, Araujo in GW20, Palmer (no route under 4 points).
 
-**Captain shortlist:** Haaland. João Pedro in GW20 and GW21 is the likeliest to challenge him.
+**Sell next:** Thiago (Arsenal a, Brighton h next), Calafiori, Ødegaard.
+
+**Captain shortlist:** Haaland. De Cuyper and Groß are the nearest on the planner.
 
 ## Chips
 
@@ -73,4 +75,5 @@ If no transfer is made in GW18, there are 3 in GW20: Thiago -> João Pedro, Cala
 ## Watch
 
 - One booking from a ban until the GW19 round: De Cuyper, Groß, Silva, Tavernier, Thiago.
-- João Pedro's knee: 75% before GW18.
+- João Pedro's knee: 75% before GW18. Whether he starts at Ipswich decides the GW20 forward.
+- Thiago at Coventry: the planner has him well below outside projections. See who was right.

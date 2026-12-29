@@ -936,7 +936,17 @@ Settled by this ruling: `planner.py` goes to main. The official Free Hit rule te
 
 - **n=79, manager (29 Dec).** Ben: a fully fit Joao Pedro is plainly better than Calvert-Lewin, yet the planner had them level. He was right about quality. Fit and trusted, GW20-23: 5.7 v 4.8 a game. The planner's 4.3 v 4.4 is a discount for a thin record and an 85% start chance, and the output hid that. Fix: `--compare` prints both, and the brief has a sense test. Tested and rejected: using past seasons in the score. Over GW6-17 it did not help, and proven players with thin records returned 3.1 against 3.5 predicted.
 
+- **n=80, self (29 Dec, 19:40 UTC).** During a gameweek the API lists unplayed matches with 0 starts. The new start chance read them as missed starts and put ever-present players at 76%. Caught before use. Fix: only finished matches count. Tested.
+
+### GW18 - as played [live, 29 Dec]
+
+- No transfer, no chip, Haaland captain, Barnes vice. 3 free transfers next.
+- Ben overrode twice: Hall over Tavernier (about 0.7 against) and Wirtz over Groß (about 0.5 against). Both are in `plans/advice.csv`. Points to follow in the grade.
+- The planned João Pedro and Hinshelwood moves did not happen. The advice changed three times on deadline day. The causes are n=76 to n=79.
+
 ### For the next method review
+
+- The "fifth worse" test may push us towards holding. Almost any single swap fails it. Check what the FRAGILE names went on to score.
 
 - Does Ben's instinct or the planner win where they disagree? Count it from `plans/advice.csv`.
 - `plans/proj_gw18.json` is the old method and `plans/proj_gw18_v2.json` the fixed one, both saved before the deadline. Grade both.

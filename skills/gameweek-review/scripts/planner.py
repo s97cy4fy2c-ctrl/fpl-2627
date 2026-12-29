@@ -27,7 +27,7 @@ def pull():
     with TP(12) as ex: full=dict(zip(map(str,ids),ex.map(lambda i:get(f'element-summary/{i}/'),ids))); h={i:v['history'] for i,v in full.items()}; past={i:v['history_past'][-2:] for i,v in full.items()}
     d=dict(past=past,b=b,fx=get('fixtures/'),h=h,pk=pk,hi=hi,tr=get(f'entry/{ENTRY}/transfers/')); json.dump(d,open(CACHE,'w')); return d
 ap=argparse.ArgumentParser(); [ap.add_argument('--'+a,type=t,default=v) for a,t,v in [('gw',int,0),('to',int,0),('p',str,''),('keep',str,''),('buy',str,''),('ban',str,''),('paths',str,''),('ft',int,-1),('compare',str,''),('weeks',str,''),('squad',int,0),('moves',str,''),('bb',int,0),('save',str,''),('first',str,''),('start',str,''),('sweep',int,0),('alts',int,0),('disc',float,.92),('ftval',float,.8),('pool',int,26)]]; ap.add_argument('--xi',action='store_true'); A=ap.parse_args()
-D=pull(); b=D['b']; T={t['id']:t['short_name'] for t in b['teams']}; E={e['id']:e for e in b['elements'] if str(e['id']) in D['h']}
+D=pull(); D['h']={k:AV.finished_only(v,D['fx']) for k,v in D['h'].items()}; b=D['b']; T={t['id']:t['short_name'] for t in b['teams']}; E={e['id']:e for e in b['elements'] if str(e['id']) in D['h']}
 GW=A.gw or next(e['id'] for e in b['events'] if e['is_next']); TO=A.to or GW+6; WK=list(range(GW,TO+1))
 own=[p['element'] for p in D['pk']['picks']]; BANK=D['pk']['entry_history']['bank']/10
 buy=FS.purchase_prices(D['tr'],D['hi']['chips']); A.ft=FS.free_transfers(D['hi']['current'],D['hi']['chips'],GW) if A.ft<0 else A.ft
