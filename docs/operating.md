@@ -25,7 +25,7 @@ gives the real squad, bank, free transfers and chips. Never derive those by hand
 
 **Saving work.** The container can't push. Commit through Composio's GitHub connection
 (`proxy_execute`, contents or git-trees API), then read back and compare SHA256. Update
-MANIFEST whenever a file is added or moved, because the bootstrap only pulls what it lists.
+MANIFEST whenever a file is added or moved; the bootstrap falls back to it if a clone fails.
 
 ---
 
