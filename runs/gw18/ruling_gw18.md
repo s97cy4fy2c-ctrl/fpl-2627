@@ -25,3 +25,12 @@ Before this only about a dozen named players had been tested. Now tested: all 88
 - To GW26 v no transfer (raw / cautious): Thiago>Joao Pedro +0.6 / +0.2 (at 50% start), Calafiori>Van Hecke 0.0 / 0.0, Hinshelwood +0.4 / -0.2, Bogle for Calafiori -0.4 / -0.4, Calvert-Lewin for Thiago -1.9 / -0.7, Wirtz>Mbeumo -3.4 / -3.0.
 - Nothing clears the 0.5 pt/game margin. RECOMMENDATION UNCHANGED: NO TRANSFER.
 - Process error to log: a name was recommended before the market was swept and before a small-sample test. Method review: make both automatic in planner.py.
+
+
+## 16:11 UTC, 29 Dec - Planner fixed, advice rerun. STILL NOT RULED.
+- The planner had assumed every player starts. Fixed on main (1f58e70), replayed over GW6-17.
+- Rerun over all 886 swaps: nothing survives the fifth-worse test. Thiago>Calvert-Lewin +0.6 / -1.7, Wirtz>Gibbs-White +0.3 / -3.1, Thiago>Joao Pedro -0.1 / -1.3. Hinshelwood is 29th for GW18.
+- RECOMMENDATION UNCHANGED: NO TRANSFER. Same XI: Trafford; De Cuyper, Silva, Muharemovic; Barnes (V), Tavernier, Odegaard, Gross; Haaland (C), N.Jackson, Thiago. Bench: Leno; Wirtz, Hall, Calafiori.
+- Palmer checked at 15:59: no route, -4 to -7 to GW26.
+- Best squad for GW18-20 at our budget beats ours by about half a point in GW18.
+- FPL Scout Selection GW18 read. Differs from our XI: B.Fernandes (C), Rogers, Rashford, Schade, Ajer, Hall.
