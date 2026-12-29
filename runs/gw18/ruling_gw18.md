@@ -54,3 +54,8 @@ XI (4-3-3): Trafford; De Cuyper, Silva, Muharemovic, Hall; Barnes, Odegaard, Gro
 Bench, advised order: Leno; Tavernier, Wirtz, Calafiori.
 Ruled by Ben: Hall in, Tavernier out. Not yet confirmed by him: no transfer, Haaland (C), Barnes (V), bench order, and that it is set in the app.
 Advice was Tavernier: average of three projections 4.8 v 4.1, so about 0.7 against. To log in plans/advice.csv after the deadline: Ben Hall, advisor Tavernier (xi).
+
+
+## 17:45 UTC, 29 Dec - deadline minus 15 check
+Hall over Tavernier: RULED by Ben, 16:35. Live status: no flags on our 15.
+Everything else (no transfer, Haaland C, Barnes V, bench Tavernier, Wirtz, Calafiori): UNCONFIRMED - recommendation only. Ben has not said it is set in the app.
