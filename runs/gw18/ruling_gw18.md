@@ -10,3 +10,7 @@
   - João Pedro still 75% [live 15:31]. Scan reported clear; whether he plays is unclear, and no further Alonso update is coming before the deadline [community, 29 Dec]. Not ruled out, so the "no transfer" condition is not met. Both moves v no transfer: -0.2 at 75%, -0.8 at 55%. LEVEL, so Ben's preference decides.
   - Haaland: Maresca hinted at resting him at Everton [community, 28 Dec]. All seven predicted line-ups checked today start him [community]. At a 65% start chance he scores 5.3 v Barnes 5.2. Captain stays Haaland; vice Barnes matters more than usual.
   - No other flags on the 15 [live 15:31].
+- 2026-12-29 15:55 UTC - RECOMMENDATION CHANGED, NOT RULED. At 15:46 Ben said he is unsure and asked what to do; his preference for both had decided a level call. New recommendation: ONE move, Tavernier -> Hinshelwood. Keep N.Jackson and Thiago. Bank 0.9. Carry 1 free transfer, so 2 in GW20: Thiago -> João Pedro then, once he has shown he is fit.
+  - Planner at a 50% start chance, against no transfer [live 15:50]: Hinshelwood only +0.4; João Pedro and Hinshelwood -0.9; Maddison for Tavernier -0.5; Van Hecke for Calafiori 0.0; Calvert-Lewin for Thiago -1.9.
+  - João Pedro is projected to rise tonight [live]; the 0.9 in the bank covers it. He can also go in the GW19 Free Hit, because Chelsea play before that deadline.
+  - Team: Trafford; De Cuyper, Silva, Muharemović; Barnes, Ødegaard, Groß, Hinshelwood; Haaland (C), N.Jackson, Thiago. Bench Leno; Wirtz, Calafiori, Hall. Vice Barnes.
