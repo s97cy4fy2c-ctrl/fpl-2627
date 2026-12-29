@@ -59,3 +59,13 @@ Advice was Tavernier: average of three projections 4.8 v 4.1, so about 0.7 again
 ## 17:45 UTC, 29 Dec - deadline minus 15 check
 Hall over Tavernier: RULED by Ben, 16:35. Live status: no flags on our 15.
 Everything else (no transfer, Haaland C, Barnes V, bench Tavernier, Wirtz, Calafiori): UNCONFIRMED - recommendation only. Ben has not said it is set in the app.
+
+
+## 19:32 UTC, 29 Dec - AS PLAYED
+**As played [live, read after the deadline].** No transfer, no chip. 4-3-3.
+Trafford; De Cuyper, Silva, Muharemović, Hall; Barnes (V), Ødegaard, Wirtz; Haaland (C), N.Jackson, Thiago. Bench: Leno; Groß, Tavernier, Calafiori. Bank 0.0. 3 free transfers next.
+
+**Ben's own calls.** Hall started over Tavernier (ruled 16:35 UTC, about 0.7 against on three projections). Wirtz started over Groß (not discussed; seen in the app after the deadline, about 0.5 against on the same three).
+**Advice followed.** No transfer, Haaland captain, Barnes vice.
+**Never happened.** The two moves in the plan below. They were dropped at 15:55 and 16:00 UTC.
+Full trail: branch `run-gw18`, `runs/gw18/ruling_gw18.md`.
