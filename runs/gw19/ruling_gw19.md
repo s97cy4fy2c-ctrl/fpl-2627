@@ -30,3 +30,13 @@ He asked where the money can go. 31 squads built and simulated with no-shows and
 - Best with Hume, 66.05, RECOMMENDED: Trafford, Roefs; De Cuyper, Ajer, Hume, O'Nien, Egan; Wirtz, Gibbs-White, Szoboszlai, Odegaard, Gross; Haaland (C), Isak, Thiago. Gross first sub. 100.3m.
 - Hume with Gabriel (De Cuyper out, Gross starts, Odegaard out) 66.01. Hume with Calvert-Lewin for Isak 65.56. Best with Mukiele and no Hume 66.22.
 - Hull give up few defensive contribution points (26% of defenders reach 10, 17th of 20), which narrows Mukiele's lead further.
+
+
+## 21:04 UTC, 31 Dec - HANDED TO A FRESH SESSION. FREE HIT TEAM NOT RULED.
+Ben's rulings so far: Free Hit in GW19; best starting 11, cheapest second goalkeeper, money on a substitute only to cover a gamble (21:02). He wanted Hume in over Mukiele (20:59). The Roefs and Gross-on-the-bench squad above is REJECTED for spending on the bench.
+Open: the final 15, captain, whether the chip is active in the app. He has not said it is.
+Last run on that rule, Hume starting (starting 11 with captain / with subs simulated), all 100.3m or less:
+- 65.33 / 66.13: Trafford; Gabriel, Mukiele, Hume; Wirtz, Gibbs-White, Szoboszlai, Gross; Haaland, Isak, Thiago. Bench Forster, O'Nien, Egan, Crooks.
+- 65.28 / 65.96: the same with De Cuyper for Mukiele. Bench Steele, O'Nien, Diop, Crooks.
+- 65.41 / 66.15, no restriction and no Hume: Gabriel, Mukiele, De Cuyper; five midfielders with Odegaard and Gross; Haaland, Isak.
+Hand judgement in all of these: FPL Brain left out for Wirtz and Palmer. `plans/outside_gw19.csv` on main has every source in.
