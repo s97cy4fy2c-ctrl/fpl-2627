@@ -18,3 +18,8 @@ XI alone 65.4 v 65.2. With no-shows and automatic subs simulated: 65.9 v 66.1 fo
 ## 20:44 UTC, 31 Dec - against FPL Scout's team (Ben asked). NOT RULED.
 Shared: Trafford, Wirtz, Gibbs-White, Haaland, Thiago. Scout has Jacquet, White, Hume, Rogers, Eze, Calvert-Lewin where we have Mukiele, De Cuyper, Ajer, Szoboszlai, Odegaard, Isak. On our projections 57.9 v 65.2; Eze and White cost most because they may not start. White was too low in our file (49%): most previews start him.
 Real disagreement: Isak v Calvert-Lewin. All three projections prefer Isak; FPL Scout and all three Fantasy Football Scout pickers leave him out. Isak has 2 points in each of his last six.
+
+
+## 20:56 UTC, 31 Dec - two versions open. Ben is entering the 15 in the app. NOT RULED.
+A (recommended, 65.2): Trafford, Kinsky; Mukiele, De Cuyper, Ajer, O'Nien, Egan; Wirtz, Gibbs-White, Szoboszlai, Odegaard, Gomez (BHA); Haaland, Isak, Thiago.
+B (64.9): Trafford, Steele; Gabriel, Mukiele, De Cuyper, Hume, Egan; Wirtz, Gibbs-White, Szoboszlai, Odegaard, Ahoka; Haaland, Thiago, Calvert-Lewin.
