@@ -51,3 +51,11 @@ Pick: Trafford; Gabriel, De Cuyper, Hume; Wirtz, Odegaard, Szoboszlai, Gibbs-Whi
 - No source left out for one player. Short lists (FPL Estimator, Fantasy Football Fix, Statz) used as cross-checks only: they print their top names, so they would lift whoever is on them. Apex (used earlier tonight) not found again. FPLXI and My FPL Coach read, not averaged: dated 29 and 28 Dec.
 - Same eleven as the 20:30 entry with Hume for Mukiele. The rebuild reached it without reading that entry.
 - Not run: the blind second agent. Seven published Free Hit teams were compared instead.
+
+
+## 23:10 UTC, 31 Dec - BEN (23:07): willing to take some risk; White for Gabriel to free money. NOT RULED.
+Checked with White at 65% to start (the file had him near 40%, too low: Sports Mole, fpl.page, FPL Scout, Fantasy Football Scout, tips.gg and the Starting11 crowd start him; FPLedits and Starting11's own eleven do not; Pundit 60%) and 5.2 to 5.5 points if he starts.
+- White for Gabriel, money unspent: about -1.0. Best use of the money (Thiago for Gross, Mukiele as first sub): -0.2 to -0.4. Level at about 85% to start.
+- No extra ceiling: chance of 80+ is 19 to 20% either way (runs/gw19/simulate_white.py, 60,000 runs).
+- For White: 5.5 points a start against Gabriel's 4.9, 6.3 v 5.0 at home. Against: 7 missed starts with no minutes, off before 60 twice.
+- Lean: keep Gabriel. Ben's call, on his 0.3 line.
