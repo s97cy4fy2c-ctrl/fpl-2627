@@ -40,3 +40,14 @@ Last run on that rule, Hume starting (starting 11 with captain / with subs simul
 - 65.28 / 65.96: the same with De Cuyper for Mukiele. Bench Steele, O'Nien, Diop, Crooks.
 - 65.41 / 66.15, no restriction and no Hume: Gabriel, Mukiele, De Cuyper; five midfielders with Odegaard and Gross; Haaland, Isak.
 Hand judgement in all of these: FPL Brain left out for Wirtz and Palmer. `plans/outside_gw19.csv` on main has every source in.
+
+## 21:25 UTC, 31 Dec - FRESH SESSION. FREE HIT RECOMMENDATION. NOT RULED.
+Built from the market before reading the teams above. Deadline Fri 1 Jan 18:30 UTC [live]. Budget 100.3.
+Pick: Trafford; Gabriel, De Cuyper, Hume; Wirtz, Odegaard, Szoboszlai, Gibbs-White, Gross; Haaland (C), Isak (V). Bench: Steele; O'Nien, Egan, Walle Egeli. Cost 99.2 at Ben's selling prices. check_squad.py passes.
+- Levelled average of planner.py and eight projection lists refreshed today (Brain, Pundit, Dave, Malter, Solio, XGStat, Copilot, FPL Form): 63.92. Best with no restriction 64.32 (Mukiele for Hume). Own team without the chip 60.05.
+- Hume costs 0.29 (0.08 to 0.38 leaving one list out; 0.33 with the three short lists in). In, on Ben's rule.
+- Level, Ben's call: Trafford v Raya 0.03 against; De Cuyper v Mukiele 0.08 against; Gross v Calvert-Lewin 0.18; Haaland v Isak captain 0.21; Gibbs-White v Thiago 0.25.
+- Argued once: Isak over Thiago 0.63. FPL Scout and the three Fantasy Football Scout pickers leave him out; five of seven published Free Hit teams have him.
+- No source left out for one player. Short lists (FPL Estimator, Fantasy Football Fix, Statz) used as cross-checks only: they print their top names, so they would lift whoever is on them. Apex (used earlier tonight) not found again. FPLXI and My FPL Coach read, not averaged: dated 29 and 28 Dec.
+- Same eleven as the 20:30 entry with Hume for Mukiele. The rebuild reached it without reading that entry.
+- Not run: the blind second agent. Seven published Free Hit teams were compared instead.
