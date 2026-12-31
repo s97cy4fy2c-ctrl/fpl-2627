@@ -13,3 +13,8 @@ Trafford; Mukiele, De Cuyper, Ajer; Wirtz, Gibbs-White, Szoboszlai, Odegaard; Ha
 ## 20:30 UTC, 31 Dec - cheapest possible bench (Ben asked). NOT RULED.
 Trafford; Gabriel, Mukiele, De Cuyper; Wirtz, Gibbs-White, Szoboszlai, Odegaard, Gross; Haaland, Isak. Bench: Steele; O'Nien, Davis (IPS), Kusi-Asare. 100.3m.
 XI alone 65.4 v 65.2. With no-shows and automatic subs simulated: 65.9 v 66.1 for the first recommendation. Out go Thiago and Ajer, in come Gabriel and Gross.
+
+
+## 20:44 UTC, 31 Dec - against FPL Scout's team (Ben asked). NOT RULED.
+Shared: Trafford, Wirtz, Gibbs-White, Haaland, Thiago. Scout has Jacquet, White, Hume, Rogers, Eze, Calvert-Lewin where we have Mukiele, De Cuyper, Ajer, Szoboszlai, Odegaard, Isak. On our projections 57.9 v 65.2; Eze and White cost most because they may not start. White was too low in our file (49%): most previews start him.
+Real disagreement: Isak v Calvert-Lewin. All three projections prefer Isak; FPL Scout and all three Fantasy Football Scout pickers leave him out. Isak has 2 points in each of his last six.
