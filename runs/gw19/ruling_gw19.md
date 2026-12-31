@@ -23,3 +23,10 @@ Real disagreement: Isak v Calvert-Lewin. All three projections prefer Isak; FPL 
 ## 20:56 UTC, 31 Dec - two versions open. Ben is entering the 15 in the app. NOT RULED.
 A (recommended, 65.2): Trafford, Kinsky; Mukiele, De Cuyper, Ajer, O'Nien, Egan; Wirtz, Gibbs-White, Szoboszlai, Odegaard, Gomez (BHA); Haaland, Isak, Thiago.
 B (64.9): Trafford, Steele; Gabriel, Mukiele, De Cuyper, Hume, Egan; Wirtz, Gibbs-White, Szoboszlai, Odegaard, Ahoka; Haaland, Thiago, Calvert-Lewin.
+
+
+## 21:00 UTC, 31 Dec - BEN: HUME IN OVER MUKIELE (20:59). Rest not ruled.
+He asked where the money can go. 31 squads built and simulated with no-shows and automatic subs (12,000 runs each):
+- Best with Hume, 66.05, RECOMMENDED: Trafford, Roefs; De Cuyper, Ajer, Hume, O'Nien, Egan; Wirtz, Gibbs-White, Szoboszlai, Odegaard, Gross; Haaland (C), Isak, Thiago. Gross first sub. 100.3m.
+- Hume with Gabriel (De Cuyper out, Gross starts, Odegaard out) 66.01. Hume with Calvert-Lewin for Isak 65.56. Best with Mukiele and no Hume 66.22.
+- Hull give up few defensive contribution points (26% of defenders reach 10, 17th of 20), which narrows Mukiele's lead further.
