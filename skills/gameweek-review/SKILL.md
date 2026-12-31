@@ -53,7 +53,9 @@ Do all the checking first. Show the pick once.
    - **Sense test, before the numbers are shown to Ben.** Write one line a slot on what a football watcher would say: role, fitness, who the opponent is, who is on penalties. Compare it with the planner. Where they disagree, `--compare` prints quality if fit beside the discounted score; say which discount makes the difference and give a lean. Don't bend the score to match the instinct. Log both sides in `plans/advice.csv` so the record shows which to trust.
 4. **When.** `planner.py --paths <plan's chips> --first ... ` for the planned move, `roll`, and any challenger. A gap under 2 points is level. If the move is in the plan and the timing is level, make it now.
 5. **Doubts.** Give a doubtful player a start chance and rerun at 25 points either side. The bench covers a no-show, so a doubt is a cost and not a ban.
-6. **Legal.** `check_squad.py`.
+6. **Line-up, once, in one table.** Write `plans/starts_gw<N>.csv` (start chances from three or more predicted line-up sites) and `plans/outside_gw<N>.csv` (two or more outside projections) for all 15 and every target. Then `planner.py --lineup --starts ... --outside ...`. It averages the sources, tries every formation, orders the bench and lists every close call across positions. Show Ben the whole table. Pass `--starts` to the sweep and the paths too. "HISTORY ONLY" beside a player means nobody checked whether he starts: go and check.
+   - Under 0.3 is a coin flip and Ben's call. Over 0.3, argue it once, then stop.
+   - **Legal.** `check_squad.py`.
 7. **Second opinion, only for a chip, a Wildcard or the first gameweek of a block.** One blind agent builds from the raw numbers without seeing the pick. Report its pick and the gap, even when you overrule it.
 8. `planner.py --save plans/proj_gw<N>.json`, and add the calls to `plans/advice.csv`.
 
@@ -103,6 +105,7 @@ Team news only. The pick changes only on a new fact. Then:
 - The moment he rules or says "done": write the ruling to `runs/gw<N>/ruling_gw<N>.md` on `run-gw<N>`, with the time.
 - 15 minutes before the deadline with no word: write "UNCONFIRMED - recommendation only".
 - After the deadline, without asking: record the team as played, copy the plan page to `plans/gw<N>.md`, commit to main. Only "don't commit" stops this.
+- If the team as played differs from what was agreed, log it in `advice.csv` and ask Ben for his reason in one line. It is information the tools don't have.
 - End every reply with exactly what isn't on `main` yet.
 
 ## E. Block review
@@ -124,6 +127,8 @@ At a **method review** (after GW19 and GW28), also check the margins against `pl
 - Sandbox files vanish. Commit work to the run branch as you go. Prefix your variables if agents share the sandbox.
 - Reddit goes one call at a time, never beside a bulk pull.
 - Read this file from the repo, not `/mnt/skills`.
+
+**Changing the score:** run `replay.py` before and after. It plays the planner over past gameweeks on what was known then. No gain there, no change.
 
 Other scripts: `evidence.py` (raw numbers), `n1.py` (is a trend real), `collisions.py` (our players facing each other), `resolve_names.py` (names in forum text). They explain a pick. They don't make one.
 

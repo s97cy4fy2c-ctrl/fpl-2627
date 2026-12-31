@@ -6,13 +6,13 @@ Points are planner points [live, 29 Dec], a screen and not a promise. Deadlines 
 
 ## Where we are
 
-Rank 97,642 after GW17. 1,120 points. Bank 0.0. No transfer in GW18, so 3 free transfers. They survive the Free Hit. Chips: Free Hit (dies at the GW19 deadline), then a full new set from GW20.
+Rank 69,274 after GW18. 1,202 points. Bank 0.0. No transfer in GW18, so 3 free transfers. They survive the Free Hit. Chips: Free Hit (dies at the GW19 deadline), then a full new set from GW20.
 
 ## This block: GW18-19, close-out
 
 | GW | Plan | State | What would change it |
 |---|---|---|---|
-| 18 | No transfer. Haaland captain | **Done.** `plans/gw18.md` | - |
+| 18 | No transfer. Haaland captain | **Done. 82 points, average 56.** `plans/gw18.md` | - |
 | 19 | Free Hit. Captain chosen on the day | Planned | Nothing: the chip dies here |
 
 Free Hit GW19, planner's first draft: Raya; Gabriel, Muharemović, De Cuyper; Szoboszlai, Hinshelwood, Groß, Gibbs-White; Haaland, Isak, Calvert-Lewin. A draft only. Rebuilt from live data once GW18 is over, then checked against outside projections and the sense test. Palmer and João Pedro get scored for it.
@@ -75,5 +75,5 @@ Dropped: Hinshelwood (five starts all season), selling N.Jackson, Araujo in GW20
 ## Watch
 
 - One booking from a ban until the GW19 round: De Cuyper, Groß, Silva, Tavernier, Thiago.
-- João Pedro's knee: 75% before GW18. Whether he starts at Ipswich decides the GW20 forward.
-- Thiago at Coventry: the planner has him well below outside projections. See who was right.
+- João Pedro came on for 10 minutes at Ipswich and scored 5. No longer flagged [live, 31 Dec]. A start in GW19 settles the GW20 forward.
+- Thiago scored 15 at Coventry. The planner had been too low on him. Recheck selling him before GW20.

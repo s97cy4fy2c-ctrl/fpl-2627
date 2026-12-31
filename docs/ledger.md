@@ -936,13 +936,28 @@ Settled by this ruling: `planner.py` goes to main. The official Free Hit rule te
 
 - **n=79, manager (29 Dec).** Ben: a fully fit Joao Pedro is plainly better than Calvert-Lewin, yet the planner had them level. He was right about quality. Fit and trusted, GW20-23: 5.7 v 4.8 a game. The planner's 4.3 v 4.4 is a discount for a thin record and an 85% start chance, and the output hid that. Fix: `--compare` prints both, and the brief has a sense test. Tested and rejected: using past seasons in the score. Over GW6-17 it did not help, and proven players with thin records returned 3.1 against 3.5 predicted.
 
-- **n=80, self (29 Dec, 19:40 UTC).** During a gameweek the API lists unplayed matches with 0 starts. The new start chance read them as missed starts and put ever-present players at 76%. Caught before use. Fix: only finished matches count. Tested.
+- **n=80, self (29 Dec, 19:32 UTC).** During a gameweek the API lists unplayed matches with 0 starts. The new start chance read them as missed starts and put ever-present players at 76%. Caught before use. Fix: only finished matches count. Tested.
+
+### GW18 - final [live, 31 Dec]
+
+- **82 v average 56. OR 97,642 -> 69,274.** Total 1,202. Bench 8. Perfect line-up 83 v 80. Frozen XI 51, template 73 (ownership read 31 Dec). GW11-18: actual 510, frozen 378, template 429.
+- **Ben's two overrides earned 13.** Wirtz 16 over Groß 5, Hall 3 over Tavernier 1. The advised XI would have scored 69.
+- Holding was right. The three names nearest to coming in for Thiago (15) scored 5 and 6: João Pedro (off the bench), Calvert-Lewin. Gibbs-White 9 v Wirtz 16.
+- Thiago 15. Ben's eye test (Coventry leak goals to strikers) and the outside projections beat the planner, which was 1.4 lower.
+- Haaland captain 2, so 4. Barnes 15. Right on every projection before the match. Variance.
+- FPL Scout's team, if captained as published (B.Fernandes): 96. Rogers 16, Rashford 14, Schade started.
+- Planner, old v fixed: rank correlation 0.21 v 0.27. Projected mean 3.65 v 3.18, actual 3.12. The fix helped.
 
 ### GW18 - as played [live, 29 Dec]
 
 - No transfer, no chip, Haaland captain, Barnes vice. 3 free transfers next.
 - Ben overrode twice: Hall over Tavernier (about 0.7 against) and Wirtz over Groß (about 0.5 against). Both are in `plans/advice.csv`. Points to follow in the grade.
 - The planned João Pedro and Hinshelwood moves did not happen. The advice changed three times on deadline day. The causes are n=76 to n=79.
+
+- **n=81, manager (31 Dec).** The advice had Groß over Wirtz by 0.5. Most of that was Wirtz's one benching in GW17, which cut his start chance to 76% although he had started the other 16. With line-up news used, the three-source gap is under 0.3, a coin flip. The planner reads history only; the predicted line-ups were read and never fed in. Fix: `--starts`. Replay: knowing the line-ups lifts rank correlation from 0.27 to 0.45, more than any other change tested.
+- **n=82, manager (31 Dec).** The line-up was argued one player at a time, so Hall v the midfielders came up only when Ben asked, and the Wirtz call was never put to him. Fix: `lineup.py`, one table, every formation, every close call.
+- **n=83, self (31 Dec).** The replay that justified n=76 lived in a sandbox and was lost. Fix: `replay.py` in the repo, run before any change to the score.
+- **Proposed for s12, awaiting Ben:** in a line-up, under 0.3 is his call. Replayed over GW6-18, single matches: under 0.3 the higher score wins 51%, 0.3 to 0.5 57%, 0.5 to 1.0 62%, over 1.0 68%.
 
 ### For the next method review
 
