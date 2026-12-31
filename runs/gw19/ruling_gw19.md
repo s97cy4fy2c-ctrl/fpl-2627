@@ -1,0 +1,10 @@
+# GW19 ruling
+
+## 20:22 UTC, 31 Dec - FREE HIT, FIRST RECOMMENDATION. NOT RULED.
+Trafford; Mukiele, De Cuyper, Ajer; Wirtz, Gibbs-White, Szoboszlai, Odegaard; Haaland (C), Isak, Thiago (BRE). Bench: Kinsky; Gomez (BHA), O'Nien, Egan. Vice Wirtz. Cost 100.3 of 100.3 [live].
+- 65.2 points v 62.1 for our own team without the chip. Levelled average of the planner, FPL Brain, Solio and Apex. FPL Brain left out for Wirtz (and Palmer) by hand: with it in, the best team swaps Wirtz and De Cuyper for Gross and Gabriel and scores 64.9.
+- Captain: Haaland 6.07, Wirtz 6.00, Isak 5.94. Level, so Ben's call. Lean Haaland.
+- Level calls (under 0.3): Odegaard or Szoboszlai v Gross; Ajer v Elvedi or Hume; De Cuyper v Muharemovic. Joao Pedro costs about 0.3.
+- Team news [community, 31 Dec]: Hurzeler may rest Gross and Vuskovic. Alonso says Joao Pedro's benching was caution. Maresca says Haaland has four days to recover. Glasner expects some rotation at Forest. Szoboszlai may play right-back.
+- Second opinion: no separate blind build. FPL Scout and Fantasy Football Scout read instead. Shared with FPL Scout: Trafford, Wirtz, Gibbs-White, Haaland, Thiago.
+- Not done yet: Friday press conferences (Arsenal, Liverpool, Man City, Sunderland, Brentford).
