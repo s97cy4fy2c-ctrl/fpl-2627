@@ -8,3 +8,8 @@ Trafford; Mukiele, De Cuyper, Ajer; Wirtz, Gibbs-White, Szoboszlai, Odegaard; Ha
 - Team news [community, 31 Dec]: Hurzeler may rest Gross and Vuskovic. Alonso says Joao Pedro's benching was caution. Maresca says Haaland has four days to recover. Glasner expects some rotation at Forest. Szoboszlai may play right-back.
 - Second opinion: no separate blind build. FPL Scout and Fantasy Football Scout read instead. Shared with FPL Scout: Trafford, Wirtz, Gibbs-White, Haaland, Thiago.
 - Not done yet: Friday press conferences (Arsenal, Liverpool, Man City, Sunderland, Brentford).
+
+
+## 20:30 UTC, 31 Dec - cheapest possible bench (Ben asked). NOT RULED.
+Trafford; Gabriel, Mukiele, De Cuyper; Wirtz, Gibbs-White, Szoboszlai, Odegaard, Gross; Haaland, Isak. Bench: Steele; O'Nien, Davis (IPS), Kusi-Asare. 100.3m.
+XI alone 65.4 v 65.2. With no-shows and automatic subs simulated: 65.9 v 66.1 for the first recommendation. Out go Thiago and Ajer, in come Gabriel and Gross.
