@@ -30,3 +30,9 @@ def test_bench_has_keeper_first_then_best_outfielder():
 
 def test_average_skips_missing():
     assert L.average(4, None, 5) == 4.5
+
+
+def test_consensus_does_not_reward_a_missing_low_source():
+    t = {"a": {"low": 4, "high": 6}, "b": {"low": 3, "high": 5}, "c": {"high": 5.5}}
+    c = L.consensus(t)
+    assert abs(c["a"] - 5) < .01 and abs(c["b"] - 4) < .01 and abs(c["c"] - 4.5) < .01

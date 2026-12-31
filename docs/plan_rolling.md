@@ -15,7 +15,7 @@ Rank 69,274 after GW18. 1,202 points. Bank 0.0. No transfer in GW18, so 3 free t
 | 18 | No transfer. Haaland captain | **Done. 82 points, average 56.** `plans/gw18.md` | - |
 | 19 | Free Hit. Captain chosen on the day | Planned | Nothing: the chip dies here |
 
-Free Hit GW19, planner's first draft: Raya; Gabriel, Muharemović, De Cuyper; Szoboszlai, Hinshelwood, Groß, Gibbs-White; Haaland, Isak, Calvert-Lewin. A draft only. Rebuilt from live data once GW18 is over, then checked against outside projections and the sense test. Palmer and João Pedro get scored for it.
+Free Hit GW19, recommended 31 Dec, not ruled: Trafford; Mukiele, De Cuyper, Ajer; Wirtz, Gibbs-White, Szoboszlai, Ødegaard; Haaland (C), Isak, Thiago. Bench: Kinsky; Gomez, O'Nien, Egan. £100.3m. Vice Wirtz. 65.2 points v 62.1 for our own team.
 
 ## Next block: GW20-23
 

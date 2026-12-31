@@ -266,6 +266,7 @@ Option A of `case_study_gw17.md`. Ben ruled it at 00:15 UTC. It replaces "look a
 | Under 0.5 | Level. Ben's call, gut included. No preference: the plan stands |
 
 - **Timing:** a path gap under 2 points is level. A planned move with level timing is made now, so holding is never the default.
+- **Line-up calls (ruled 31 Dec, 20:17 UTC):** under 0.3 points between two players is Ben's choice. Above that the advisor makes the case once, then stops. Single matches, GW6-18: under 0.3 the higher score wins 51%, 0.3 to 0.5 57%, 0.5 to 1.0 62%, over 1.0 68%.
 - **Captain:** Haaland unless beaten by 1 point. Ben can overrule; the running cost is shown.
 - **A doubt is a cost, not a ban.** Price it. The bench covers a no-show.
 - **Why these numbers:** in 81,000 past pairs, edges under 0.5 won 50% of the time, 0.5 to 1.0 won 57%, and above 1.0 about 65%. They were measured on a simpler score, so recheck them after GW28.

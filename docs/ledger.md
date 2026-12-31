@@ -957,10 +957,14 @@ Settled by this ruling: `planner.py` goes to main. The official Free Hit rule te
 - **n=81, manager (31 Dec).** The advice had Groß over Wirtz by 0.5. Most of that was Wirtz's one benching in GW17, which cut his start chance to 76% although he had started the other 16. With line-up news used, the three-source gap is under 0.3, a coin flip. The planner reads history only; the predicted line-ups were read and never fed in. Fix: `--starts`. Replay: knowing the line-ups lifts rank correlation from 0.27 to 0.45, more than any other change tested.
 - **n=82, manager (31 Dec).** The line-up was argued one player at a time, so Hall v the midfielders came up only when Ben asked, and the Wirtz call was never put to him. Fix: `lineup.py`, one table, every formation, every close call.
 - **n=83, self (31 Dec).** The replay that justified n=76 lived in a sandbox and was lost. Fix: `replay.py` in the repo, run before any change to the score.
-- **Proposed for s12, awaiting Ben:** in a line-up, under 0.3 is his call. Replayed over GW6-18, single matches: under 0.3 the higher score wins 51%, 0.3 to 0.5 57%, 0.5 to 1.0 62%, over 1.0 68%.
+- **Ruled by Ben, 31 Dec, 20:17 UTC, now in s12:** in a line-up, under 0.3 is his call; above it, one argument and stop. Replayed over GW6-18, single matches: under 0.3 the higher score wins 51%, 0.3 to 0.5 57%, 0.5 to 1.0 62%, over 1.0 68%.
+
+- **Why Ben picked Wirtz (his words, 31 Dec):** mostly gut. He knew Wirtz was back from illness and expected Liverpool to trouble Villa. He calls the result luck, because Villa were on top until their red card. The useful part is the illness: the tools counted one absence with a known cause as rotation. An absence with a cause is not a doubt once the cause is over; `--starts` carries that now.
+- **n=84, self (31 Dec).** Averaging sources with gaps marked a player up when a low-scoring source had missed him. Fix: `lineup.consensus` levels each source first. Tested.
 
 ### For the next method review
 
+- FPL Brain had Wirtz about 2 points below the other sources in GW19 (4.06 v 6.0 and 6.7) and low in GW18 (3.44, he scored 16). It was left out for him by hand in the GW19 pick. Is that source slow after an absence?
 - The "fifth worse" test may push us towards holding. Almost any single swap fails it. Check what the FRAGILE names went on to score.
 
 - Does Ben's instinct or the planner win where they disagree? Count it from `plans/advice.csv`.

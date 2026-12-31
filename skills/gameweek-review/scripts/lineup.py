@@ -25,6 +25,21 @@ def average(*values):
     return sum(v) / len(v)
 
 
+def consensus(table, rounds=200):
+    """table: {player: {source: points}}, gaps allowed. One number a player, after taking out each source's
+    habit of scoring everyone high or low, so a player isn't marked up for being missing from a mean source."""
+    src = {k for v in table.values() for k in v}
+    p, b = {i: average(*v.values()) for i, v in table.items()}, dict.fromkeys(src, 0.0)
+    for _ in range(rounds):
+        for k in src:
+            d = [v[k] - p[i] for i, v in table.items() if k in v]
+            b[k] = sum(d) / len(d)
+        m = sum(b.values()) / len(b)
+        b = {k: x - m for k, x in b.items()}
+        p = {i: average(*(x - b[k] for k, x in v.items())) for i, v in table.items()}
+    return p
+
+
 def legal(ids, pos):
     n = [sum(pos[i] == k for i in ids) for k in (1, 2, 3, 4)]
     return n[0] == 1 and tuple(n[1:]) in SHAPES
