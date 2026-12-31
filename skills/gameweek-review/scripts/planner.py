@@ -10,7 +10,7 @@ Other options: --gw N --to N --p "João Pedro:CHE=0.75" --keep --buy --ban --xi 
 Free transfers, bank and selling prices come from fpl_state.py. Not modelled: price moves, bans, why a player missed matches.
 Start chance and thin records: availability.py. --start "Name:CLB=0.85" sets a player's chance for every week (use it after an injury).
 --lineup --starts plans/starts_gwN.csv --outside plans/outside_gwN.csv   the whole XI and bench in one table. Columns: player (Name:CLB), then one a source.
---freehit (same two files)   the best one-week 15, with every close call. --keep and --ban force names.
+--freehit (same two files)   the best one-week 15, with every close call. --keep and --ban force names. --bench 0 spends nothing on the bench.
 --sweep N   every legal single swap against making no move, finalists re-run a fifth worse. Run this before naming anyone."""
 import sys
 import argparse,json,math,os,statistics as S,time,urllib.request as U
@@ -28,7 +28,7 @@ def pull():
     ids=[e['id'] for e in b['elements'] if e['starts']>=3]; hi=get(f'entry/{ENTRY}/history/'); pk=get(f"entry/{ENTRY}/event/{FS.squad_event(hi['chips'],cur)}/picks/"); ids+=[p['element'] for p in pk['picks'] if p['element'] not in ids]
     with TP(12) as ex: full=dict(zip(map(str,ids),ex.map(lambda i:get(f'element-summary/{i}/'),ids))); h={i:v['history'] for i,v in full.items()}; past={i:v['history_past'][-2:] for i,v in full.items()}
     d=dict(past=past,b=b,fx=get('fixtures/'),h=h,pk=pk,hi=hi,tr=get(f'entry/{ENTRY}/transfers/')); json.dump(d,open(CACHE,'w')); return d
-ap=argparse.ArgumentParser(); [ap.add_argument('--'+a,type=t,default=v) for a,t,v in [('gw',int,0),('to',int,0),('p',str,''),('keep',str,''),('buy',str,''),('ban',str,''),('paths',str,''),('ft',int,-1),('compare',str,''),('weeks',str,''),('squad',int,0),('moves',str,''),('bb',int,0),('save',str,''),('first',str,''),('start',str,''),('sweep',int,0),('starts',str,''),('outside',str,''),('alts',int,0),('disc',float,.92),('ftval',float,.8),('pool',int,26)]]; ap.add_argument('--xi',action='store_true'); ap.add_argument('--lineup',action='store_true'); ap.add_argument('--freehit',action='store_true'); A=ap.parse_args()
+ap=argparse.ArgumentParser(); [ap.add_argument('--'+a,type=t,default=v) for a,t,v in [('gw',int,0),('to',int,0),('p',str,''),('keep',str,''),('buy',str,''),('ban',str,''),('paths',str,''),('ft',int,-1),('compare',str,''),('weeks',str,''),('squad',int,0),('moves',str,''),('bb',int,0),('save',str,''),('first',str,''),('start',str,''),('sweep',int,0),('starts',str,''),('outside',str,''),('bench',float,.05),('alts',int,0),('disc',float,.92),('ftval',float,.8),('pool',int,26)]]; ap.add_argument('--xi',action='store_true'); ap.add_argument('--lineup',action='store_true'); ap.add_argument('--freehit',action='store_true'); A=ap.parse_args()
 D=pull(); D['h']={k:AV.finished_only(v,D['fx']) for k,v in D['h'].items()}; b=D['b']; T={t['id']:t['short_name'] for t in b['teams']}; E={e['id']:e for e in b['elements'] if str(e['id']) in D['h']}
 GW=A.gw or next(e['id'] for e in b['events'] if e['is_next']); TO=A.to or GW+6; WK=list(range(GW,TO+1))
 own=[p['element'] for p in D['pk']['picks']]; BANK=D['pk']['entry_history']['bank']/10
@@ -200,8 +200,12 @@ def lineup():
     for d,a,b_ in LU.close(own,xi,av,pos): print(f"  {'YOUR CALL' if d<.3 else 'LEAN     '} {nm(a)} over {nm(b_)} by {d:.2f}")
 def free_hit(g=None):
     """best one-week 15 on the levelled average. Bench counts a little, so it can play."""
-    g=g or GW; cs=LU.consensus({i:dict(OUT.get(i,{}),planner=score(i,g)) for i in set(elig)|set(OUT) if BS.get(i)}); pool=[i for i in cs if cs[i]>2 and i not in lst(A.ban)]; n_=len(pool); must=lst(A.keep)
-    c=np.r_[[-.05*cs[i] for i in pool],[-.95*cs[i] for i in pool],[-cs[i] for i in pool]]; M_,lo,hi=[],[],[]
+    g=g or GW; cs=LU.consensus({i:dict(OUT.get(i,{}),planner=score(i,g)) for i in set(elig)|set(OUT) if BS.get(i)}); pool=[i for i in cs if cs[i]>2 and i not in lst(A.ban)]
+    for k in (1,2,3,4):  # the cheapest available names, so money can move from the bench to the XI
+        for e in sorted((e for e in b['elements'] if e['element_type']==k and e['status']=='a' and e['id'] not in pool),key=lambda e:(e['now_cost'],-e['minutes']))[:6]:
+            i=e['id']; E.setdefault(i,e); COST.setdefault(i,e['now_cost']/10); cs[i]=cs.get(i,0.); BS.setdefault(i,None); pool.append(i); START.setdefault(i,0.)
+    n_=len(pool); must=lst(A.keep)
+    c=np.r_[[-A.bench*cs[i] for i in pool],[-(1-A.bench)*cs[i] for i in pool],[-cs[i] for i in pool]]; M_,lo,hi=[],[],[]
     def con(v,l,h): M_.append(v); lo.append(l); hi.append(h)
     z=np.zeros(n_)
     for k,(q,l,h) in FORM.items():
@@ -211,7 +215,7 @@ def free_hit(g=None):
     R=np.vstack(M_+[np.c_[-np.eye(n_),np.eye(n_),np.zeros((n_,n_))],np.c_[np.zeros((n_,n_)),-np.eye(n_),np.eye(n_)]]); s=milp(c,constraints=LinearConstraint(R,lo+[-1]*(2*n_),hi+[0]*(2*n_)),integrality=np.ones(3*n_),bounds=Bounds(np.r_[[float(i in must) for i in pool],z,z],1),options={'time_limit':60})
     sq=[i for j,i in enumerate(pool) if s.x[j]>.5]; pos={i:E[i]['element_type'] for i in pool}; xi=LU.best(sq,cs,pos); bn=LU.bench(sq,xi,cs,pos); cap=sorted(xi,key=lambda i:-cs[i])
     print(f"FREE HIT GW{g}: {sum(cs[i] for i in xi)+cs[cap[0]]:.1f} points, cost {sum(COST[i] for i in sq):.1f} of {sum(COST[i] for i in own)+BANK:.1f}")
-    def row(i): return f"{nm(i):22s} {cs[i]:.2f} | {COST[i]:.1f} | planner {score(i,g):.2f} "+' '.join(f'{k} {v:.2f}' for k,v in OUT.get(i,{}).items())+f" | starts {PST.get(i,START[i]):.0%}{'' if i in PST else ' HISTORY ONLY'}"
+    def row(i): return f"{nm(i):22s} filler | {COST[i]:.1f}" if BS.get(i) is None else f"{nm(i):22s} {cs[i]:.2f} | {COST[i]:.1f} | planner {score(i,g):.2f} "+' '.join(f'{k} {v:.2f}' for k,v in OUT.get(i,{}).items())+f" | starts {PST.get(i,START[i]):.0%}{'' if i in PST else ' HISTORY ONLY'}"
     for i in xi+bn: print('  '+('XI    ' if i in xi else 'bench ')+row(i))
     print('  captain order: '+', '.join(f'{nm(i)} {cs[i]:.2f}' for i in cap[:5])); spare=sum(COST[i] for i in own)+BANK-sum(COST[i] for i in sq)
     cl=sorted((cs[a]-cs[b_],a,b_) for a in xi for b_ in pool if b_ not in sq and pos[a]==pos[b_] and COST[b_]<=COST[a]+spare+1e-6 and sum(E[x]['team']==E[b_]['team'] for x in sq if x!=a)<3)
