@@ -59,3 +59,7 @@ Checked with White at 65% to start (the file had him near 40%, too low: Sports M
 - No extra ceiling: chance of 80+ is 19 to 20% either way (runs/gw19/simulate_white.py, 60,000 runs).
 - For White: 5.5 points a start against Gabriel's 4.9, 6.3 v 5.0 at home. Against: 7 missed starts with no minutes, off before 60 twice.
 - Lean: keep Gabriel. Ben's call, on his 0.3 line.
+
+
+## 23:25 UTC, 31 Dec - BEN (23:24): asked about Jacquet. NOT RULED.
+4.68 against De Cuyper 4.81, level as a defender. But we already have three Liverpool players, so he costs one attacker: -0.47 (Szoboszlai or Wirtz out, Thiago in), about -0.75 (Isak out, Thiago in). Straight for Gabriel -1.02. A safe pick: DefCon in 9 of 18 starts, no goal, assist or 10-point score. Lean: no.
