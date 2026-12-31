@@ -55,7 +55,7 @@ Do all the checking first. Show the pick once.
 5. **Doubts.** Give a doubtful player a start chance and rerun at 25 points either side. The bench covers a no-show, so a doubt is a cost and not a ban.
 6. **Line-up, once, in one table.** Write `plans/starts_gw<N>.csv` (start chances from three or more predicted line-up sites) and `plans/outside_gw<N>.csv` (two or more outside projections) for all 15 and every target. Then `planner.py --lineup --starts ... --outside ...`. It averages the sources, tries every formation, orders the bench and lists every close call across positions. Show Ben the whole table. Pass `--starts` to the sweep and the paths too. "HISTORY ONLY" beside a player means nobody checked whether he starts: go and check.
    - Under 0.3 is a coin flip and Ben's call. Over 0.3, argue it once, then stop.
-   - **Free Hit week:** `planner.py --freehit` with the same two files, covering every likely pick in the league. It prints the best 15 and each close call.
+   - **Free Hit week:** `planner.py --freehit` with the same two files, covering every likely pick in the league. It prints the best 15 and each close call. It builds for the best starting 11 on the cheapest bench (s12). Give Ben the 15 as 2-5-5-3 first (keep, bring in, take out), then the line-up. Set the team beside FPL Scout's and say where it differs. When a good source disagrees, look for a third source; don't explain it away.
    - **Legal.** `check_squad.py`.
 7. **Second opinion, only for a chip, a Wildcard or the first gameweek of a block.** One blind agent builds from the raw numbers without seeing the pick. Report its pick and the gap, even when you overrule it.
 8. `planner.py --save plans/proj_gw<N>.json`, and add the calls to `plans/advice.csv`.

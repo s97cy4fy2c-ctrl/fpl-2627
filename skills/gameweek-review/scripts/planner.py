@@ -10,7 +10,7 @@ Other options: --gw N --to N --p "João Pedro:CHE=0.75" --keep --buy --ban --xi 
 Free transfers, bank and selling prices come from fpl_state.py. Not modelled: price moves, bans, why a player missed matches.
 Start chance and thin records: availability.py. --start "Name:CLB=0.85" sets a player's chance for every week (use it after an injury).
 --lineup --starts plans/starts_gwN.csv --outside plans/outside_gwN.csv   the whole XI and bench in one table. Columns: player (Name:CLB), then one a source.
---freehit (same two files)   the best one-week 15, with every close call. --keep and --ban force names. --bench 0 spends nothing on the bench.
+--freehit (same two files)   the best one-week 15, with every close call. --keep and --ban force names. The bench gets almost no money by default (s12); --bench 0.05 buys a playing one.
 --sweep N   every legal single swap against making no move, finalists re-run a fifth worse. Run this before naming anyone."""
 import sys
 import argparse,json,math,os,statistics as S,time,urllib.request as U
@@ -28,7 +28,7 @@ def pull():
     ids=[e['id'] for e in b['elements'] if e['starts']>=3]; hi=get(f'entry/{ENTRY}/history/'); pk=get(f"entry/{ENTRY}/event/{FS.squad_event(hi['chips'],cur)}/picks/"); ids+=[p['element'] for p in pk['picks'] if p['element'] not in ids]
     with TP(12) as ex: full=dict(zip(map(str,ids),ex.map(lambda i:get(f'element-summary/{i}/'),ids))); h={i:v['history'] for i,v in full.items()}; past={i:v['history_past'][-2:] for i,v in full.items()}
     d=dict(past=past,b=b,fx=get('fixtures/'),h=h,pk=pk,hi=hi,tr=get(f'entry/{ENTRY}/transfers/')); json.dump(d,open(CACHE,'w')); return d
-ap=argparse.ArgumentParser(); [ap.add_argument('--'+a,type=t,default=v) for a,t,v in [('gw',int,0),('to',int,0),('p',str,''),('keep',str,''),('buy',str,''),('ban',str,''),('paths',str,''),('ft',int,-1),('compare',str,''),('weeks',str,''),('squad',int,0),('moves',str,''),('bb',int,0),('save',str,''),('first',str,''),('start',str,''),('sweep',int,0),('starts',str,''),('outside',str,''),('bench',float,.05),('alts',int,0),('disc',float,.92),('ftval',float,.8),('pool',int,26)]]; ap.add_argument('--xi',action='store_true'); ap.add_argument('--lineup',action='store_true'); ap.add_argument('--freehit',action='store_true'); A=ap.parse_args()
+ap=argparse.ArgumentParser(); [ap.add_argument('--'+a,type=t,default=v) for a,t,v in [('gw',int,0),('to',int,0),('p',str,''),('keep',str,''),('buy',str,''),('ban',str,''),('paths',str,''),('ft',int,-1),('compare',str,''),('weeks',str,''),('squad',int,0),('moves',str,''),('bb',int,0),('save',str,''),('first',str,''),('start',str,''),('sweep',int,0),('starts',str,''),('outside',str,''),('bench',float,.003),('alts',int,0),('disc',float,.92),('ftval',float,.8),('pool',int,26)]]; ap.add_argument('--xi',action='store_true'); ap.add_argument('--lineup',action='store_true'); ap.add_argument('--freehit',action='store_true'); A=ap.parse_args()
 D=pull(); D['h']={k:AV.finished_only(v,D['fx']) for k,v in D['h'].items()}; b=D['b']; T={t['id']:t['short_name'] for t in b['teams']}; E={e['id']:e for e in b['elements'] if str(e['id']) in D['h']}
 GW=A.gw or next(e['id'] for e in b['events'] if e['is_next']); TO=A.to or GW+6; WK=list(range(GW,TO+1))
 own=[p['element'] for p in D['pk']['picks']]; BANK=D['pk']['entry_history']['bank']/10

@@ -15,7 +15,7 @@ Rank 69,274 after GW18. 1,202 points. Bank 0.0. No transfer in GW18, so 3 free t
 | 18 | No transfer. Haaland captain | **Done. 82 points, average 56.** `plans/gw18.md` | - |
 | 19 | Free Hit. Captain chosen on the day | Planned | Nothing: the chip dies here |
 
-Free Hit GW19, recommended 31 Dec, not ruled: Trafford; Mukiele, De Cuyper, Ajer; Wirtz, Gibbs-White, Szoboszlai, Ødegaard; Haaland (C), Isak, Thiago. Bench: Kinsky; Gomez, O'Nien, Egan. £100.3m. Vice Wirtz. 65.2 points v 62.1 for our own team.
+Free Hit GW19: **not ruled.** Being planned in a fresh session. Build it from live data first, then compare with the work on `run-gw19` (`runs/gw19/ruling_gw19.md`).
 
 ## Next block: GW20-23
 
