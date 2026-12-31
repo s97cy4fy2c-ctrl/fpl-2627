@@ -63,3 +63,9 @@ Checked with White at 65% to start (the file had him near 40%, too low: Sports M
 
 ## 23:25 UTC, 31 Dec - BEN (23:24): asked about Jacquet. NOT RULED.
 4.68 against De Cuyper 4.81, level as a defender. But we already have three Liverpool players, so he costs one attacker: -0.47 (Szoboszlai or Wirtz out, Thiago in), about -0.75 (Isak out, Thiago in). Straight for Gabriel -1.02. A safe pick: DefCon in 9 of 18 starts, no goal, assist or 10-point score. Lean: no.
+
+
+## 23:39 UTC, 31 Dec - BEN (23:38): Havertz, Calvert-Lewin, Kostoulas, Delap. NOT RULED.
+- New since the first pick: Solio's 23:20 update drops Havertz from its lists and brings in Gyokeres; Odegaard 5.85 to 5.20. Previews split 5 to 4 for Havertz. Inputs updated. The recommended team is now 63.80 and unchanged.
+- Points: Calvert-Lewin 4.85, Havertz 4.67, Delap 4.04, Kostoulas 3.93, against Gross 5.02. Calvert-Lewin for Gross is level (0.17) and affordable. Havertz for Gross is over budget.
+- White: two more previews start him (The 4th Official, ArsenalCore). Now 70% to start; the best White version costs 0.15 to 0.35.
