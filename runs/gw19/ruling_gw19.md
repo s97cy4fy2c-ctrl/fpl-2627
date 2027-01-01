@@ -103,3 +103,10 @@ ERROR: I priced Trafford, De Cuyper and Thiago at his old selling prices, but he
 - He asked for the best mix of starting chance and goal involvement instead of Gabriel. PICK: White (5.2): about 85% to start, about 22% for a goal or assist (Brain, adjusted for the new start chance). Mukiele 92% / 15%, Bogle 86% / 19%.
 - RECOMMENDED: Trafford; Hume, White, De Cuyper; Wirtz, Gibbs-White, Barnes, Szoboszlai; Haaland, Isak, Thiago. Bench Steele, Mukiele, Crooks, O'Shea. Leaves about 0.5. Legal. Simulated 65.15 v 65.12 for the Gabriel team he cannot afford.
 - Alternative that keeps Gabriel: Calvert-Lewin for Thiago and Szoboszlai for Gross, 65.14, leaves about 0.1.
+
+
+## 16:46 UTC, 1 Jan - BEN'S MOVES MADE IN THE APP (screenshot). FREE HIT ACTIVE. This is his team unless he changes it.
+Trafford; Hume, De Cuyper, White; Wirtz (C), Gibbs-White, Barnes, Gross; Haaland (V), Isak, Thiago. Bench: Steele; O'Nien, Crooks, O'Shea. Legal.
+- Done: Raya -> Trafford, Jacquet -> White, Elvedi -> De Cuyper, Joao Pedro -> Thiago, vice to Haaland. His rulings: White, De Cuyper, Thiago, Trafford, Wirtz captain.
+- Still open: Gross -> Szoboszlai (+0.5) and O'Nien -> Mukiele (+0.3). About 2.9 unspent by my sums; he has not told me the app's figure.
+- Simulated 64.3, against 63.0 for the 16:15 team.
