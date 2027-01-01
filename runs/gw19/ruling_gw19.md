@@ -86,3 +86,12 @@ Still open: De Cuyper, Jacquet or Gabriel, the third forward, captain, vice.
 - Gabriel for Jacquet +0.79 for 3.0. Clean sheets 56% v 42% (Solio 16:22); more than half the gap is goals and bonus (Brain).
 - Third forward against Joao Pedro at 4.33 / 4.9 if he starts: Thiago +0.83 / +0.26, Calvert-Lewin +0.50 / -0.06, Delap -0.30 / -0.86.
 - RECOMMENDED with Barnes kept: Calvert-Lewin, Gabriel and De Cuyper in for Joao Pedro, Jacquet and Elvedi. +1.63 (+1.07 if Joao Pedro starts), costs 2.7, legal. Same points as Thiago + Gabriel (+1.62, costs 3.1) but covers De Cuyper.
+
+
+## 16:32 UTC, 1 Jan - BEN'S IDEA: TRAFFORD FOR RAYA, CHEAPER ARSENAL DEFENDER, THIAGO. NOT RULED.
+Ben's worry: one Arsenal goal hits both Raya and Gabriel (44% chance, 8 clean-sheet points).
+- Trafford for Raya: level (4.39 v 4.43), saves 1.1, and makes Gabriel + De Cuyper + Thiago affordable together. CORRECTION: the 16:23 advice said they could not all fit; true only with Raya.
+- NEW RECOMMENDATION: Trafford; Hume, Gabriel, De Cuyper; Wirtz, Gibbs-White, Barnes, Gross; Haaland, Isak, Thiago. Bench Steele, O'Nien, Crooks, O'Shea. +1.92 on the 16:15 team, 0.3 to 0.5 over the 16:23 advice. Costs 2.9, legal.
+- White instead of Gabriel: in all eight separate previews today, start chance raised 70% to 85%. Costs 0.6 to 0.8 if the 3.2 is left unspent; level (0.05 to 0.2) with Szoboszlai for Gross. No goal threat (0.20 xG in 11 starts), five assists.
+- Calafiori and Konsa are each in five of the eight previews, Hincapie in two.
+- White's rows in the input files still hold the older, lower start figures; the simulation overrides them.
