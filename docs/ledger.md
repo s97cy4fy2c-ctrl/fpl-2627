@@ -962,6 +962,12 @@ Settled by this ruling: `planner.py` goes to main. The official Free Hit rule te
 - **Why Ben picked Wirtz (his words, 31 Dec):** mostly gut. He knew Wirtz was back from illness and expected Liverpool to trouble Villa. He calls the result luck, because Villa were on top until their red card. The useful part is the illness: the tools counted one absence with a known cause as rotation. An absence with a cause is not a doubt once the cause is over; `--starts` carries that now.
 - **n=84, self (31 Dec).** Averaging sources with gaps marked a player up when a low-scoring source had missed him. Fix: `lineup.consensus` levels each source first. Tested.
 
+### GW19 - as played [live, 1 Jan]
+
+- Free Hit, Wirtz captain, Haaland vice. Not graded yet. Ruling and plan page in `plans/gw19.md`.
+- **n=85, manager (1 Jan).** The four swaps advised at 16:32 left him 0.3 short. Trafford, De Cuyper and Thiago were priced at his old selling prices after he had sold them in the Free Hit team. Fix: on a Free Hit, price anyone not in the app team at today's price. Not yet in the tools.
+- **n=86, self (31 Dec to 1 Jan).** White's start chance was entered at about 40 to 50% when most previews started him. It went to 65%, 70% and then 85%, and the advice on him changed with it. Fix: count every preview before entering a number.
+
 ### For the next method review
 
 - FPL Brain had Wirtz about 2 points below the other sources in GW19 (4.06 v 6.0 and 6.7) and low in GW18 (3.44, he scored 16). It was left out for him by hand in the GW19 pick. Is that source slow after an absence?

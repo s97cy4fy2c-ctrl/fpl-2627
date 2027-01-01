@@ -1,21 +1,21 @@
 # The plan
 
-One page. Rewritten, not appended. Last updated 29 Dec 2026, 19:32 UTC, after the GW18 deadline and before its results.
+One page. Rewritten, not appended. Last updated 1 Jan 2027, 20:01 UTC, after the GW19 deadline and before its results. The GW20-23 block below is still the 29 Dec version: redo it once GW19 is final.
 Old versions: `plans/` (one saved at every deadline). Rules for changing it: `doctrine.md` s12.
 Points are planner points [live, 29 Dec], a screen and not a promise. Deadlines are read live, never typed here.
 
 ## Where we are
 
-Rank 69,274 after GW18. 1,202 points. Bank 0.0. No transfer in GW18, so 3 free transfers. They survive the Free Hit. Chips: Free Hit (dies at the GW19 deadline), then a full new set from GW20.
+Rank 69,274 after GW18. 1,202 points. Bank 0.0. No transfer in GW18, so 3 free transfers. They survive the Free Hit. All first-set chips are used. A full new set opens for GW20.
 
 ## This block: GW18-19, close-out
 
 | GW | Plan | State | What would change it |
 |---|---|---|---|
 | 18 | No transfer. Haaland captain | **Done. 82 points, average 56.** `plans/gw18.md` | - |
-| 19 | Free Hit. Captain chosen on the day | Planned | Nothing: the chip dies here |
+| 19 | Free Hit. Wirtz captain | **Played, not graded.** `plans/gw19.md` | - |
 
-Free Hit GW19: **not ruled.** Being planned in a fresh session. Build it from live data first, then compare with the work on `run-gw19` (`runs/gw19/ruling_gw19.md`).
+Next: grade GW19, then the light method review, then the GW20-23 block plan. GW20 comes quickly: it is the Tuesday after GW19.
 
 ## Next block: GW20-23
 
@@ -52,7 +52,7 @@ Dropped: Hinshelwood (five starts all season), selling N.Jackson, Araujo in GW20
 
 | Chip | Planned | Why |
 |---|---|---|
-| Free Hit (first set) | GW19 | Dies there |
+| Free Hit (first set) | Played GW19 | - |
 | Wildcard 2 | **Keep. Likely GW31 to GW35** | See below |
 | Bench Boost 2 | The week after the Wildcard, in a double | GW32 or GW36 |
 | Free Hit 2 | A blank, GW30 or GW33 | Four clubs very likely blank in GW30 |
