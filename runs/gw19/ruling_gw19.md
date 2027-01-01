@@ -95,3 +95,11 @@ Ben's worry: one Arsenal goal hits both Raya and Gabriel (44% chance, 8 clean-sh
 - White instead of Gabriel: in all eight separate previews today, start chance raised 70% to 85%. Costs 0.6 to 0.8 if the 3.2 is left unspent; level (0.05 to 0.2) with Szoboszlai for Gross. No goal threat (0.20 xG in 11 starts), five assists.
 - Calafiori and Konsa are each in five of the eight previews, Hincapie in two.
 - White's rows in the input files still hold the older, lower start figures; the simulation overrides them.
+
+
+## 16:38 UTC, 1 Jan - BUDGET CORRECTED BY BEN: THE FOUR SWAPS LEAVE HIM AT -0.3m. NOT RULED.
+ERROR: I priced Trafford, De Cuyper and Thiago at his old selling prices, but he had already sold them, so the app charges today's prices (0.7 more). The other 0.2 was a bank estimate that was too high. From now on: on a Free Hit, price anyone not in the app team at today's price.
+- Working budget: 27.3 for goalkeeper, two defenders and a forward. With Trafford 5.3, De Cuyper 5.9 and Thiago 8.0, the last defender can cost up to 8.1.
+- He asked for the best mix of starting chance and goal involvement instead of Gabriel. PICK: White (5.2): about 85% to start, about 22% for a goal or assist (Brain, adjusted for the new start chance). Mukiele 92% / 15%, Bogle 86% / 19%.
+- RECOMMENDED: Trafford; Hume, White, De Cuyper; Wirtz, Gibbs-White, Barnes, Szoboszlai; Haaland, Isak, Thiago. Bench Steele, Mukiele, Crooks, O'Shea. Leaves about 0.5. Legal. Simulated 65.15 v 65.12 for the Gabriel team he cannot afford.
+- Alternative that keeps Gabriel: Calvert-Lewin for Thiago and Szoboszlai for Gross, 65.14, leaves about 0.1.
