@@ -77,3 +77,12 @@ Raya; Hume, Jacquet, Elvedi; Wirtz (C), Gibbs-White, Barnes (V), Gross; Haaland,
 - Raised: vice should be Haaland; 3.5 unspent; Barnes -> Odegaard +1.0 for 0.4; Jacquet -> Gabriel +0.8 for 3.0; Wirtz captain costs 0.5 against Haaland (argued once).
 - News: This Is Anfield's second eleven rests Isak; at 80% to start he is level with Thiago. Alonso gave nothing on Joao Pedro; most previews start him, and the first answer had him too low (3.6; now 4.3 to 4.9). Brain, Dave and Malter blanked for him in the file because they still price him as a substitute.
 - No club flags on any of the 15 [live, 16:16].
+
+
+## 16:23 UTC, 1 Jan - RULING ON ONE PLAYER: BARNES STAYS. The rest is still open.
+Ben: "I think he's a hold no matter the opponent." Costs about 1.0 against Odegaard; argued once, closed.
+Still open: De Cuyper, Jacquet or Gabriel, the third forward, captain, vice.
+- De Cuyper for Elvedi +0.34, for Hume +0.33, for Jacquet +0.13. Owned by 56.7%. Man United: no away win in nine, but scored in six of them.
+- Gabriel for Jacquet +0.79 for 3.0. Clean sheets 56% v 42% (Solio 16:22); more than half the gap is goals and bonus (Brain).
+- Third forward against Joao Pedro at 4.33 / 4.9 if he starts: Thiago +0.83 / +0.26, Calvert-Lewin +0.50 / -0.06, Delap -0.30 / -0.86.
+- RECOMMENDED with Barnes kept: Calvert-Lewin, Gabriel and De Cuyper in for Joao Pedro, Jacquet and Elvedi. +1.63 (+1.07 if Joao Pedro starts), costs 2.7, legal. Same points as Thiago + Gabriel (+1.62, costs 3.1) but covers De Cuyper.
