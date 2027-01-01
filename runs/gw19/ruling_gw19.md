@@ -114,3 +114,13 @@ Trafford; Hume, De Cuyper, White; Wirtz (C), Gibbs-White, Barnes, Gross; Haaland
 
 ## 18:15 UTC, 1 Jan - deadline minus 15 check
 Ben's 16:46 team and active Free Hit stand as his ruling. Flags on the 15: none [live]. Nothing later from him in the log, so any swap after 16:46 is not recorded here. Gross -> Szoboszlai and O'Nien -> Mukiele: UNCONFIRMED - recommendation only.
+
+
+## 20:01 UTC, 1 Jan - AS PLAYED
+**As played [live, read after the deadline].** Free Hit. 3-4-3. The same team as his 16:46 screenshot.
+Trafford; Hume, De Cuyper, White; Wirtz (C), Gibbs-White, Barnes, Groß; Haaland (V), Isak, Thiago. Bench: Steele; O'Nien, Crooks, O'Shea. His normal squad returns for GW20 with 3 free transfers and 0.0 in the bank.
+
+**Ben's own calls.** Wirtz captain over Haaland (about 0.5 against). Barnes kept over Ødegaard (about 1.0 against). Hume over Mukiele (0.2 to 0.3 against). Trafford for Raya, and Thiago for João Pedro. White was his idea first; the advice came round to it at 16:38.
+**Advice not taken.** Szoboszlai for Groß (+0.5) and Mukiele for O'Nien on the bench (+0.3). About 2.9 was left unspent.
+**Projected before the deadline.** 64.3 simulated.
+Full trail: branch `run-gw19`, `runs/gw19/ruling_gw19.md`.
