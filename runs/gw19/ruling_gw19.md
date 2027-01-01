@@ -110,3 +110,7 @@ Trafford; Hume, De Cuyper, White; Wirtz (C), Gibbs-White, Barnes, Gross; Haaland
 - Done: Raya -> Trafford, Jacquet -> White, Elvedi -> De Cuyper, Joao Pedro -> Thiago, vice to Haaland. His rulings: White, De Cuyper, Thiago, Trafford, Wirtz captain.
 - Still open: Gross -> Szoboszlai (+0.5) and O'Nien -> Mukiele (+0.3). About 2.9 unspent by my sums; he has not told me the app's figure.
 - Simulated 64.3, against 63.0 for the 16:15 team.
+
+
+## 18:15 UTC, 1 Jan - deadline minus 15 check
+Ben's 16:46 team and active Free Hit stand as his ruling. Flags on the 15: none [live]. Nothing later from him in the log, so any swap after 16:46 is not recorded here. Gross -> Szoboszlai and O'Nien -> Mukiele: UNCONFIRMED - recommendation only.
