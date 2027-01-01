@@ -69,3 +69,11 @@ Checked with White at 65% to start (the file had him near 40%, too low: Sports M
 - New since the first pick: Solio's 23:20 update drops Havertz from its lists and brings in Gyokeres; Odegaard 5.85 to 5.20. Previews split 5 to 4 for Havertz. Inputs updated. The recommended team is now 63.80 and unchanged.
 - Points: Calvert-Lewin 4.85, Havertz 4.67, Delap 4.04, Kostoulas 3.93, against Gross 5.02. Calvert-Lewin for Gross is level (0.17) and affordable. Havertz for Gross is over budget.
 - White: two more previews start him (The 4th Official, ArsenalCore). Now 70% to start; the best White version costs 0.15 to 0.35.
+
+
+## 16:18 UTC, 1 Jan - BEN'S TEAM IN THE APP, 16:15 SCREENSHOT. FREE HIT ACTIVE. NOT FINAL: he may still swap.
+Raya; Hume, Jacquet, Elvedi; Wirtz (C), Gibbs-White, Barnes (V), Gross; Haaland, Isak, Joao Pedro. Bench: Steele; O'Nien, Crooks, O'Shea. Legal. About 96.8 of 100.3 spent.
+- Projects 60.1, the same as his normal team (60.0). Recommended team 63.8.
+- Raised: vice should be Haaland; 3.5 unspent; Barnes -> Odegaard +1.0 for 0.4; Jacquet -> Gabriel +0.8 for 3.0; Wirtz captain costs 0.5 against Haaland (argued once).
+- News: This Is Anfield's second eleven rests Isak; at 80% to start he is level with Thiago. Alonso gave nothing on Joao Pedro; most previews start him, and the first answer had him too low (3.6; now 4.3 to 4.9). Brain, Dave and Malter blanked for him in the file because they still price him as a substitute.
+- No club flags on any of the 15 [live, 16:16].
